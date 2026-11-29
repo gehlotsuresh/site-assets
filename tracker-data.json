@@ -429,7 +429,7 @@
   "summary": "MeitY made public the reports of four committees it had constituted on AI: Committee A on platforms and data, B on national missions in key sectors, C on technological capabilities, policy enablers and skilling, and D on cyber security, safety, legal and ethical issues.",
   "why_it_matters": "Committee D’s report was the first Union government committee report devoted to the legal and ethical questions of AI, and it worked within existing law rather than proposing a dedicated statute, a stance MeitY broadly kept until it signalled openness to an AI law in December 2024.",
   "status_note": "Advisory only; the committees were set up in 2018.",
-  "primary_url": "",
+  "primary_url": "https://www.digitalindia.gov.in/initiative/artificial-intelligence-committees-reports/",
   "secondary_url": "https://www.scconline.com/blog/post/2019/12/05/government-releases-artificial-intelligence-committees-reports/",
   "quote": "",
   "feature": false
@@ -1614,7 +1614,7 @@
   "summary": "Speaking at a Diwali gathering at the BJP headquarters in New Delhi, the Prime Minister called deepfakes a serious danger, mentioned a fabricated video of himself doing garba, and said he had asked the ChatGPT team to mark AI-generated content the way tobacco packets carry warnings.",
   "why_it_matters": "The remarks, made days after the Rashmika Mandanna video, turned deepfakes into a government priority and introduced labelling as the preferred remedy, which became law in the February 2026 IT Rules amendment.",
   "status_note": "",
-  "primary_url": "",
+  "primary_url": "https://www.narendramodi.in/prime-minister-narendra-modi-addresses-diwali-milan-programme-at-bjp-hq-new-delhi-576089",
   "secondary_url": "https://www.tribuneindia.com/news/india/pm-modi-flags-deepfake-threat-cites-his-garba-video-563288",
   "quote": "",
   "feature": false
@@ -2739,8 +2739,8 @@
   "summary": "The Election Commission advised political parties to label prominently any AI-generated or synthetic image, video or audio used in campaigning, with notations such as ‘AI-Generated’, ‘Digitally Enhanced’ or ‘Synthetic Content’, and to add disclaimers to online advertisements and promotional material.",
   "why_it_matters": "It moved the Commission from asking parties not to use deceptive deepfakes to a positive disclosure duty for all synthetic campaign content.",
   "status_note": "Tightened by the advisory of October 2025.",
-  "primary_url": "",
-  "secondary_url": "https://www.newsonair.gov.in/eci-directs-political-parties-to-label-ai-generated-synthetic-content-in-campaigns",
+  "primary_url": "https://www.newsonair.gov.in/eci-directs-political-parties-to-label-ai-generated-synthetic-content-in-campaigns",
+  "secondary_url": null,
   "quote": "",
   "feature": false
  },
@@ -3714,7 +3714,7 @@
   "summary": "Invoking Article 324 of the Constitution, the Election Commission required AI-generated or altered campaign material to carry a label covering at least 10 per cent of the visible area, or the first 10 per cent of an audio clip, with the generating entity disclosed in metadata or caption. Parties must remove misleading synthetic content from official handles within three hours and keep internal records of AI-generated material.",
   "why_it_matters": "The quantified label standard mirrored MeitY’s draft amendment to the IT Rules published the same week, so election law and intermediary law converged on one labelling test.",
   "status_note": "Applies to elections held after its issue. Followed by the advisory of 19 April 2026 for the 2026 Assembly elections.",
-  "primary_url": "",
+  "primary_url": "https://www.newsonair.gov.in/ec-issues-fresh-guidelines-on-ai-and-synthetic-content-use-in-bihar-poll-campaigns",
   "secondary_url": "https://www.businesstoday.in/india/story/eci-mandates-clear-labelling-of-ai-generated-content-in-political-campaigns-499535-2025-10-24",
   "quote": "",
   "feature": false
@@ -3759,7 +3759,7 @@
   "summary": "Universal Music Group settled its copyright suit against the AI music generator Udio, taking a compensatory payment and granting recorded music and publishing licences for a subscription platform planned for 2026, with fingerprinting and filtering added to the existing service. The suit was one of two brought through the RIAA by the three major record companies against Udio and Suno over training on their recordings.",
   "why_it_matters": "It turned a major training lawsuit over sound recordings into a licence, while a fair use ruling is still awaited in the remaining Suno case.",
   "status_note": "UMG and Sony v Suno continues before Judge F. Dennis Saylor IV in the District of Massachusetts. On 18 August 2026 he allowed a DMCA section 1201(a) claim over alleged circumvention of YouTube’s anti-download measures and refused to add 61,026 recordings to the 560 in suit. Fact discovery was to close on 30 September 2026, with summary judgment motions on fair use expected to follow.",
-  "primary_url": "",
+  "primary_url": "https://tools.prnewswire.com/en-us/live/20813/release/20251029EN10848",
   "secondary_url": "https://www.musicbusinessworldwide.com/universal-music-settles-udio-lawsuit-strikes-deal-for-licensed-ai-music-platform",
   "quote": "",
   "feature": false
@@ -4044,7 +4044,7 @@
   "summary": "Court filings disclosed that Character.AI and Google had agreed in principle to settle suits by families in several US states alleging that companion chatbots contributed to teenagers’ suicides and psychological harm, including the case of 14-year-old Sewell Setzer III. Terms were not disclosed and no liability was admitted; Character.AI had announced in October 2025 that under-18s would be barred from open-ended chats.",
   "why_it_matters": "Settlement leaves undecided whether chatbot output is a product for strict liability purposes or protected speech, so the safety changes came from litigation pressure without a merits ruling.",
   "status_note": "Settlement terms confidential.",
-  "primary_url": "",
+  "primary_url": "https://storage.courtlistener.com/recap/gov.uscourts.flmd.433581/gov.uscourts.flmd.433581.242.0_2.pdf",
   "secondary_url": "https://fortune.com/2026/01/08/google-character-ai-settle-lawsuits-teenage-child-suicides-chatbots/",
   "quote": "",
   "feature": false
@@ -4269,7 +4269,7 @@
   "summary": "The Competition Commission issued a guidance note asking boards and management to review AI tools at the development, deployment and monitoring stages for hidden anti-competitive outcomes, and to be transparent about AI-driven pricing and ranking. The CCI Chairperson described it publicly on 16 March 2026 as already issued.",
   "why_it_matters": "A documented self-audit, or its absence, is likely to become relevant to intent and penalty when the CCI examines algorithmic conduct.",
   "status_note": "Advisory, non-binding.",
-  "primary_url": "",
+  "primary_url": "https://www.cci.gov.in/economics-research/market-studies/details/47/0",
   "secondary_url": "https://www.lokmattimes.com/business/cci-issues-guidance-note-advising-enterprises-to-conduct-self-audits-on-ai-tools-to-avoid-competition-risks",
   "quote": "",
   "feature": false
@@ -4419,7 +4419,7 @@
   "summary": "The Karnataka State Policy and Planning Commission submitted a draft Responsible Social Media and Digital Safety Bill 2026 to the Chief Minister, under a covering letter dated 10 April 2026. As reported, it would require platforms to label AI-generated and manipulated content, set short takedown windows, and provide for fines, suspension of non-compliant services and action against individuals spreading harmful content.",
   "why_it_matters": "A state labelling mandate would overlap with the Union’s February 2026 rules and raise a repugnancy question under Article 254.",
   "status_note": "Draft from a state planning body, not a government bill; it had not been introduced in the legislature as of November 2026. It follows the contested 2025 misinformation Bill. In July 2026 the state announced points of contact and a rapid response channel with platforms; reports of that step do not say what became of the draft.",
-  "primary_url": "",
+  "primary_url": "https://s3.ap-south-1.amazonaws.com/media.thesouthfirst.com/wp-content/uploads/2026/04/Submission-of-Draft-Legislative-Bill-%E2%80%93-Karnataka-Responsible-Social-Media-Digital-Safety-Bill-2026-letter.pdf",
   "secondary_url": "https://thesouthfirst.com/karnataka/karnataka-proposes-bill-to-tackle-misinformation-deepfakes-online-harassment/",
   "quote": "",
   "feature": false
@@ -4486,15 +4486,15 @@
  },
  {
   "id": 230,
-  "date": "2026-05-01",
-  "date_precision": "month",
+  "date": "2026-05-11",
+  "date_precision": "day",
   "title": "China: State Council work plan commits to comprehensive AI legislation",
   "type": "policy",
   "jurisdiction": "China",
   "summary": "The State Council’s 2026 legislative work plan called for improving AI governance and accelerating comprehensive legislation on AI, renewing a commitment that first appeared in its 2023 plan. The National People’s Congress Standing Committee again listed AI legislation only as a preliminary review item, and no draft text had been published by late October 2026.",
   "why_it_matters": "Nine years after the 2017 plan promised AI laws by 2025, China’s regime still consists of agency measures plus one statutory article.",
   "status_note": "No draft published as of November 2026. On 3 November 2026 the NDRC said work on a basic comprehensive AI law would be accelerated, with incident reporting duties, a transition period and sandboxes.",
-  "primary_url": "",
+  "primary_url": "https://www.gov.cn/zhengce/content/202605/content_7068345.htm",
   "secondary_url": "https://china-briefing.com/news/china-ai-regulation-2026-new-laws-rules",
   "quote": "",
   "feature": false
