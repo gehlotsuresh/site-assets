@@ -240,21 +240,6 @@
   "feature": false
  },
  {
-  "id": 8,
-  "date": "2018-10-15",
-  "date_precision": "day",
-  "title": "Marda: AI policy in India must reckon with the limits of machine learning",
-  "type": "scholarship",
-  "jurisdiction": "India",
-  "summary": "Vidushi Marda, writing in Philosophical Transactions of the Royal Society A (vol 376, issue 2133), argues that Indian AI policy should build the technical limits of machine learning into its design instead of treating the harms of data-driven decisions as a later add-on. She offers a three-stage frame (data, model, application) and tests it against sectoral deployments in India.",
-  "why_it_matters": "An early peer-reviewed critique of the NITI Aayog era of AI policy, and the starting point for the rights-first line later taken up by Joshi and by the Internet Freedom Foundation.",
-  "status_note": "",
-  "primary_url": "https://doi.org/10.1098/rsta.2018.0087",
-  "secondary_url": "",
-  "quote": "",
-  "feature": false
- },
- {
   "id": 2006,
   "date": "2018-12-04",
   "date_precision": "day",
@@ -491,36 +476,6 @@
   "status_note": "Good law; followed in later Delhi High Court decisions and reflected in the 2025 CRI Guidelines.",
   "primary_url": "https://future.indiankanoon.org/doc/90686424/",
   "secondary_url": "https://www.lkslaw.com/insights/articles/patentability-of-computer-related-inventions",
-  "quote": "",
-  "feature": false
- },
- {
-  "id": 17,
-  "date": "2020-01-03",
-  "date_precision": "day",
-  "title": "Parsheera: facial recognition in India is spreading without legal checks",
-  "type": "scholarship",
-  "jurisdiction": "India",
-  "summary": "Smriti Parsheera (then at NIPFP) summarises her Data Governance Network paper 'Adoption and regulation of facial recognition technologies in India: Why and why not?'. Her case is that state and private use is growing with untested benefits and uncounted costs, and that the then draft Personal Data Protection Bill, with its wide law-enforcement exemptions, would not cure this; proportionality review and developer transparency are needed as well.",
-  "why_it_matters": "The standard first reference on facial recognition and Indian law; later work by Vidhi, CIS and IFF builds on its point that a data protection statute is necessary but not sufficient.",
-  "status_note": "Date is that of the author's Leap Blog essay presenting the paper; the working paper's own release date was not confirmed.",
-  "primary_url": "https://blog.theleapjournal.org/2020/01/facial-recognition-technologies-in.html",
-  "secondary_url": "",
-  "quote": "",
-  "feature": false
- },
- {
-  "id": 18,
-  "date": "2020-01-27",
-  "date_precision": "day",
-  "title": "Marda and Narayan: the data behind Delhi's predictive policing",
-  "type": "scholarship",
-  "jurisdiction": "India",
-  "summary": "Vidushi Marda and Shivangi Narayan's paper at the ACM FAT* 2020 conference studies the data that feeds Delhi Police's predictive policing system. It is an empirical study of how the inputs to that system are produced, written from fieldwork and not from vendor claims.",
-  "why_it_matters": "One of the few empirical studies of algorithmic policing in India, and the evidentiary base for later calls (including the 2026 IFF and CSOH report) to prohibit predictive policing.",
-  "status_note": "Publication details confirmed from the Crossref record (DOI 10.1145/3351095.3372865); the summary of content is limited to what the title and venue establish.",
-  "primary_url": "https://doi.org/10.1145/3351095.3372865",
-  "secondary_url": "",
   "quote": "",
   "feature": false
  },
@@ -2505,21 +2460,6 @@
   "feature": false
  },
  {
-  "id": 100,
-  "date": "2024-09-06",
-  "date_precision": "day",
-  "title": "FPF (Mohamed): five ways the DPDP Act shapes AI development in India",
-  "type": "scholarship",
-  "jurisdiction": "India",
-  "summary": "Bilal Mohamed of the Future of Privacy Forum identifies five features of the Digital Personal Data Protection Act, 2023 that bear on AI: consent-centred processing, the section 3(c)(ii) exclusion of personal data made public by the data principal or under legal obligation, the research exemption, limited territorial reach and the Significant Data Fiduciary tier. He notes the public-data exclusion is wider than comparable carve-outs in Singapore, Canada or China and has no GDPR equivalent, which eases training on scraped data.",
-  "why_it_matters": "A clear statement of the permissive reading of section 3(c)(ii), which Darugar and Rajkotwala contest in 2026.",
-  "status_note": "",
-  "primary_url": "https://fpf.org/blog/five-ways-in-which-the-dpdpa-could-shape-the-development-of-ai-in-india/",
-  "secondary_url": "",
-  "quote": "",
-  "feature": false
- },
- {
   "id": 101,
   "date": "2024-09-22",
   "date_precision": "day",
@@ -2651,21 +2591,6 @@
   "status_note": "MeitY filed a status report dated 24 March 2025 recording discussion of mandatory labelling; final disposal of the petitions could not be confirmed.",
   "primary_url": "https://delhihighcourt.nic.in/app/showlogo/100018561732281370348_21590_155962023.pdf/2024",
   "secondary_url": "https://www.verdictum.in/court-updates/high-courts/deepfake-central-government-committee-chaitnaya-rohilla-rajat-sharma-v-union-of-india-1558673",
-  "quote": "",
-  "feature": false
- },
- {
-  "id": 108,
-  "date": "2024-11-21",
-  "date_precision": "day",
-  "title": "Mohanty and Sahu (Carnegie India): India's Advance on AI Regulation",
-  "type": "scholarship",
-  "jurisdiction": "India",
-  "summary": "Amlan Mohanty and Shatakratu Sahu synthesise government, industry and civil society positions and conclude that India should not enact a comprehensive AI law for now. They recommend mapping gaps in existing law, targeted amendments (including to the IT Act's intermediary liability scheme so it fits the AI value chain), voluntary commitments, a national AI safety institute and a whole-of-government structure with sectoral regulators in the lead.",
-  "why_it_matters": "The fullest statement of the 'amend existing law, no AI Act yet' position, and close in approach to MeitY's AI Governance Guidelines of November 2025; critics such as Joshi and IFF answer it.",
-  "status_note": "",
-  "primary_url": "https://carnegieendowment.org/research/2024/11/indias-advance-on-ai-regulation",
-  "secondary_url": "",
   "quote": "",
   "feature": false
  },
@@ -3071,21 +2996,6 @@
   "status_note": "Ongoing. On 22 June 2026 the court allowed California FEHA claims and an ADA claim to proceed on a third amended complaint and struck a new theory that Workday was liable as an employer.",
   "primary_url": "https://cases.justia.com/federal/district-courts/california/candce/3:2023cv00770/408645/128/0.pdf",
   "secondary_url": "https://www.hklaw.com/en/insights/publications/2025/05/federal-court-allows-collective-action-lawsuit-over-alleged",
-  "quote": "",
-  "feature": false
- },
- {
-  "id": 134,
-  "date": "2025-05-19",
-  "date_precision": "day",
-  "title": "Jha and Jutte: does section 52 cover machine learning? ANI v OpenAI",
-  "type": "scholarship",
-  "jurisdiction": "India",
-  "summary": "Pragya Jha and Bernd Justin Jutte (University College Dublin), on the Kluwer Copyright Blog, set out the two academic positions before the Delhi High Court in ANI v OpenAI. Scaria treats training as non-expressive use akin to human learning that section 52 of the Copyright Act, 1957 can cover; Adarsh Ramanujan treats data collection and training as expressive reproduction that infringes unless a section 52 exception is shown. India has no express text and data mining exception.",
-  "why_it_matters": "The clearest neutral account of the section 52 dispute; the authors say Scaria describes the law as it should be and Ramanujan the law as it stands.",
-  "status_note": "",
-  "primary_url": "https://legalblogs.wolterskluwer.com/copyright-blog/does-human-learning-equal-machine-learning-high-court-of-delhi-to-rule-on-lawfulness-of-tdm-for-machine-learning/",
-  "secondary_url": "",
   "quote": "",
   "feature": false
  },
@@ -3765,21 +3675,6 @@
   "feature": false
  },
  {
-  "id": 166,
-  "date": "2025-10-19",
-  "date_precision": "day",
-  "title": "Juvekar et al: Are LLMs Court-Ready? Frontier models on Indian law",
-  "type": "scholarship",
-  "jurisdiction": "India",
-  "summary": "Kush Juvekar, Arghya Bhattacharya, Sai Khadloya and Utkarsh Saxena test frontier LLMs on Indian national and state legal examinations and on lawyer-graded Supreme Court Advocate-on-Record answers. The models clear objective papers at or above topper level but fall short on long-form answers, with recurring failures in procedure and format, accuracy of citations and forum-appropriate drafting.",
-  "why_it_matters": "Gives the Indian debate on AI in courts and practice an empirical base specific to Indian law, in place of borrowed US bar-exam results.",
-  "status_note": "",
-  "primary_url": "https://arxiv.org/abs/2510.17900",
-  "secondary_url": "",
-  "quote": "none surpasses the human topper on long-form reasoning",
-  "feature": false
- },
- {
   "id": 167,
   "date": "2025-10-21",
   "date_precision": "day",
@@ -4020,21 +3915,6 @@
   "feature": false
  },
  {
-  "id": 183,
-  "date": "2025-11-27",
-  "date_precision": "day",
-  "title": "Gupta and Kumar (IFF): Green light for AI, orange for rights",
-  "type": "scholarship",
-  "jurisdiction": "India",
-  "summary": "Apar Gupta and Naman Kumar of the Internet Freedom Foundation argue that MeitY's India AI Governance Guidelines of 5 November 2025 create a presumption in favour of deployment by resting on voluntary self-regulation and existing law. They call for a statutory basis, binding duties for state use of AI in welfare, policing and digital public infrastructure, and independent oversight.",
-  "why_it_matters": "The principal civil society reply to the guidelines and to the Carnegie India line that a dedicated law can wait.",
-  "status_note": "",
-  "primary_url": "https://m.thewire.in/article/rights/green-light-for-ai-orange-for-rights",
-  "secondary_url": "",
-  "quote": "",
-  "feature": false
- },
- {
   "id": 184,
   "date": "2025-12-02",
   "date_precision": "day",
@@ -4170,21 +4050,6 @@
   "feature": false
  },
  {
-  "id": 192,
-  "date": "2025-12-18",
-  "date_precision": "day",
-  "title": "Kashyap (SCRIPTed): India needs a dedicated synthetic media statute",
-  "type": "scholarship",
-  "jurisdiction": "India",
-  "summary": "Sommya Kashyap, in SCRIPTed, reviews the IT Act, 2000, the Bharatiya Nyaya Sanhita, 2023, data protection law and the personality-rights injunctions of the High Courts and finds they cover deepfake harms only in part and are weakly enforced. She proposes a dedicated Synthetic Media Regulation Act with graduated penalties, platform duties, victim compensation and safe harbour for legitimate uses.",
-  "why_it_matters": "A peer-reviewed argument for subject-specific legislation, against the prevailing preference for amending the IT Rules.",
-  "status_note": "DOI 10.2218/scrip.22.2.2025.12004.",
-  "primary_url": "https://journals.ed.ac.uk/script-ed/article/view/12004",
-  "secondary_url": "",
-  "quote": "",
-  "feature": false
- },
- {
   "id": 193,
   "date": "2025-12-23",
   "date_precision": "day",
@@ -4272,36 +4137,6 @@
   "primary_url": "https://www.livelaw.in/pdf_upload/deepak-shivkumar-bahry-vs-heart-soul-entertainment-ltd-647256.pdf",
   "secondary_url": "https://www.livelaw.in/high-court/bombay-high-court/ai-generated-submissions-litigant-costs-imposed-519310",
   "quote": "",
-  "feature": false
- },
- {
-  "id": 198,
-  "date": "2026-01-08",
-  "date_precision": "day",
-  "title": "Samal: publicity rights and the draft IT Rules both miss deepfake harm",
-  "type": "scholarship",
-  "jurisdiction": "India",
-  "summary": "Adyasha Samal, for the Oxford Human Rights Hub, argues that neither route India has taken fits the problem. Personality-rights litigation blends passing off with privacy, favours celebrities with resources and supports wide ex parte injunctions; MeitY's proposed 'synthetically generated information' amendments turn on technical alteration and not deception, burden intermediaries and not model developers or malicious creators, and may not reach generative AI services at all.",
-  "why_it_matters": "A doctrinally careful critique of both limbs of India's deepfake response, written before the amended IT Rules were finalised in February 2026.",
-  "status_note": "",
-  "primary_url": "https://ohrh.law.ox.ac.uk/indias-deepfake-dilemma-why-publicity-rights-and-the-proposed-intermediary-rules-both-miss-the-mark/",
-  "secondary_url": "",
-  "quote": "",
-  "feature": false
- },
- {
-  "id": 199,
-  "date": "2026-01-13",
-  "date_precision": "day",
-  "title": "Darugar and Rajkotwala: limits of the DPDP public-data exclusion for AI",
-  "type": "scholarship",
-  "jurisdiction": "India",
-  "summary": "Sarrah Darugar and Mustafa Rajkotwala, in the Law School Policy Review, argue that section 3(c)(ii) of the DPDP Act cannot be read as open permission to train on public personal data. Where excluded public data is mixed with protected data, or research-framed processing under section 17(2)(b) moves into decisions about people, the exclusion may stop covering the pipeline; they ask the Data Protection Board for guidance.",
-  "why_it_matters": "Answers the permissive reading recorded by FPF and frames the question the Board will face once AI training complaints arrive.",
-  "status_note": "",
-  "primary_url": "https://lawschoolpolicyreview.com/2026/01/13/publicly-available-data-under-the-dpdp-act-the-limits-of-exemptions-in-ai-driven-processing/",
-  "secondary_url": "",
-  "quote": "public availability alone cannot operate as a blanket permission for unrestricted AI training",
   "feature": false
  },
  {
@@ -4436,21 +4271,6 @@
   "status_note": "Remitted to the UKIPO to assess the remaining patentability requirements.",
   "primary_url": "https://caselaw.nationalarchives.gov.uk/uksc/2026/3/press-summary",
   "secondary_url": "",
-  "quote": "",
-  "feature": false
- },
- {
-  "id": 209,
-  "date": "2026-02-12",
-  "date_precision": "day",
-  "title": "IFF and CSOH report: AI Governance at the Edge of Democratic Backsliding",
-  "type": "scholarship",
-  "jurisdiction": "India",
-  "summary": "Released by the Internet Freedom Foundation and the Center for the Study of Organized Hate before the India AI Impact Summit, the report documents generative AI used against religious minorities, opaque state systems in surveillance, welfare and electoral rolls, and the censorship risk in the synthetic-content rules. It urges a ban on predictive policing and biometric mass surveillance and binding, independently overseen rules for public-sector AI.",
-  "why_it_matters": "The most detailed rights-based dissent from India's voluntary framework, timed to the summit India hosted.",
-  "status_note": "",
-  "primary_url": "https://internetfreedom.in/joint-report-india-ai-impact-summit-2026-ai-governance-at-the-edge-of-democratic-backsliding/",
-  "secondary_url": "https://www.newslaundry.com/2026/02/14/ahead-of-ai-summit-report-raises-concerns-about-indias-ai-governance-democratic-backsliding",
   "quote": "",
   "feature": false
  },
