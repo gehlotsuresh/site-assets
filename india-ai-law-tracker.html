@@ -39,6 +39,10 @@
   .top { grid-column:1 / -1; display:flex; flex-wrap:wrap; align-items:baseline; gap:0.4rem 1.2rem; margin:0 0 3rem; padding-right:2.5rem; }
   .top .home { font-size:0.95rem; color:var(--muted); }
   .top h1 { font-weight:600; font-size:1.15rem; line-height:1.3; margin:0; }
+  .sub { flex-basis:100%; margin:0.5rem 0 0; font-size:0.95rem; font-style:italic; color:var(--muted); }
+  .sub a { color:var(--muted); }
+  .sub a:hover { color:var(--ink); }
+  footer .sub { margin:0 0 0.9rem; }
   .pick { margin-left:auto; display:flex; gap:0.2rem; font-family:var(--mono); font-size:0.72rem; letter-spacing:0.12em; text-transform:uppercase; }
   .pick button { font:inherit; letter-spacing:inherit; text-transform:inherit; color:var(--muted); background:none; border:0; border-bottom:1px solid transparent; padding:0.2rem 0.4rem; cursor:pointer; }
   .pick button:hover { color:var(--ink); }
@@ -117,6 +121,7 @@
       <button type="button" data-v="india" aria-pressed="false">India</button>
       <button type="button" data-v="f" aria-pressed="false">Landmarks</button>
     </div>
+    <p class="sub"><a href="https://seriouslysuresh.substack.com/subscribe" rel="noopener">Regulatory updates, for as long as humans are still writing them.</a></p>
   </header>
   <nav class="rail" aria-label="Jump to year"><a href="#y2026" data-y="2026">2026</a><a href="#y2025" data-y="2025">2025</a><a href="#y2024" data-y="2024">2024</a><a href="#y2023" data-y="2023">2023</a><a href="#y2022" data-y="2022">2022</a><a href="#y2021" data-y="2021">2021</a><a href="#y2020" data-y="2020">2020</a><a href="#y2019" data-y="2019">2019</a><a href="#y2018" data-y="2018">2018</a><a href="#y2017" data-y="2017">2017</a></nav>
   <main>
@@ -673,6 +678,7 @@
 </div></section>
     <p class="empty" id="empty" hidden>Nothing to show.</p>
     <footer>
+      <p class="sub"><a href="https://seriouslysuresh.substack.com/subscribe" rel="noopener">Regulatory updates, for as long as humans are still writing them.</a></p>
       <p>A filled dot marks an Indian entry. Each title links to the Act, order, judgment or original post. Where only press coverage could be reached, the entry says so under More. This is a reading aid, not legal advice. Last updated 29 November 2026.</p>
       <p>Corrections: <a href="mailto:sg@sureshgehlot.com?subject=Tracking%20AI%20Law">sg@sureshgehlot.com</a></p>
     </footer>
