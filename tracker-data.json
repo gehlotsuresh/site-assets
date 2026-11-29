@@ -5484,7 +5484,7 @@
   "summary": "On a reference from the Budapest Regional Court about Google's Gemini chatbot, First Advocate General Szpunar advised that the two questions on training are inadmissible as hypothetical, but added that using protected works to train a language model is, as a rule, permitted by the text and data mining exception in Article 4 of Directive 2019/790. A chatbot's answer may nonetheless infringe the press publishers' right in Article 15 where it accessed the publication unlawfully, for example by getting round a paywall, or reuses its form of expression so recognisably that the user need not go to the original. He would hold the provider liable where such acts are inherent in its business model or it lacks effective countermeasures.",
   "why_it_matters": "If the Court follows it, EU law will separate training (broadly permitted subject to opt-out) from retrieval-based outputs (potentially infringing), a distinction of direct use in the ANI v OpenAI litigation in Delhi.",
   "status_note": "Opinion only, not binding; the Court's judgment was awaited as of late November 2026.",
-  "primary_url": "https://curia.europa.eu/site/jcms/p1_1000088855",
+  "primary_url": "https://curia.europa.eu/site/upload/docs/application/pdf/2026-11/cp260155en.pdf",
   "secondary_url": "https://curia.europa.eu/site/jcms/p1_1000088866/en/",
   "quote": "",
   "feature": true
