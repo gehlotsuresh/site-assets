@@ -90,13 +90,13 @@
   </entry>
   <entry>
     <id>tag:sureshgehlot.com,2026:tracking-ai-law-267</id>
-    <title>Vijay Deverakonda personality rights order: AI deepfakes and 72-hour takedowns</title>
+    <title>Vijay Deverakonda personality rights order: AI deepfakes restrained</title>
     <link rel="alternate" type="text/html" href="https://sureshgehlot.com/india-ai-law-tracker/#e267"/>
     <published>2026-11-29T00:00:00Z</published>
     <updated>2026-11-29T00:00:00Z</updated>
     <category term="Case"/>
     <category term="India"/>
-    <summary>Justice Vikas Mahajan of the Delhi High Court restrained named and John Doe defendants from exploiting actor Vijay Deverakonda’s name, voice and likeness, including through AI, deepfakes and face morphing, and directed Meta, Google and X to remove listed content, with marketplaces and domain registrars given 72-hours. The court refused ex parte relief on a passing off claim over the nickname ‘Rowdy’ for want of proof of secondary meaning.</summary>
+    <summary>Justice Vikas Mahajan of the Delhi High Court restrained named and John Doe defendants from exploiting actor Vijay Deverakonda’s name, voice and likeness, including through AI, deepfakes and face morphing, and directed Meta, Google and X to take down listed content, giving online marketplaces, domain name registrars, and MeitY and DoT (for ISP blocking) 72 hours from receiving the order. The court refused ex parte relief on a passing off claim over the nickname ‘Rowdy’ for want of proof of secondary meaning.</summary>
   </entry>
   <entry>
     <id>tag:sureshgehlot.com,2026:tracking-ai-law-266</id>
@@ -456,7 +456,7 @@
     <updated>2026-11-29T00:00:00Z</updated>
     <category term="Case"/>
     <category term="India"/>
-    <summary>Justice Ravi Krishan Kapur of the Calcutta High Court dismissed IndiaMART’s interim application complaining that ChatGPT left its listings out of responses. The court held that ChatGPT is prima facie an ‘originator’ under section 2(1)(za) of the IT Act and not an intermediary, so the non-discrimination duty in rule 3(1)(n) of the IT Rules 2021 did not apply, and that no one has a right to visibility on a private AI platform. Citation: 2026 SCC OnLine Cal 5738.</summary>
+    <summary>Justice Ravi Krishan Kapur of the Calcutta High Court dismissed IndiaMART’s interim application complaining that ChatGPT left its listings out of responses. The court held that ChatGPT is prima facie an ‘originator’ under section 2(1)(za) of the IT Act rather than an intermediary, leaving the question to trial on expert evidence, and that even if it were an intermediary, IndiaMART had shown no legal right that was infringed. Citation: 2026 SCC OnLine Cal 5738.</summary>
   </entry>
   <entry>
     <id>tag:sureshgehlot.com,2026:tracking-ai-law-2073</id>

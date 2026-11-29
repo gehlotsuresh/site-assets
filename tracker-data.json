@@ -205,11 +205,11 @@
    "link": "https://sureshgehlot.com/india-ai-law-tracker/#e267",
    "date": "2026-10-08",
    "date_precision": "day",
-   "title": "Vijay Deverakonda personality rights order: AI deepfakes and 72-hour takedowns",
+   "title": "Vijay Deverakonda personality rights order: AI deepfakes restrained",
    "kind": "Case",
    "jurisdiction": "India",
-   "summary": "Justice Vikas Mahajan of the Delhi High Court restrained named and John Doe defendants from exploiting actor Vijay Deverakonda’s name, voice and likeness, including through AI, deepfakes and face morphing, and directed Meta, Google and X to remove listed content, with marketplaces and domain registrars given 72-hours. The court refused ex parte relief on a passing off claim over the nickname ‘Rowdy’ for want of proof of secondary meaning.",
-   "why_it_matters": "It shows the personality rights template is now routine, with fixed platform timelines, while courts have begun to separate persona claims from weaker trade mark style claims.",
+   "summary": "Justice Vikas Mahajan of the Delhi High Court restrained named and John Doe defendants from exploiting actor Vijay Deverakonda’s name, voice and likeness, including through AI, deepfakes and face morphing, and directed Meta, Google and X to take down listed content, giving online marketplaces, domain name registrars, and MeitY and DoT (for ISP blocking) 72 hours from receiving the order. The court refused ex parte relief on a passing off claim over the nickname ‘Rowdy’ for want of proof of secondary meaning.",
+   "why_it_matters": "It shows the personality rights template is now routine, with fixed takedown timelines for marketplaces and registrars, while courts have begun to separate persona claims from weaker trade mark style claims.",
    "status": "Interim order of 8 October 2026 in CS(COMM) 1098/2026; next listed on 2 February 2027.",
    "see_also": [
     156,
@@ -218,7 +218,7 @@
    "source_url": "https://www.livelaw.in/pdf_upload/2026/10/10/2-705619.pdf",
    "coverage_url": "https://www.livelaw.in/high-court/delhi-high-court/delhi-high-court-protects-actor-vijay-deverakondas-personality-rights-against-ai-deepfakes-obscene-content-554006",
    "added": "2026-11-29",
-   "revised": null,
+   "revised": "2026-11-29",
    "copy": {
     "url": "https://docs.sureshgehlot.com/tal-267.pdf",
     "pages": 30,
@@ -1031,8 +1031,8 @@
    "title": "IndiaMART v OpenAI: Calcutta HC says ChatGPT is prima facie an originator",
    "kind": "Case",
    "jurisdiction": "India",
-   "summary": "Justice Ravi Krishan Kapur of the Calcutta High Court dismissed IndiaMART’s interim application complaining that ChatGPT left its listings out of responses. The court held that ChatGPT is prima facie an ‘originator’ under section 2(1)(za) of the IT Act and not an intermediary, so the non-discrimination duty in rule 3(1)(n) of the IT Rules 2021 did not apply, and that no one has a right to visibility on a private AI platform. Citation: 2026 SCC OnLine Cal 5738.",
-   "why_it_matters": "It is the first Indian ruling on whether a generative AI service is an intermediary, and a finding that it originates content cuts both ways: no due diligence duties, but also no section 79 safe harbour for outputs.",
+   "summary": "Justice Ravi Krishan Kapur of the Calcutta High Court dismissed IndiaMART’s interim application complaining that ChatGPT left its listings out of responses. The court held that ChatGPT is prima facie an ‘originator’ under section 2(1)(za) of the IT Act rather than an intermediary, leaving the question to trial on expert evidence, and that even if it were an intermediary, IndiaMART had shown no legal right that was infringed. Citation: 2026 SCC OnLine Cal 5738.",
+   "why_it_matters": "It is the first Indian ruling, if only prima facie, on whether a generative AI service is an intermediary, and treating it as an originator cuts both ways: no intermediary due diligence duties, but also no section 79 safe harbour for outputs.",
    "status": "Prima facie view only; the court left the classification to trial with expert evidence.",
    "see_also": [
     251,
@@ -1041,7 +1041,7 @@
    "source_url": "https://www.livelaw.in/pdf_upload/2026/06/05/display-678074.pdf",
    "coverage_url": "https://www.scconline.com/blog/post/2026/06/03/chatgpt-intermediary-originator-it-act-calcutta-high-court/",
    "added": "2026-11-29",
-   "revised": null,
+   "revised": "2026-11-29",
    "copy": {
     "url": "https://docs.sureshgehlot.com/tal-1034.pdf",
     "pages": 15,
@@ -1259,10 +1259,10 @@
    "link": "https://sureshgehlot.com/india-ai-law-tracker/#e2074",
    "date": "2026-04-19",
    "date_precision": "day",
-   "title": "ECI advisory for 2026 Assembly elections: AI labels and three-hour takedowns",
-   "kind": "Advisory",
+   "title": "ECI press note for 2026 Assembly polls: AI labels and three-hour action on unlawful content",
+   "kind": "Regulator",
    "jurisdiction": "India",
-   "summary": "For the 2026 general and bye-elections, the Election Commission advised parties and candidates to label election content as AI-generated, digitally enhanced or synthetic, to name the originating entity, and to act on flagged unlawful AI content within three hours.",
+   "summary": "For the 2026 Assembly general elections and bye-elections, the Election Commission said misleading or unlawful AI-generated content must be acted on within three hours of being brought to the notice of social media platforms, and that parties, candidates and campaign representatives must label AI-altered campaign content ‘AI-Generated’, ‘Digitally Enhanced’ or ‘Synthetic Content’ and disclose the originating entity.",
    "why_it_matters": "It carries the IT Rules’ three-hour takedown standard into campaign conduct.",
    "status": "Applied to the 2026 Assembly elections in Assam, Kerala, Puducherry, Tamil Nadu and West Bengal.",
    "see_also": [
@@ -1273,7 +1273,7 @@
    "source_url": "https://ceolakshadweep.gov.in/Users/download_pdf_draft_roll_2024/R2VuZXJhbCBFbGVjdGlvbnMgYW5kIGJ5ZS1lbGVjdGlvbnMgMjAyNiBFQ0kgYWN0aW9uIG9uIHVubGF3ZnVsIHNvY2lhbCBtZWRpYSBjb250ZW50LnBkZg==",
    "coverage_url": "https://www.businesstoday.in/india/story/eci-tightens-watch-on-unlawful-social-media-content-ahead-of-2026-polls-526381-2026-04-19",
    "added": "2026-11-29",
-   "revised": null
+   "revised": "2026-11-29"
   },
   {
    "id": 227,
@@ -2492,7 +2492,7 @@
    "title": "X v Union of India (Madras HC): MeitY SOP for 24-hour image takedown",
    "kind": "Case",
    "jurisdiction": "India",
-   "summary": "In WP 25017 of 2025, brought by a woman advocate whose intimate images were circulating online, the Madras High Court had asked MeitY to set out what a victim should do. On 22 October 2025 Justice M. Dhandapani recorded that the Centre had put in place a standard operating procedure under which intermediaries must remove such content, including artificially morphed images, within 24-hours of a report.",
+   "summary": "In WP 25017 of 2025, brought by a woman advocate whose intimate images were circulating online, the Madras High Court had asked MeitY to set out what a victim should do. On 22 October 2025 Justice M. Dhandapani recorded that the Centre had put in place a standard operating procedure under which intermediaries must remove such content, including artificially morphed images, within 24 hours of a report.",
    "why_it_matters": "A single writ petition produced a nationwide executive procedure for intimate image and morphed image takedown, showing how High Courts are shaping deepfake remedies.",
    "status": "SOP reported to be in place.",
    "see_also": [
@@ -2501,7 +2501,7 @@
    "source_url": "https://www.livelaw.in/pdf_upload/x-v-union-of-india-and-others-627681.pdf",
    "coverage_url": "https://www.livelaw.in/amp/high-court/madras-high-court/madras-high-court-non-consensual-intimate-images-meity-sop-307655",
    "added": "2026-11-29",
-   "revised": null,
+   "revised": "2026-11-29",
    "copy": {
     "url": "https://docs.sureshgehlot.com/tal-168.pdf",
     "pages": 11,
