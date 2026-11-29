@@ -4935,21 +4935,6 @@
   "feature": false
  },
  {
-  "id": 242,
-  "date": "2026-06-20",
-  "date_precision": "day",
-  "title": "Takshashila advisory on the Draft Regulations for Use of AI in Courts, 2026",
-  "type": "scholarship",
-  "jurisdiction": "India",
-  "summary": "Bharath Reddy of the Takshashila Institution responds to the Draft Regulations for Use of Artificial Intelligence in Courts, 2026. He supports the draft's list of permitted and prohibited uses and proposes five changes: security-cleared third-party audits (clause 38), testing the quality of human oversight and not just its presence (clause 35), verification and disclosure scaled to task risk (clauses 3 and 8), a documented test for residual bias (clause 6) and vendor incentives (clause 46).",
-  "why_it_matters": "Shows the Indian court-AI debate moving from principle (Vidhi, 2021) to clause-level drafting.",
-  "status_note": "The draft Regulations were issued by the Supreme Court of India for comment. Their status as of November 2026 was not confirmed.",
-  "primary_url": "https://takshashila.org.in/content/publications/policy-advisory-draft-regulations-ai-courts.html",
-  "secondary_url": "",
-  "quote": "",
-  "feature": false
- },
- {
   "id": 243,
   "date": "2026-06-24",
   "date_precision": "day",
