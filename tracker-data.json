@@ -2934,8 +2934,8 @@
   "summary": "After a consultation paper of 13 November 2024 and Board approval, SEBI notified amendments to the Intermediaries Regulations, 2008 and the Stock Exchanges and Clearing Corporations Regulations, 2018, with a matching change reported for the Depositories and Participants Regulations, 2018. An entity using AI or ML tools, whether built in-house or procured, is solely responsible for investor data privacy and security, for the output it relies on, and for compliance with applicable law.",
   "why_it_matters": "This is the first binding Indian rule that allocates liability for AI output, and it places it wholly on the regulated deployer regardless of who built the tool.",
   "status_note": "In force.",
-  "primary_url": "https://www.sebi.gov.in/sebi_data/meetingfiles/dec-2024/1735042007618_1.pdf",
-  "secondary_url": "https://www.azbpartners.com/?p=86615",
+  "primary_url": "https://www.sebi.gov.in/legal/regulations/feb-2025/securities-and-exchange-board-of-india-intermediaries-amendment-regulations-2025_91809.html",
+  "secondary_url": "https://www.sebi.gov.in/sebi_data/meetingfiles/dec-2024/1735042007618_1.pdf",
   "quote": "",
   "feature": false
  },
@@ -3968,7 +3968,7 @@
   "jurisdiction": "Germany",
   "summary": "The 42nd Civil Chamber of the Munich I Regional Court held that the memorisation of nine song lyrics in OpenAI's model parameters is a reproduction under section 16 of the German Copyright Act, and that their appearance in ChatGPT outputs is a further infringement for which OpenAI, not the user, is responsible. The text and data mining exception in section 44b did not apply because the works themselves, not just information about them, ended up in the model. Injunction, disclosure and damages were ordered.",
   "why_it_matters": "It is the first European judgment to treat model weights as containing a copy, the opposite conclusion to the English court's a week earlier, and it squarely limits the TDM exception.",
-  "status_note": "Not final; an appeal was expected, and its status as of November 2026 could not be confirmed.",
+  "status_note": "Not final as of November 2026.",
   "primary_url": "https://www.wipo.int/wipolex/en/judgments/details/3889",
   "secondary_url": "https://cms.law/en/deu/legal-updates/gema-vs.-openai-munich-regional-court-i-issues-landmark-copyright-decision",
   "quote": "",
@@ -3999,8 +3999,8 @@
   "summary": "MeitY notified the final Rules and commenced the 2023 Act in stages. The Data Protection Board provisions and definitions applied at once; Consent Manager registration (section 6(9) and section 27(1)(d)) follows after 12 months in November 2026; notice, consent, breach reporting, children's data, Significant Data Fiduciary duties and the repeal of section 43A of the IT Act follow after 18 months in May 2027. Significant Data Fiduciaries must check that algorithmic software handling personal data does not put data principals' rights at risk.",
   "why_it_matters": "For AI developers the substantive data duties do not bite until May 2027, and the one algorithm-specific obligation sits in a rule, not in the statute.",
   "status_note": "Phase 1 in force; phase 2 fell due in mid-November 2026; phase 3 due in mid-May 2027. Sources differ by a day (13 or 14) on the exact commencement dates.",
-  "primary_url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc20251117695301.pdf",
-  "secondary_url": "https://www.amsshardul.com/insight/enforcement-of-the-dpdp-act-and-notification-of-the-dpdp-rules/",
+  "primary_url": "https://www.meity.gov.in/documents/act-and-policies/digital-personal-data-protection-rules-2025-gDOxUjMtQWa",
+  "secondary_url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc20251117695301.pdf",
   "quote": "",
   "feature": true
  },
@@ -4014,7 +4014,7 @@
   "summary": "President Tokayev signed Law No. 230-VIII on Artificial Intelligence, in force from 18 January 2026. It sorts systems into minimum, medium and high risk, prohibits manipulative techniques, social scoring and emotion recognition without consent, and requires synthetic content to be labelled visibly and in machine-readable form. It also protects AI-assisted works only where a human made a creative contribution and permits training on works unless the rights holder has opted out in machine-readable form.",
   "why_it_matters": "A mid-sized economy enacted an AI Act modelled loosely on the EU's while also settling copyright questions that larger jurisdictions have left to litigation.",
   "status_note": "In force since 18 January 2026. Administrative fines are low, under about USD 2,000 for large enterprises.",
-  "primary_url": "",
+  "primary_url": "https://adilet.zan.kz/eng/docs/Z2500000230",
   "secondary_url": "https://www.ey.com/en_kz/technical/tax-alerts/2025/12/law-on-artificial-intelligence-kazakhstan",
   "quote": "",
   "feature": false
@@ -4479,8 +4479,8 @@
   "summary": "The India AI Impact Summit in New Delhi closed with a declaration organised around three sutras (People, Planet, Progress) and seven thematic chakras, announced on 21 February 2026 with 88 endorsing countries and organisations, a figure the government later put at 92. Associated outcomes were voluntary: a charter on democratic diffusion of AI, a Trusted AI Commons, guiding principles on resilient and efficient AI, and frontier AI commitments signed by 13 model providers.",
   "why_it_matters": "The summit shifted the series that began at Bletchley from safety commitments to development and access, and produced no binding obligations.",
   "status_note": "Political declaration; non-binding. Official sources differ on whether the summit closed on 20 or 21 February 2026.",
-  "primary_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2238195",
-  "secondary_url": "https://www.newsonair.gov.in/india-ai-impact-summit-2026-adopts-new-delhi-declaration",
+  "primary_url": "https://www.mea.gov.in/bilateral-documents.htm?dtl/40809",
+  "secondary_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2238195",
   "quote": "",
   "feature": true
  },
@@ -4539,7 +4539,7 @@
   "summary": "After Anthropic refused a 24 February ultimatum to permit all lawful uses of its models, keeping its contractual limits on domestic mass surveillance and fully autonomous weapons, Secretary Pete Hegseth directed on 27 February that it be designated a supply chain risk; the designation was formally announced on 3 March 2026, relying on 10 U.S.C. 3252 and the Federal Acquisition Supply Chain Security Act.",
   "why_it_matters": "A developer's own usage restrictions became the trigger for exclusion under procurement security statutes, raising whether the state may penalise a vendor for the limits it places on its product.",
   "status_note": "Challenged in two courts; see the litigation entry.",
-  "primary_url": "",
+  "primary_url": "https://storage.courtlistener.com/recap/gov.uscourts.cand.465515/gov.uscourts.cand.465515.1.3_2.pdf",
   "secondary_url": "https://www.defenseone.com/threats/2026/09/anthropic-lawsuit-supply-chain-risk/416252/",
   "quote": "",
   "feature": false
@@ -4644,8 +4644,8 @@
   "summary": "Anthropic announced Claude Mythos Preview on 7 April 2026 as a gated research preview and did not release it generally, later saying that models of this capability need stronger cyber safeguards first. Under Project Glasswing it gave access to twelve named launch partners (a list that includes Anthropic itself) and to over 40 other organisations that build or maintain critical software, with up to USD 100 million in usage credits. On 2 June 2026 it added about 150 organisations, taking the total to around 200.",
   "why_it_matters": "A developer decided on its own who may access a dual-use capability, a gatekeeping function that export control and critical infrastructure law would ordinarily assign to the state.",
   "status_note": "Anthropic later released a Mythos-class model generally as Claude Fable 5; on 12 June 2026 it withdrew Fable 5 and Mythos 5 after a US government export control directive, and Fable 5 returned on 1 July 2026 (see the separate entry).",
-  "primary_url": "https://www.anthropic.com/project/glasswing",
-  "secondary_url": "https://9to5mac.com/2026/06/02/anthropic-expands-glasswing-as-it-promises-public-claude-mythos-class-model-releases/",
+  "primary_url": "https://www-cdn.anthropic.com/08ab9158070959f88f296514c21b7facce6f52bc.pdf",
+  "secondary_url": "https://www.anthropic.com/project/glasswing",
   "quote": "",
   "feature": false
  },
@@ -4725,21 +4725,6 @@
   "feature": false
  },
  {
-  "id": 1033,
-  "date": "2026-04-29",
-  "date_precision": "day",
-  "title": "Maharashtra cabinet approves Maharashtra AI Policy 2026",
-  "type": "policy",
-  "jurisdiction": "India",
-  "summary": "The Maharashtra cabinet approved a state AI policy targeting Rs 10,000 crore of investment and 1.5 lakh jobs by 2031, with a State AI Data Exchange, a Rs 500 crore start-up venture fund, twelve incubators and a 20 per cent subsidy on AI adoption costs for 5,000 MSMEs.",
-  "why_it_matters": "State AI instruments in India remain promotional: the policy creates incentives and a data exchange but no enforceable duties on developers or deployers.",
-  "status_note": "Executive policy; implementing orders not reviewed.",
-  "primary_url": "",
-  "secondary_url": "https://newsonair.gov.in/maharashtra-announces-ai-policy-2026-to-boost-industry-governance-and-public-services/",
-  "quote": "",
-  "feature": false
- },
- {
   "id": 229,
   "date": "2026-04-29",
   "date_precision": "day",
@@ -4811,21 +4796,6 @@
   "status_note": "Signed by the Governor on 14 May 2026 (Chapter 131) after final legislative passage on 12 May 2026. The Act took effect on signature, and its duties apply from 1 January 2027. The Attorney General has exclusive enforcement under the Colorado Consumer Protection Act, with penalties reported at up to $20,000 per violation and a 60-day cure period until 1 January 2030; there is no new private right of action.",
   "primary_url": "https://leg.colorado.gov/laws/session-laws/SB26-189/131/download",
   "secondary_url": "https://www.afslaw.com/perspectives/alerts/colorado-replaces-its-landmark-ai-act-new-framework-what-developers-and",
-  "quote": "",
-  "feature": false
- },
- {
-  "id": 233,
-  "date": "2026-05-14",
-  "date_precision": "day",
-  "title": "Scaria: India's AI training licence proposal is an AI tax by another name",
-  "type": "scholarship",
-  "jurisdiction": "India",
-  "summary": "Arul George Scaria (NLSIU) criticises the DPIIT committee's December 2025 working paper 'One Nation, One License, One Payment', which proposes a mandatory blanket licence with statutory remuneration for AI training and no opt-out. He says it assumes infringement and market harm without evidence, leaves 'lawful access' undefined, and has no footing if training is not infringement, so it works as a levy on developers that would mostly reach large rightsholders.",
-  "why_it_matters": "The leading academic objection to India's proposed statutory licence, from the scholar who served as amicus in ANI v OpenAI.",
-  "status_note": "",
-  "primary_url": "https://infojustice.org/?p=46682",
-  "secondary_url": "https://openfuture.eu/wp-content/uploads/2026/02/251208one_nation_one_license_one_payment.pdf",
   "quote": "",
   "feature": false
  },
@@ -5205,21 +5175,6 @@
   "feature": false
  },
  {
-  "id": 256,
-  "date": "2026-08-19",
-  "date_precision": "day",
-  "title": "Bharadwaj and Shawl: DPI data is not automatically AI training data",
-  "type": "scholarship",
-  "jurisdiction": "India",
-  "summary": "Ashish Bharadwaj and Nada Shawl, for Gateway House, argue that the existence of digital public infrastructure does not make its data available for AI training. Personal data held in DPI systems still needs a lawful basis and purpose fit under the DPDP Act, 2023, and reuse raises three issues: secondary use and privacy, competition and access, and state accountability.",
-  "why_it_matters": "Applies purpose limitation to the 'DPI for AI' agenda, where policy documents tend to treat DPI datasets as a ready national resource.",
-  "status_note": "",
-  "primary_url": "https://www.gatewayhouse.in/dpi-for-ai-and-ai-for-dpi/",
-  "secondary_url": "",
-  "quote": "",
-  "feature": false
- },
- {
   "id": 258,
   "date": "2026-08-27",
   "date_precision": "day",
@@ -5400,21 +5355,6 @@
   "feature": false
  },
  {
-  "id": 268,
-  "date": "2026-10-08",
-  "date_precision": "day",
-  "title": "IT Minister says the time has come for AI regulation; consultation paper promised",
-  "type": "statement",
-  "jurisdiction": "India",
-  "summary": "Ashwini Vaishnaw said MeitY would publish a regulation-focused AI consultation paper within a month, covering safety, deepfakes and industry responsibility through 'techno-legal' measures. This followed his June 2026 remark that a new law was needed because the IT Act dates from 2000, and the IT Secretary's July 2026 reference to a separate AI law.",
-  "why_it_matters": "It is the strongest evidence against the patchwork thesis: within a year of guidelines favouring existing law, the Union signalled a dedicated AI framework.",
-  "status_note": "Publication of the consultation paper could not be verified as of late November 2026. Reports from the announcement did not say whether any rules would sit in a new Act or under the IT Act.",
-  "primary_url": "https://newsonair.gov.in/ai-regulation-consultation-paper-to-be-floated-within-a-month-ashwini-vaishnaw/",
-  "secondary_url": "https://www.medianama.com/2026/10/223-meity-consultation-paper-ai-regulation/",
-  "quote": "",
-  "feature": true
- },
- {
   "id": 270,
   "date": "2026-10-30",
   "date_precision": "day",
@@ -5576,6 +5516,21 @@
   "status_note": "Report to government. Some sources date publication to 14 October 2023.",
   "primary_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1967487",
   "secondary_url": "https://indiaai.gov.in/article/meity-releases-the-first-edition-of-indiaai-report",
+  "quote": "",
+  "feature": false
+ },
+ {
+  "id": 2069,
+  "date": "2026-07-31",
+  "date_precision": "day",
+  "title": "GEMA v Suno (LG München I, 42 O 763/25): AI music model memorised songs",
+  "type": "case",
+  "jurisdiction": "Germany",
+  "summary": "The 42nd Civil Chamber of the Munich I Regional Court largely upheld GEMA's claims for an injunction, disclosure and damages against Suno, the AI music generator. It held that songs memorised in Suno's models so that simple, open-ended prompts reproduce them recognisably are copies under section 16 of the Copyright Act; that the text and data mining exception in section 44b covers preparing the training corpus but not taking works into the model's parameters, and does not apply where a technical protection measure was circumvented; that offering the model already makes the memorised works available to the public; and that DSA safe harbour does not cover outputs of simple prompts, which are the operator's own content.",
+  "why_it_matters": "It extends the court's GEMA v OpenAI reasoning from lyrics to musical compositions, reaches training carried out in the United States, and puts liability for the model and its outputs on the operator.",
+  "status_note": "Under appeal to the Higher Regional Court of Munich (6 U 2314/26 e).",
+  "primary_url": "https://www.gesetze-bayern.de/Content/Document/Y-300-Z-BECKRS-B-2026-N-17961",
+  "secondary_url": "https://www.justiz.bayern.de/gerichte-und-behoerden/landgericht/muenchen-1/presse/2026/16.php",
   "quote": "",
   "feature": false
  }
