@@ -3639,7 +3639,7 @@
   "summary": "The Central Drugs Standard Control Organisation issued a draft guidance document on medical device software for comment. It distinguishes software as a medical device from software in a medical device, applies risk classes A to D, and sets expectations on technical documentation, quality management, clinical evaluation and post-market vigilance; general wellness software is excluded.",
   "why_it_matters": "AI diagnostic and decision support software is licensed in India through this medical device route, so the guidance is in effect the regulatory pathway for clinical AI.",
   "status_note": "Final guidance published by July 2026; it adds disclosure of training data composition, bias and sub-population performance for AI software.",
-  "primary_url": "https://cdsco.gov.in/opencms/opencms/system/modules/CDSCO.WEB/elements/download_file_division.jsp?num_id=MTM1MjM=",
+  "primary_url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadPublic_NoticesFiles/Draft%20guidance%20document%20on%20Medical%20Device%20Software%2021%2010%202025.pdf",
   "secondary_url": "https://nishithdesai.com/research-and-articles/hotline/pharma-healthcare-update/regulatory-wrap-2025-medical-devices-industry-in-india-15486",
   "quote": "",
   "feature": false
