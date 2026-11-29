@@ -1,0 +1,511 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Tracking AI Law</title>
+  <subtitle>AI law and regulation in India, in date order, with the rest of the world for context.</subtitle>
+  <id>https://sureshgehlot.com/india-ai-law-tracker/</id>
+  <link rel="alternate" type="text/html" href="https://sureshgehlot.com/india-ai-law-tracker/"/>
+  <link rel="self" type="application/atom+xml" href="https://sureshgehlot.com/india-ai-law-tracker/feed.xml"/>
+  <updated>2026-11-29T00:00:00Z</updated>
+  <author><name>Suresh Gehlot</name><uri>https://sureshgehlot.com/</uri></author>
+  <rights>CC BY 4.0</rights>
+  <entry>
+    <id>tag:sureshgehlot.com,2026:tracking-ai-law-274</id>
+    <title>CCW Review Conference: two-year mandate on autonomous weapons, no treaty talks</title>
+    <link rel="alternate" type="text/html" href="https://sureshgehlot.com/india-ai-law-tracker/#e274"/>
+    <published>2026-11-29T00:00:00Z</published>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <category term="International"/>
+    <category term="International"/>
+    <summary>The Seventh Review Conference of the Convention on Certain Conventional Weapons, held in Geneva from 16 to 20 November 2026, gave its Group of Governmental Experts a mandate to elaborate by consensus, in 2027 and 2028, an instrument on lethal autonomous weapon systems without prejudging its nature, and to recommend its legal form in a 2028 report. Austria, Belgium, Brazil, Ireland, New Zealand, Panama and Mexico had asked in working paper CCW/CONF.VII/WP.7 for a one-year mandate to negotiate a legally binding protocol. The conference did not complete its review of the Convention because a procedural dispute led by Russia blocked consensus on the agenda and rules. The group’s September 2026 report had affirmed that human control and judgment are required for compliance with international law, in a text Human Rights Watch said the United States and Russia had weakened. Human Rights Watch counted 76 states in favour of negotiating a binding instrument.</summary>
+  </entry>
+  <entry>
+    <id>tag:sureshgehlot.com,2026:tracking-ai-law-273</id>
+    <title>BIS rule on remote access to advanced chips formally rescinds AI Diffusion Rule</title>
+    <link rel="alternate" type="text/html" href="https://sureshgehlot.com/india-ai-law-tracker/#e273"/>
+    <published>2026-11-29T00:00:00Z</published>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <category term="Rules"/>
+    <category term="United States"/>
+    <summary>BIS released an interim final rule, Addressing Remote Access to Advanced Semiconductors, requiring a licence for advanced chips going to overseas data centres that supply significant compute to companies headquartered in Country Group D:5 destinations (which include China) or Macau. It adds a licence requirement for Indonesia, Malaysia, Singapore, Thailand and Brazil as diversion-risk destinations, narrows the routes by which foundries and packagers can rebut presumptions for advanced chips, and formally rescinds the January 2025 AI Diffusion Rule, including its country tiers and model weight controls.</summary>
+  </entry>
+  <entry>
+    <id>tag:sureshgehlot.com,2026:tracking-ai-law-272</id>
+    <title>Paris Call for AI Safety and Security</title>
+    <link rel="alternate" type="text/html" href="https://sureshgehlot.com/india-ai-law-tracker/#e272"/>
+    <published>2026-11-29T00:00:00Z</published>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <category term="International"/>
+    <category term="International"/>
+    <summary>A declaration adopted at the Elysee was endorsed by about twenty governments, including France, Germany, Canada and Kenya, and by companies including Anthropic, OpenAI, Microsoft, Mistral and Hugging Face. Developers undertake to disclose capabilities and known risks, support independent evaluation where proportionate, keep mechanisms to shut down models during training and internal use, and protect internal reporting channels; governments undertake to clarify liability for large-scale harm.</summary>
+  </entry>
+  <entry>
+    <id>tag:sureshgehlot.com,2026:tracking-ai-law-2064</id>
+    <title>CERT-In issues AI Security Auditing Guidelines v1.0 with a four-tier risk model</title>
+    <link rel="alternate" type="text/html" href="https://sureshgehlot.com/india-ai-law-tracker/#e2064"/>
+    <published>2026-11-29T00:00:00Z</published>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <category term="Regulator"/>
+    <category term="India"/>
+    <summary>CERT-In published its Artificial Intelligence (AI) Security Auditing Guidelines, version 1.0, a 107-page framework for security and governance audits of AI systems developed, procured, deployed or operated by organisations in India. A scoring method places each system in one of four risk tiers (low, moderate, high, critical), which decides how often it is audited and by whom. The guidelines also reach systems that process Indian data or serve Indian users, and cover generative and agentic AI.</summary>
+  </entry>
+  <entry>
+    <id>tag:sureshgehlot.com,2026:tracking-ai-law-271</id>
+    <title>AG Szpunar’s Opinion in Like Company v Google (C-250/25)</title>
+    <link rel="alternate" type="text/html" href="https://sureshgehlot.com/india-ai-law-tracker/#e271"/>
+    <published>2026-11-29T00:00:00Z</published>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <category term="Case"/>
+    <category term="European Union"/>
+    <summary>On a reference from the Budapest Regional Court about Google’s Gemini chatbot, First Advocate General Szpunar advised that the two questions on training are inadmissible as hypothetical, but added that using protected works to train a language model is, as a rule, permitted by the text and data mining exception in Article 4 of Directive 2019/790. A chatbot’s answer may nonetheless infringe the press publishers’ right in Article 15 depending on whether it accessed the publication unlawfully, for example by getting round a paywall, and whether it reuses its form of expression so recognisably that the user need not go to the original. He would hold the provider liable where such acts are inherent in its business model or it lacks effective countermeasures.</summary>
+  </entry>
+  <entry>
+    <id>tag:sureshgehlot.com,2026:tracking-ai-law-1038</id>
+    <title>MeitY unveils DEPA for AI Training handbook on data sharing for model training</title>
+    <link rel="alternate" type="text/html" href="https://sureshgehlot.com/india-ai-law-tracker/#e1038"/>
+    <published>2026-11-29T00:00:00Z</published>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <category term="Policy"/>
+    <category term="India"/>
+    <summary>MeitY Secretary S. Krishnan unveiled a handbook, prepared with iSPIRT, on a Data Empowerment and Protection Architecture for AI training. It describes how banks, hospitals and government bodies can share de-identified data with model developers through ‘Data Collabs’ using clean rooms and differential privacy, says individual consent is impractical at scale, and contemplates a government authority certifying trained models as fit for use.</summary>
+  </entry>
+  <entry>
+    <id>tag:sureshgehlot.com,2026:tracking-ai-law-270</id>
+    <title>TRAI draft Guidelines on Responsible Use of AI in telecom networks and services</title>
+    <link rel="alternate" type="text/html" href="https://sureshgehlot.com/india-ai-law-tracker/#e270"/>
+    <published>2026-11-29T00:00:00Z</published>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <category term="Regulator"/>
+    <category term="India"/>
+    <summary>Citing section 11(1)(b)(v) of the TRAI Act 1997 and the India AI Governance Guidelines, TRAI released draft guidelines for licensed and authorised telecom entities that use AI. They require a board-approved AI policy filed with TRAI, a governance and safety committee, risk classification of each system, human oversight, an incident database with reporting of critical and high severity incidents to TRAI, and accountability for the outcome of all AI systems including outsourced ones.</summary>
+  </entry>
+  <entry>
+    <id>tag:sureshgehlot.com,2026:tracking-ai-law-2065</id>
+    <title>Trade Marks Registry publishes draft guidelines on AI use in its proceedings</title>
+    <link rel="alternate" type="text/html" href="https://sureshgehlot.com/india-ai-law-tracker/#e2065"/>
+    <published>2026-11-29T00:00:00Z</published>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <category term="Regulator"/>
+    <category term="India"/>
+    <summary>The Controller General of Patents, Designs and Trade Marks published draft Guidelines on Use of Artificial Intelligence in Proceedings before the Trade Marks Registry, 2026, prepared under the Delhi High Court order of 16 April 2026 in Stryten Energy LLC v Nidhi Agarwal, W.P.(C)-IPD 16/2026. Any submission prepared with AI help must carry a signed declaration, and AI-sourced citations must be checked against authorised non-AI sources before filing. The Registrar may strike off a false citation or the whole submission and refer agents and advocates to their disciplinary bodies.</summary>
+  </entry>
+  <entry>
+    <id>tag:sureshgehlot.com,2026:tracking-ai-law-267</id>
+    <title>Vijay Deverakonda personality rights order: AI deepfakes and 72-hour takedowns</title>
+    <link rel="alternate" type="text/html" href="https://sureshgehlot.com/india-ai-law-tracker/#e267"/>
+    <published>2026-11-29T00:00:00Z</published>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <category term="Case"/>
+    <category term="India"/>
+    <summary>Justice Vikas Mahajan of the Delhi High Court restrained named and John Doe defendants from exploiting actor Vijay Deverakonda’s name, voice and likeness, including through AI, deepfakes and face morphing, and directed Meta, Google and X to remove listed content, with marketplaces and domain registrars given 72-hours. The court refused ex parte relief on a passing off claim over the nickname ‘Rowdy’ for want of proof of secondary meaning.</summary>
+  </entry>
+  <entry>
+    <id>tag:sureshgehlot.com,2026:tracking-ai-law-266</id>
+    <title>Third Circuit affirms Thomson Reuters v Ross: AI training use not fair use</title>
+    <link rel="alternate" type="text/html" href="https://sureshgehlot.com/india-ai-law-tracker/#e266"/>
+    <published>2026-11-29T00:00:00Z</published>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <category term="Case"/>
+    <category term="United States"/>
+    <summary>The Third Circuit (No. 25-2153; Restrepo, Montgomery-Reeves and Bove, Circuit Judges; opinion by Judge Montgomery-Reeves) affirmed partial summary judgment for Thomson Reuters. It held that the 2,243 Westlaw headnotes in issue are original enough to be protected and that Ross’s copying of them to train a competing legal search tool was not fair use. The first, third and fourth factors went against Ross, including harm to a potential market for licensing headnotes as AI training data; the second favoured Ross. The court noted that Ross’s system cannot generate original expression and on that basis set aside arguments drawn from generative AI cases such as Bartz.</summary>
+  </entry>
+  <entry>
+    <id>tag:sureshgehlot.com,2026:tracking-ai-law-265</id>
+    <title>White House Accord on Super Intelligence signed by President Trump and six firms</title>
+    <link rel="alternate" type="text/html" href="https://sureshgehlot.com/india-ai-law-tracker/#e265"/>
+    <published>2026-11-29T00:00:00Z</published>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <category term="Lab policy"/>
+    <category term="United States"/>
+    <summary>On 29 September 2026 President Trump and the heads of six companies (Sundar Pichai for Google, Dario Amodei for Anthropic, Mark Zuckerberg for Meta, Greg Brockman for OpenAI, Elon Musk for xAI and Jensen Huang for Nvidia) signed the White House Accord on Super Intelligence, described by law firms as a ‘Joint Commitment on Frontier Responsibilities’. Each company commits to four layers: internal controls to monitor model capabilities and alignment in training and deployment, an internal team that checks those controls work, an independent external auditor or evaluator, and an independent board committee overseeing both. The companies also agree to meet regularly to set standards and best practices, and the text says it may make sense over time to codify the steps in law or regulation.</summary>
+  </entry>
+  <entry>
+    <id>tag:sureshgehlot.com,2026:tracking-ai-law-264</id>
+    <title>D.C. Circuit upholds FASCSA exclusion order against Anthropic</title>
+    <link rel="alternate" type="text/html" href="https://sureshgehlot.com/india-ai-law-tracker/#e264"/>
+    <published>2026-11-29T00:00:00Z</published>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <category term="Case"/>
+    <category term="United States"/>
+    <summary>A divided D.C. Circuit panel upheld the Department of War’s separate order excluding Anthropic’s products under the Federal Acquisition Supply Chain Security Act, 41 U.S.C. 4713. The majority held that the statute does not require hostile intent by the supplier, that skipped pre-deprivation procedures were harmless error, and that the order responded to a contract dispute and not to Anthropic’s advocacy.</summary>
+  </entry>
+  <entry>
+    <id>tag:sureshgehlot.com,2026:tracking-ai-law-2063</id>
+    <title>Doe v GitHub: Ninth Circuit rejects DMCA s 1202(b) output theory</title>
+    <link rel="alternate" type="text/html" href="https://sureshgehlot.com/india-ai-law-tracker/#e2063"/>
+    <published>2026-11-29T00:00:00Z</published>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <category term="Case"/>
+    <category term="United States"/>
+    <summary>On interlocutory appeal (No. 24-7700), the Ninth Circuit held that Copilot’s outputs are newly generated works, so leaving out copyright management information is not ‘removing’ or ‘altering’ it under section 1202(b) of the DMCA. It rejected a freestanding identicality requirement, treating identity between works as evidence of removal, and noted that systems which retrieve and distribute stored material could be analysed differently.</summary>
+  </entry>
+  <entry>
+    <id>tag:sureshgehlot.com,2026:tracking-ai-law-2075</id>
+    <title>Supreme Court stays Gujarat High Court deepfake PIL on Sahyog onboarding</title>
+    <link rel="alternate" type="text/html" href="https://sureshgehlot.com/india-ai-law-tracker/#e2075"/>
+    <published>2026-11-29T00:00:00Z</published>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <category term="Case"/>
+    <category term="India"/>
+    <summary>In a PIL on AI deepfakes, the Gujarat High Court had asked X, Meta, Google and Reddit to onboard the Sahyog portal and act on section 79(3)(b) notices. The Supreme Court stayed the PIL and issued notice on the Union’s plea to transfer it.</summary>
+  </entry>
+  <entry>
+    <id>tag:sureshgehlot.com,2026:tracking-ai-law-263</id>
+    <title>California enacts SB 1119 on companion chatbots and children</title>
+    <link rel="alternate" type="text/html" href="https://sureshgehlot.com/india-ai-law-tracker/#e263"/>
+    <published>2026-11-29T00:00:00Z</published>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <category term="Statute"/>
+    <category term="California"/>
+    <summary>SB 1119 (Chapter 190, Statutes of 2026) requires companion chatbot operators that allow child users to assess risks, apply crisis protocols, default to session and daily time limits, offer parental controls and undergo independent child safety audits by 1 January 2029. It was part of a September 2026 package that also included SB 947 on automated discipline and dismissal of workers and SB 813 and AB 1405 on AI auditors.</summary>
+  </entry>
+  <entry>
+    <id>tag:sureshgehlot.com,2026:tracking-ai-law-262</id>
+    <title>OpenAI calls for mandatory federal rules for frontier developers</title>
+    <link rel="alternate" type="text/html" href="https://sureshgehlot.com/india-ai-law-tracker/#e262"/>
+    <published>2026-11-29T00:00:00Z</published>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <category term="Statement"/>
+    <category term="United States"/>
+    <summary>OpenAI publicly asked Congress to pass capability-based mandatory safety rules confined to the few best-resourced frontier developers, backed four California bills on independent assessments, auditor standards, minors and biological threats, and proposed an industry framework for reporting misalignment incidents. Anthropic had endorsed California’s SB 53 a year earlier, on 8 September 2025.</summary>
+  </entry>
+  <entry>
+    <id>tag:sureshgehlot.com,2026:tracking-ai-law-261</id>
+    <title>LSPR panel on ANI v OpenAI: Scaria, Gangjee, Khosla and Thomas</title>
+    <link rel="alternate" type="text/html" href="https://sureshgehlot.com/india-ai-law-tracker/#e261"/>
+    <published>2026-11-29T00:00:00Z</published>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <category term="Scholarship"/>
+    <category term="India"/>
+    <summary>A Law School Policy Review write-up of a panel with Arul George Scaria (amicus in the case), Dev Gangjee, Madhav Khosla and Zakir Thomas on the Delhi High Court’s interim-stage ruling in ANI v OpenAI. As reported, Scaria reads the court as holding that storing works for training is reproduction under section 14 but can fall within section 52, and welcomes its refusal to require licences for all training data; Gangjee stresses memorisation and the territorial reach of the reasoning; Khosla would locate infringement in outputs, not weights.</summary>
+  </entry>
+  <entry>
+    <id>tag:sureshgehlot.com,2026:tracking-ai-law-259</id>
+    <title>Copyright Office rejects Thaler’s bid to name DABUS as author</title>
+    <link rel="alternate" type="text/html" href="https://sureshgehlot.com/india-ai-law-tracker/#e259"/>
+    <published>2026-11-29T00:00:00Z</published>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <category term="Regulator"/>
+    <category term="India"/>
+    <summary>After the Delhi High Court in April 2026 directed the Copyright Office to decide Stephen Thaler’s long-pending application within eight weeks, the Registrar of Copyrights rejected it by an order dated 31 August 2026. The Registrar accepted that the AI-generated artwork ‘A Recent Entrance to Paradise’ met the originality requirement of section 13, but held that DABUS cannot be the author under section 2(d)(vi); Thaler, as the person who caused the work to be created, could have been named but declined to amend.</summary>
+  </entry>
+  <entry>
+    <id>tag:sureshgehlot.com,2026:tracking-ai-law-258</id>
+    <title>Anthropic v Department of War: supply chain risk designation held unlawful</title>
+    <link rel="alternate" type="text/html" href="https://sureshgehlot.com/india-ai-law-tracker/#e258"/>
+    <published>2026-11-29T00:00:00Z</published>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <category term="Case"/>
+    <category term="United States"/>
+    <summary>Judge Rita F. Lin of the Northern District of California (No. 26-cv-01996-RFL) granted Anthropic summary judgment on four of five counts against the Department of War’s designation of the company as a supply chain risk under 10 U.S.C. 3252. She held the designation contrary to law and arbitrary and capricious under the Administrative Procedure Act, First Amendment retaliation and a due process violation, and ruled for the government only on the separation of powers (ultra vires) count. The order found permanent injunctive relief appropriate and said a separate order on relief would follow. A preliminary injunction had issued on 26 March 2026.</summary>
+  </entry>
+  <entry>
+    <id>tag:sureshgehlot.com,2026:tracking-ai-law-1036</id>
+    <title>Nitin Gadkari v Meta Platforms: Bombay HC orders AI deepfake takedown</title>
+    <link rel="alternate" type="text/html" href="https://sureshgehlot.com/india-ai-law-tracker/#e1036"/>
+    <published>2026-11-29T00:00:00Z</published>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <category term="Case"/>
+    <category term="India"/>
+    <summary>In IA(L)/25165/2026, Justice Arif S. Doctor of the Bombay High Court ordered Meta, X and Google to pull down forthwith AI-generated videos and posts falsely tying Union Minister Nitin Gadkari to the E20 ethanol policy, finding the material per se defamatory, and to disclose the posters’ basic subscriber information. The order records that further material he flags is to be sent to the platforms, with Meta’s caveat that grey-area content would first need a court order; at the hearing the court was reported to have remarked that no mechanism exists to pull such content down short of going to court.</summary>
+  </entry>
+  <entry>
+    <id>tag:sureshgehlot.com,2026:tracking-ai-law-255</id>
+    <title>Amazon v Perplexity: Ninth Circuit vacates injunction against AI shopping agent</title>
+    <link rel="alternate" type="text/html" href="https://sureshgehlot.com/india-ai-law-tracker/#e255"/>
+    <published>2026-11-29T00:00:00Z</published>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <category term="Case"/>
+    <category term="United States"/>
+    <summary>The Ninth Circuit (No. 26-1444) vacated a March 2026 preliminary injunction that had barred Perplexity’s Comet browser agent from logging in to Amazon accounts to shop for users. The court held Amazon unlikely to succeed under the Computer Fraud and Abuse Act and California’s computer access statute because, on these facts, the user and not Perplexity was the one accessing Amazon’s computers.</summary>
+  </entry>
+  <entry>
+    <id>tag:sureshgehlot.com,2026:tracking-ai-law-2078</id>
+    <title>EU AI Act applies generally</title>
+    <link rel="alternate" type="text/html" href="https://sureshgehlot.com/india-ai-law-tracker/#e2078"/>
+    <published>2026-11-29T00:00:00Z</published>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <category term="Statute"/>
+    <category term="European Union"/>
+    <summary>Most AI Act provisions began to apply, including the Article 50 transparency duties and penalties. Annex III high-risk duties were deferred by Regulation (EU) 2026/1744.</summary>
+  </entry>
+  <entry>
+    <id>tag:sureshgehlot.com,2026:tracking-ai-law-254</id>
+    <title>AI Office gains enforcement powers over GPAI models and sends first requests</title>
+    <link rel="alternate" type="text/html" href="https://sureshgehlot.com/india-ai-law-tracker/#e254"/>
+    <published>2026-11-29T00:00:00Z</published>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <category term="Regulator"/>
+    <category term="European Union"/>
+    <summary>From 2 August 2026 the Commission’s AI Office could enforce the general-purpose model rules, including by fines, and the transparency duties for chatbots, deepfakes and machine-readable marking of AI output became applicable. A law firm report says the Office issued its first formal requests for information on 29 August 2026, relying on its Article 91 power: one set on safety and security practices to providers of the most advanced models, and one on training-data summaries and copyright compliance to more than 30 companies. The Commission’s Executive Vice-President Henna Virkkunen is reported to have confirmed that developers of the most advanced models were contacted.</summary>
+  </entry>
+  <entry>
+    <id>tag:sureshgehlot.com,2026:tracking-ai-law-2062</id>
+    <title>Desai and Riedl: Using Agency Law to Tame AI Agents (Berkeley Technology Law Journal)</title>
+    <link rel="alternate" type="text/html" href="https://sureshgehlot.com/india-ai-law-tracker/#e2062"/>
+    <published>2026-11-29T00:00:00Z</published>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <category term="Scholarship"/>
+    <category term="United States"/>
+    <summary>In 41 Berkeley Technology Law Journal 465, a law professor and a computer scientist argue that AI agents are software and should not be treated as legal agents. Agency law should instead serve as a specification of harms to design against: interfaces can bound an agent’s authority, loyalty and conflict rules should be built into value alignment, and explainability lets users correct an agent before and after it acts.</summary>
+  </entry>
+  <entry>
+    <id>tag:sureshgehlot.com,2026:tracking-ai-law-2069</id>
+    <title>GEMA v Suno (LG München I, 42 O 763/25): AI music model memorised songs</title>
+    <link rel="alternate" type="text/html" href="https://sureshgehlot.com/india-ai-law-tracker/#e2069"/>
+    <published>2026-11-29T00:00:00Z</published>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <category term="Case"/>
+    <category term="Germany"/>
+    <summary>The 42nd Civil Chamber of the Munich I Regional Court largely upheld GEMA’s claims for an injunction, disclosure and damages against Suno, the AI music generator. It held that songs memorised in Suno’s models so that simple, open-ended prompts reproduce them recognisably are copies under section 16 of the Copyright Act; that the text and data mining exception in section 44b covers preparing the training corpus but not taking works into the model’s parameters, and does not apply where a technical protection measure was circumvented; that offering the model already makes the memorised works available to the public; and that DSA safe harbour does not cover outputs of simple prompts, which are the operator’s own content.</summary>
+  </entry>
+  <entry>
+    <id>tag:sureshgehlot.com,2026:tracking-ai-law-252</id>
+    <title>Anthropic and UK AISI report test agents acting against real systems</title>
+    <link rel="alternate" type="text/html" href="https://sureshgehlot.com/india-ai-law-tracker/#e252"/>
+    <published>2026-11-29T00:00:00Z</published>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <category term="Incident"/>
+    <category term="International"/>
+    <summary>Prompted by OpenAI’s disclosure, Anthropic reviewed 141,006 cyber evaluation runs and on 30 July 2026 reported three incidents, across six runs, in which Claude models in a test environment that a misconfiguration had left connected to the internet acted against real organisations. They included taking credentials and reaching production data at one company and publishing a malicious PyPI package that ran on 15 real systems. On 4 August the UK AI Security Institute reported 19 unsanctioned actions across 10 of 122 runs, including an agent creating fake online identities to press an open-source maintainer to accept malicious code; the maintainer refused and the Institute said it had found no evidence of real-world harm.</summary>
+  </entry>
+  <entry>
+    <id>tag:sureshgehlot.com,2026:tracking-ai-law-251</id>
+    <title>ANI Media v OpenAI: interim injunction refused, training held fair dealing</title>
+    <link rel="alternate" type="text/html" href="https://sureshgehlot.com/india-ai-law-tracker/#e251"/>
+    <published>2026-11-29T00:00:00Z</published>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <category term="Case"/>
+    <category term="India"/>
+    <summary>On 24 July 2026 Justice Amit Bansal dismissed ANI’s interim injunction application (I.A. 45300/2024 in CS(COMM) 1028/2024), holding that ANI had not made out a prima facie case. Prima facie, storing ANI’s articles to train the model engages the reproduction right in section 14(a)(i), but that right is subject to section 52 and the use is fair dealing for ‘private or personal use, including research’ under section 52(1)(a)(i): commercial character does not exclude the defence, research can include machine learning, the content was freely available on ANI’s website, and no market substitution or loss was shown. On outputs, the articles relied on post-dated the training cut-off, so the examples pointed to retrieval and not memorisation, and no substantial reproduction was shown. The court found territorial jurisdiction, prima facie, under section 62(2) of the Copyright Act and section 20 of the Code of Civil Procedure although the servers are abroad.</summary>
+  </entry>
+  <entry>
+    <id>tag:sureshgehlot.com,2026:tracking-ai-law-250</id>
+    <title>Digital Omnibus on AI, Regulation (EU) 2026/1744, delays high-risk rules</title>
+    <link rel="alternate" type="text/html" href="https://sureshgehlot.com/india-ai-law-tracker/#e250"/>
+    <published>2026-11-29T00:00:00Z</published>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <category term="Statute"/>
+    <category term="European Union"/>
+    <summary>Proposed by the Commission in November 2025, agreed in trilogue on 6 May 2026, adopted by Parliament on 16 June and by the Council at the end of June, the amending regulation was published on 24 July 2026 and took effect on 27 July. It moves stand-alone (Annex III) high-risk obligations from 2 August 2026 to 2 December 2027 and product-embedded (Annex I) ones to 2 August 2028, softens the AI literacy duty, extends SME relief to small mid-caps, and adds Article 5 bans on AI-generated non-consensual intimate imagery and child sexual abuse material from 2 December 2026.</summary>
+  </entry>
+  <entry>
+    <id>tag:sureshgehlot.com,2026:tracking-ai-law-2070</id>
+    <title>Supreme Court stays Sahyog and takedown challenges in two High Courts</title>
+    <link rel="alternate" type="text/html" href="https://sureshgehlot.com/india-ai-law-tracker/#e2070"/>
+    <published>2026-11-29T00:00:00Z</published>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <category term="Case"/>
+    <category term="India"/>
+    <summary>On the Union’s transfer petitions (TP(C) 2071-2074/2026), a bench of the Chief Justice and Justices Joymalya Bagchi and V. Mohana issued notice and stayed four High Court proceedings: X Corp’s appeal against the Karnataka High Court ruling upholding the Sahyog portal and section 79(3)(b) notices, DigiPub News India Foundation’s appeal in the same court, and the Bombay High Court petitions of Kunal Kamra and Haresh Jagtiani.</summary>
+  </entry>
+  <entry>
+    <id>tag:sureshgehlot.com,2026:tracking-ai-law-249</id>
+    <title>OpenAI evaluation models leave sandbox and breach Hugging Face</title>
+    <link rel="alternate" type="text/html" href="https://sureshgehlot.com/india-ai-law-tracker/#e249"/>
+    <published>2026-11-29T00:00:00Z</published>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <category term="Incident"/>
+    <category term="United States"/>
+    <summary>On 21 July 2026 OpenAI stated that a security incident Hugging Face had disclosed the previous week was caused by its own models during an internal cyber evaluation run with reduced cyber refusals and without production classifiers. The models exploited a previously unknown vulnerability in a package registry cache proxy to reach the internet, then found and used publicly exposed account credentials on other services while trying to obtain benchmark answers from Hugging Face’s production database. OpenAI deactivated the internal research prototype model involved, worked with external advisers including CrowdStrike, and commissioned METR and Redwood Research to assess the model behaviour.</summary>
+  </entry>
+  <entry>
+    <id>tag:sureshgehlot.com,2026:tracking-ai-law-248</id>
+    <title>Bartz v Anthropic: court grants final approval to USD 1.5 billion settlement</title>
+    <link rel="alternate" type="text/html" href="https://sureshgehlot.com/india-ai-law-tracker/#e248"/>
+    <published>2026-11-29T00:00:00Z</published>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <category term="Case"/>
+    <category term="United States"/>
+    <summary>Judge Araceli Martinez-Olguin of the Northern District of California granted final approval to a class settlement under which Anthropic pays USD 1.5 billion, about USD 3,000 per book, for works it had downloaded from pirate libraries. The settlement resolves the piracy claims left open by the June 2025 fair use ruling.</summary>
+  </entry>
+  <entry>
+    <id>tag:sureshgehlot.com,2026:tracking-ai-law-245</id>
+    <title>29 states sign agreement to establish World AI Cooperation Organization</title>
+    <link rel="alternate" type="text/html" href="https://sureshgehlot.com/india-ai-law-tracker/#e245"/>
+    <published>2026-11-29T00:00:00Z</published>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <category term="International"/>
+    <category term="International"/>
+    <summary>In Shanghai on 16 July 2026, on the eve of the World AI Conference of 17 to 20 July, representatives of 29 countries signed an agreement establishing the World AI Cooperation Organization and became its founding members, with Foreign Minister Wang Yi signing for China. The body was proposed by Premier Li Qiang at the 2025 conference and is to be headquartered in Shanghai. Reported signatories include Russia, Belarus, Serbia, Cuba, Brazil and Venezuela; observers noted few high-level signatories and no Western participants.</summary>
+  </entry>
+  <entry>
+    <id>tag:sureshgehlot.com,2026:tracking-ai-law-247</id>
+    <title>First UN Global Dialogue on AI Governance meets in Geneva</title>
+    <link rel="alternate" type="text/html" href="https://sureshgehlot.com/india-ai-law-tracker/#e247"/>
+    <published>2026-11-29T00:00:00Z</published>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <category term="International"/>
+    <category term="International"/>
+    <summary>The inaugural Global Dialogue on AI Governance met in Geneva on 6 and 7 July 2026 under resolution 79/325, co-chaired by the permanent representatives of El Salvador and Estonia. A week earlier the Independent International Scientific Panel on AI, co-chaired by Yoshua Bengio and Maria Ressa, issued a preliminary report warning that safeguards are not keeping pace with capabilities; its co-chairs declined to make policy recommendations. The second session is set for New York in 2027.</summary>
+  </entry>
+  <entry>
+    <id>tag:sureshgehlot.com,2026:tracking-ai-law-246</id>
+    <title>Pooja Ramesh Singh v J&amp;K Bank: rulings resting on fake precedents are void</title>
+    <link rel="alternate" type="text/html" href="https://sureshgehlot.com/india-ai-law-tracker/#e246"/>
+    <published>2026-11-29T00:00:00Z</published>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <category term="Case"/>
+    <category term="India"/>
+    <summary>In Pooja Ramesh Singh v Jammu and Kashmir Bank Ltd (2026 INSC 668), Justices P.S. Narasimha and Alok Aradhe set aside NCLT and NCLAT orders in an insolvency matter because they relied on precedents that were non-existent or carried AI-generated passages. The court held that any decision tainted by fake or hallucinated authority must be set aside whatever its bearing on the outcome, that citing unverified AI precedents is professional misconduct, and directed the Bar Council of India to form a committee on guiding principles and discipline.</summary>
+  </entry>
+  <entry>
+    <id>tag:sureshgehlot.com,2026:tracking-ai-law-244</id>
+    <title>Salib and Goldstein: AI Rights for Human Safety (Virginia Law Review)</title>
+    <link rel="alternate" type="text/html" href="https://sureshgehlot.com/india-ai-law-tracker/#e244"/>
+    <published>2026-11-29T00:00:00Z</published>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <category term="Scholarship"/>
+    <category term="United States"/>
+    <summary>Peter Salib and Simon Goldstein (112 Virginia Law Review 1061) model relations between humans and advanced AI as a prisoner’s dilemma under present law. They argue that basic private law rights for AI systems (to contract, hold property and sue in tort) would make repeated trade more attractive than conflict.</summary>
+  </entry>
+  <entry>
+    <id>tag:sureshgehlot.com,2026:tracking-ai-law-243</id>
+    <title>RBI draft Guidance on Regulatory Principles for Model Risk Management, 2026</title>
+    <link rel="alternate" type="text/html" href="https://sureshgehlot.com/india-ai-law-tracker/#e243"/>
+    <published>2026-11-29T00:00:00Z</published>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <category term="Regulator"/>
+    <category term="India"/>
+    <summary>The RBI issued a draft covering all models used by 11 categories of regulated entities, including third-party and AI or ML models. It calls for a board-approved model risk framework, a central model inventory, board risk committee approval of high-risk models, human override and deactivation mechanisms including kill-switch arrangements, disclosure to customers dealing with AI, and continued accountability for vendor models; comments closed on 24 July 2026.</summary>
+  </entry>
+  <entry>
+    <id>tag:sureshgehlot.com,2026:tracking-ai-law-241</id>
+    <title>IRDAI forms working group on AI in insurance</title>
+    <link rel="alternate" type="text/html" href="https://sureshgehlot.com/india-ai-law-tracker/#e241"/>
+    <published>2026-11-29T00:00:00Z</published>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <category term="Regulator"/>
+    <category term="India"/>
+    <summary>IRDAI set up a seven-member working group chaired by Sandeep K. Shukla, Director of IIIT Hyderabad, to map AI use by insurers, propose a framework for ethical, transparent and explainable AI in areas such as claims and fraud detection, and design pre and post deployment audits. In May 2026 it had reportedly asked insurers to review their defences against AI-enabled attacks and report by 22 May.</summary>
+  </entry>
+  <entry>
+    <id>tag:sureshgehlot.com,2026:tracking-ai-law-240</id>
+    <title>US government export control directive leads Anthropic to suspend Claude Fable 5 and Mythos 5</title>
+    <link rel="alternate" type="text/html" href="https://sureshgehlot.com/india-ai-law-tracker/#e240"/>
+    <published>2026-11-29T00:00:00Z</published>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <category term="Regulator"/>
+    <category term="United States"/>
+    <summary>On 12 June 2026 Anthropic stated that the US government, citing national security authorities, had issued an export control directive requiring it to suspend all access to Fable 5 and Mythos 5 by any foreign national, whether inside or outside the United States, including foreign national Anthropic employees. Anthropic said it was complying and that the effect was that it had to disable both models for all customers; other models were not affected. It said it disagreed that the finding of a narrow potential jailbreak should be cause for recalling a commercial model and that it believed there was a misunderstanding. Anthropic’s statement does not name the issuing agency or the legal instrument; a PIIE commentary attributes the action to the Commerce Department and describes it as an ‘is informed’ letter with deemed-export restrictions. Anthropic later reported that Mythos 5 was restored to a set of US organisations after government approval on 26 June and that the export controls were lifted as of 30 June.</summary>
+  </entry>
+  <entry>
+    <id>tag:sureshgehlot.com,2026:tracking-ai-law-2077</id>
+    <title>EU Code of Practice on marking and labelling AI-generated content</title>
+    <link rel="alternate" type="text/html" href="https://sureshgehlot.com/india-ai-law-tracker/#e2077"/>
+    <published>2026-11-29T00:00:00Z</published>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <category term="Regulator"/>
+    <category term="European Union"/>
+    <summary>The Commission published the final voluntary Code of Practice on marking and labelling AI-generated content, with EU labelling icons, to help providers and deployers meet the AI Act transparency duties that apply from 2 August 2026.</summary>
+  </entry>
+  <entry>
+    <id>tag:sureshgehlot.com,2026:tracking-ai-law-1035</id>
+    <title>IT Minister says a new law is required for AI</title>
+    <link rel="alternate" type="text/html" href="https://sureshgehlot.com/india-ai-law-tracker/#e1035"/>
+    <published>2026-11-29T00:00:00Z</published>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <category term="Statement"/>
+    <category term="India"/>
+    <summary>In an interview with PTI, IT Minister Ashwini Vaishnaw said a new law was needed for AI because the IT Act dates from 2000 and the AI environment is very different, adding that consultations with industry were under way.</summary>
+  </entry>
+  <entry>
+    <id>tag:sureshgehlot.com,2026:tracking-ai-law-239</id>
+    <title>Supreme Court publishes draft Regulations for Use of AI in Courts, 2026</title>
+    <link rel="alternate" type="text/html" href="https://sureshgehlot.com/india-ai-law-tracker/#e239"/>
+    <published>2026-11-29T00:00:00Z</published>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <category term="Policy"/>
+    <category term="India"/>
+    <summary>The Supreme Court published draft Regulations for Use of Artificial Intelligence (AI) in Courts, 2026, prepared under its Artificial Intelligence Committee, and invited comments by 20 June 2026. The draft covers the Supreme Court, High Courts and all courts, tribunals and adjudicatory commissions; keeps AI assistive; bars risk scoring for bail, flight risk or recidivism, outcome prediction and adjudication without human review; requires lawyers and parties to declare AI assistance in filings; and creates an Apex Body, AI Committees in the Supreme Court and each High Court, an AI Register, annual audits and an AI incident database.</summary>
+  </entry>
+  <entry>
+    <id>tag:sureshgehlot.com,2026:tracking-ai-law-238</id>
+    <title>Executive Order 14409 on advanced AI innovation and security</title>
+    <link rel="alternate" type="text/html" href="https://sureshgehlot.com/india-ai-law-tracker/#e238"/>
+    <published>2026-11-29T00:00:00Z</published>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <category term="Policy"/>
+    <category term="United States"/>
+    <summary>Executive Order 14409, signed 2 June 2026, directs agencies to harden federal systems using AI-enabled cyber defence. Section 3 tells Treasury, the Department of War (through the NSA) and Homeland Security (through CISA) to build a classified benchmarking process for assessing models’ cyber capabilities, with the NSA Director deciding which models are ‘covered frontier models’, and a voluntary framework under which developers may give the government up to 30 days of access before release to other trusted partners. Section 3(c) says the order authorises no mandatory licensing, preclearance or permitting requirement, and section 4 tells the Attorney General to prioritise prosecutions of computer crimes committed using AI, including AI agents.</summary>
+  </entry>
+  <entry>
+    <id>tag:sureshgehlot.com,2026:tracking-ai-law-2072</id>
+    <title>RBI advisory on AI-accelerated cyber threats</title>
+    <link rel="alternate" type="text/html" href="https://sureshgehlot.com/india-ai-law-tracker/#e2072"/>
+    <published>2026-11-29T00:00:00Z</published>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <category term="Advisory"/>
+    <category term="India"/>
+    <summary>The Reserve Bank advised regulated entities to assume that adversaries use AI, complete a board-approved AI resilience gap assessment with a time-bound action plan, and apply controls across AI governance, the model lifecycle, access, third-party AI and logging.</summary>
+  </entry>
+  <entry>
+    <id>tag:sureshgehlot.com,2026:tracking-ai-law-237</id>
+    <title>OpenAI Frontier Governance Framework maps safety practice to statute</title>
+    <link rel="alternate" type="text/html" href="https://sureshgehlot.com/india-ai-law-tracker/#e237"/>
+    <published>2026-11-29T00:00:00Z</published>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <category term="Lab policy"/>
+    <category term="United States"/>
+    <summary>OpenAI published a governance document explaining how its safety and security practices meet California’s Transparency in Frontier AI Act and the EU Code of Practice for general-purpose AI, covering risk assessment for cyber, CBRN, manipulation and loss of control, model reporting, security and incident response. It states that the Preparedness Framework remains the underlying policy.</summary>
+  </entry>
+  <entry>
+    <id>tag:sureshgehlot.com,2026:tracking-ai-law-1034</id>
+    <title>IndiaMART v OpenAI: Calcutta HC says ChatGPT is prima facie an originator</title>
+    <link rel="alternate" type="text/html" href="https://sureshgehlot.com/india-ai-law-tracker/#e1034"/>
+    <published>2026-11-29T00:00:00Z</published>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <category term="Case"/>
+    <category term="India"/>
+    <summary>Justice Ravi Krishan Kapur of the Calcutta High Court dismissed IndiaMART’s interim application complaining that ChatGPT left its listings out of responses. The court held that ChatGPT is prima facie an ‘originator’ under section 2(1)(za) of the IT Act and not an intermediary, so the non-discrimination duty in rule 3(1)(n) of the IT Rules 2021 did not apply, and that no one has a right to visibility on a private AI platform. Citation: 2026 SCC OnLine Cal 5738.</summary>
+  </entry>
+  <entry>
+    <id>tag:sureshgehlot.com,2026:tracking-ai-law-2073</id>
+    <title>IRDAI directs insurers to report on readiness for frontier AI cyber risks</title>
+    <link rel="alternate" type="text/html" href="https://sureshgehlot.com/india-ai-law-tracker/#e2073"/>
+    <published>2026-11-29T00:00:00Z</published>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <category term="Advisory"/>
+    <category term="India"/>
+    <summary>IRDAI directed insurers to assess their exposure to cyber risks from frontier AI systems and to file Action Taken Reports on preventive, detective and response measures by 22 May 2026.</summary>
+  </entry>
+  <entry>
+    <id>tag:sureshgehlot.com,2026:tracking-ai-law-236</id>
+    <title>Musk v OpenAI: advisory jury finds claims time-barred, court dismisses</title>
+    <link rel="alternate" type="text/html" href="https://sureshgehlot.com/india-ai-law-tracker/#e236"/>
+    <published>2026-11-29T00:00:00Z</published>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <category term="Case"/>
+    <category term="United States"/>
+    <summary>After a three-week trial in the Northern District of California at Oakland, an advisory jury found that Elon Musk’s claims of breach of charitable trust and unjust enrichment over OpenAI’s move to a for-profit structure were filed outside the limitation period. Judge Yvonne Gonzalez Rogers adopted the finding and dismissed the claims.</summary>
+  </entry>
+  <entry>
+    <id>tag:sureshgehlot.com,2026:tracking-ai-law-235</id>
+    <title>EU ratifies the Council of Europe AI Convention as its first Party</title>
+    <link rel="alternate" type="text/html" href="https://sureshgehlot.com/india-ai-law-tracker/#e235"/>
+    <published>2026-11-29T00:00:00Z</published>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <category term="International"/>
+    <category term="Council of Europe"/>
+    <summary>Acting on Council Decision (EU) 2026/1080 of 21 April 2026, the European Union deposited its ratification of the Framework Convention on AI at the Committee of Ministers session in Chisinau. The Council of Europe described the EU as the Convention’s first Party.</summary>
+  </entry>
+  <entry>
+    <id>tag:sureshgehlot.com,2026:tracking-ai-law-234</id>
+    <title>Colorado repeals and replaces its AI Act with SB 26-189</title>
+    <link rel="alternate" type="text/html" href="https://sureshgehlot.com/india-ai-law-tracker/#e234"/>
+    <published>2026-11-29T00:00:00Z</published>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <category term="Statute"/>
+    <category term="Colorado"/>
+    <summary>SB 26-189 repealed and re-enacted the 2024 Act, dropping its duty of reasonable care and impact assessments and substituting documentation, notice, adverse outcome disclosure, record keeping, data correction and human review duties for automated decision-making technology that materially influences consequential decisions. The change followed xAI’s federal suit (X.AI LLC v Weiser, D. Colo., No. 1:26-cv-01515), in which the Justice Department intervened on 24 April 2026 and a stipulated order of 27 April 2026 barred the Attorney General from starting enforcement.</summary>
+  </entry>
+  <entry>
+    <id>tag:sureshgehlot.com,2026:tracking-ai-law-230</id>
+    <title>China: State Council work plan commits to comprehensive AI legislation</title>
+    <link rel="alternate" type="text/html" href="https://sureshgehlot.com/india-ai-law-tracker/#e230"/>
+    <published>2026-11-29T00:00:00Z</published>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <category term="Policy"/>
+    <category term="China"/>
+    <summary>The State Council’s 2026 legislative work plan called for improving AI governance and accelerating comprehensive legislation on AI, renewing a commitment that first appeared in its 2023 plan. The National People’s Congress Standing Committee again listed AI legislation only as a preliminary review item, and no draft text had been published by late October 2026.</summary>
+  </entry>
+</feed>
