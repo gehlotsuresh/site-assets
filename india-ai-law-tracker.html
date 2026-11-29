@@ -36,15 +36,13 @@
   a:hover { text-decoration-color:var(--ink); }
   a:focus-visible, button:focus-visible, summary:focus-visible { outline:2px solid var(--ink); outline-offset:3px; border-radius:2px; }
   .wrap { display:grid; grid-template-columns:7rem minmax(0, 48rem); column-gap:3rem; max-width:64rem; margin:0 auto; padding:2.5rem 1.5rem 6rem; }
-  .top { grid-column:1 / -1; display:flex; flex-wrap:wrap; align-items:baseline; gap:0.4rem 1.2rem; margin:0 0 3rem; padding-right:4.5rem; }
+  .top { grid-column:1 / -1; display:flex; flex-wrap:wrap; align-items:baseline; gap:0.4rem 1.2rem; margin:0 0 3rem; padding-right:2.5rem; }
   .top .home { font-size:0.95rem; color:var(--muted); }
   .top h1 { font-weight:600; font-size:1.15rem; line-height:1.3; margin:0; }
   .pick { margin-left:auto; display:flex; gap:0.2rem; font-family:var(--mono); font-size:0.72rem; letter-spacing:0.12em; text-transform:uppercase; }
   .pick button { font:inherit; letter-spacing:inherit; text-transform:inherit; color:var(--muted); background:none; border:0; border-bottom:1px solid transparent; padding:0.2rem 0.4rem; cursor:pointer; }
   .pick button:hover { color:var(--ink); }
   .pick button[aria-pressed="true"] { color:var(--ink); border-bottom-color:var(--ink); }
-  #tt { position:fixed; top:0.9rem; right:1rem; z-index:5; font-family:var(--mono); font-size:0.72rem; letter-spacing:0.12em; text-transform:uppercase; color:var(--muted); background:var(--paper); border:1px solid var(--rule); border-radius:99px; padding:0.3rem 0.7rem; cursor:pointer; }
-  #tt:hover { color:var(--ink); border-color:var(--muted); }
   .rail { position:sticky; top:5rem; align-self:start; display:flex; flex-direction:column; gap:0.85rem; font-family:var(--mono); font-size:0.78rem; letter-spacing:0.14em; }
   .rail a { color:var(--muted); text-decoration:none; display:flex; align-items:center; gap:0.6rem; }
   .rail a::before { content:""; width:0.9rem; height:1px; background:var(--rule); transition:width .2s; }
@@ -110,7 +108,6 @@
 </style>
 </head>
 <body>
-<button id="tt" type="button" aria-label="Switch between light and dark">Dark</button>
 <div class="wrap">
   <header class="top">
     <a class="home" href="/">Suresh Gehlot</a>
@@ -687,19 +684,6 @@
 </div>
 <script>
 (function () {
-  var root = document.documentElement, tt = document.getElementById('tt');
-  var mq = window.matchMedia('(prefers-color-scheme: dark)');
-  function cur() { return root.getAttribute('data-theme') || (mq.matches ? 'dark' : 'light'); }
-  function label() { tt.textContent = cur() === 'dark' ? 'Light' : 'Dark'; }
-  tt.addEventListener('click', function () {
-    var next = cur() === 'dark' ? 'light' : 'dark', sys = mq.matches ? 'dark' : 'light';
-    try { if (next === sys) { root.removeAttribute('data-theme'); localStorage.removeItem('theme'); } else { root.setAttribute('data-theme', next); localStorage.setItem('theme', next); } }
-    catch (e) { root.setAttribute('data-theme', next); }
-    label();
-  });
-  if (mq.addEventListener) mq.addEventListener('change', label);
-  label();
-
   var all = [].slice.call(document.querySelectorAll('.e')), mos = [].slice.call(document.querySelectorAll('.mo'));
   var btns = [].slice.call(document.querySelectorAll('.pick button')), links = [].slice.call(document.querySelectorAll('.rail a'));
   btns.forEach(function (b) {
