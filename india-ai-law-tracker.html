@@ -934,11 +934,13 @@
     if (!lib) lib = import(PDFJS + 'pdf.min.mjs').then(function (m) { m.GlobalWorkerOptions.workerSrc = PDFJS + 'pdf.worker.min.mjs'; return m; }, function (e) { lib = null; throw e; });
     return lib;
   }
+  function kill(t) { try { if (t) t.destroy(); } catch (e) {} }
   function shut() {
     job++; rd.hidden = true; rdp.onscroll = null; rdn.textContent = '';
-    if (cur) { cur.near.disconnect(); cur.far.disconnect(); cur.pdf.destroy(); cur = null; }
     document.querySelector('.wrap').inert = false; var cd = document.getElementById('cord'); if (cd) cd.inert = false;
-    rdp.textContent = ''; document.body.style.overflow = ''; if (back) back.focus();
+    document.body.style.overflow = '';
+    if (cur) { var c0 = cur; cur = null; try { c0.near.disconnect(); c0.far.disconnect(); } catch (e) {} kill(c0.task); }
+    rdp.textContent = ''; if (back) back.focus();
   }
   function closeDoc() { if (inHist) history.back(); else shut(); }
   window.addEventListener('popstate', function () { if (inHist) { inHist = false; if (!rd.hidden) shut(); } });
@@ -950,12 +952,13 @@
     var m = say('Opening the document.');
     rd.hidden = false; document.body.style.overflow = 'hidden'; document.querySelector('.wrap').inert = true; var cd = document.getElementById('cord'); if (cd) cd.inert = true; document.getElementById('rdx').focus();
     if (!inHist) { try { history.pushState({ rd: 1 }, ''); inHist = true; } catch (e) {} }
+    var task = null;
     getLib().then(function (pdfjs) {
-      var task = pdfjs.getDocument({ url: b.dataset.pdf, isEvalSupported: false, disableAutoFetch: true, disableStream: true, wasmUrl: PDFJS + 'wasm/', iccUrl: PDFJS + 'iccs/', standardFontDataUrl: PDFJS + 'standard_fonts/', cMapUrl: PDFJS + 'cmaps/' });
+      task = pdfjs.getDocument({ url: b.dataset.pdf, isEvalSupported: false, disableAutoFetch: true, disableStream: true, wasmUrl: PDFJS + 'wasm/', iccUrl: PDFJS + 'iccs/', standardFontDataUrl: PDFJS + 'standard_fonts/', cMapUrl: PDFJS + 'cmaps/' });
       task.onProgress = function (p) { if (mine === job && p.total > 2097152) m.textContent = 'Opening the document. ' + mb(p.loaded) + ' of ' + mb(p.total) + ' MB'; };
       return task.promise;
     }).then(function (pdf) {
-      if (mine !== job) { pdf.destroy(); return; }
+      if (mine !== job) { kill(task); return; }
       return pdf.getPage(1).then(function (p1) {
         if (mine !== job) return;
         rdp.textContent = '';
@@ -976,7 +979,7 @@
         }
         var near = new IntersectionObserver(function (es) { es.forEach(function (en) { if (en.isIntersecting && !en.target.dataset.done) draw(en.target); }); }, { root: rdp, rootMargin: '600px 0px' });
         var far = new IntersectionObserver(function (es) { es.forEach(function (en) { if (!en.isIntersecting && en.target.dataset.done) drop(en.target); }); }, { root: rdp, rootMargin: '4000px 0px' });
-        cur = { near: near, far: far, pdf: pdf };
+        cur = { near: near, far: far, task: task };
         for (var i = 1; i <= pdf.numPages; i++) {
           var d = document.createElement('div'); d.className = 'pg'; d.dataset.n = i; d.style.aspectRatio = v1.width + ' / ' + v1.height; rdp.appendChild(d); boxes.push(d); near.observe(d); far.observe(d);
         }
