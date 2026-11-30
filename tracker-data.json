@@ -4,9 +4,55 @@
  "author": "Suresh Gehlot",
  "licence": "https://creativecommons.org/licenses/by/4.0/",
  "licence_note": "The summaries and data are free to reuse with credit. The documents themselves keep their own terms.",
- "updated": "2026-11-29",
- "count": 359,
+ "updated": "2026-12-01",
+ "count": 362,
  "entries": [
+  {
+   "id": 276,
+   "link": "https://sureshgehlot.com/india-ai-law-tracker/#e276",
+   "date": "2026-11-30",
+   "date_precision": "day",
+   "title": "Amodei: We Must Pace the Frontier, Part 2",
+   "kind": "Statement",
+   "jurisdiction": "United States",
+   "summary": "In a second essay Anthropic’s chief executive set out five principles for a US law on frontier AI: risk assessments before a company trains or internally deploys a new frontier model, mandatory testing with power to block releases, embedded evaluators, a waiting period of perhaps 60 to 90 days before a much more capable model may be used to improve its successors, and capability thresholds set by a federal agency. He wants a federal statute to be a floor that leaves states free to go further, says regulation should not displace tort liability, and backs chip export controls. Anthropic says it has delayed pretraining of its next model by at least six weeks, from November to January, and will not use a new frontier model for research on future models in the first 14 days after training.",
+   "why_it_matters": "It turns the September call into terms a bill could carry, including a statutory limit on recursive self-improvement, and takes a position against federal preemption of state AI laws.",
+   "status": "Proposal only. Anthropic’s own steps are voluntary, and it says it will write some of them into its Responsible Scaling Policy.",
+   "see_also": [
+    275,
+    277,
+    262,
+    213
+   ],
+   "source_url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+   "coverage_url": "https://x.com/DarioAmodei/status/2127395811915145423",
+   "added": "2026-12-01",
+   "revised": null,
+   "posts": [
+    "https://x.com/DarioAmodei/status/2127395811915145423"
+   ]
+  },
+  {
+   "id": 277,
+   "link": "https://sureshgehlot.com/india-ai-law-tracker/#e277",
+   "date": "2026-11-30",
+   "date_precision": "day",
+   "title": "OpenAI: People must remain in control of the future",
+   "kind": "Statement",
+   "jurisdiction": "United States",
+   "summary": "Sam Altman, Greg Brockman and OpenAI proposed that frontier developers agree common standards for superintelligence on two principles: limits on how capable AI may become relative to people, loosened as confidence in safety and alignment grows, and proof of sufficient safeguards before a model passes each capability threshold. OpenAI offers its ‘perplexity’ measure as the basis for those thresholds, says the test for passing the first one should be whether a model can still be monitored, and will publish its perplexity figures over time. It says it would rather never build superintelligence than build it in a way that gives up human control.",
+   "why_it_matters": "Published the same day as Amodei’s second essay. Both rest on capability thresholds, but OpenAI frames them as standards agreed among developers and names no statute or regulator.",
+   "status": "Proposal only. No threshold values were published.",
+   "see_also": [
+    276,
+    275,
+    262
+   ],
+   "source_url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
+   "coverage_url": "https://clashreport.com/world/articles/openai-limits-superintelligence-control-928g8fjwjlu",
+   "added": "2026-12-01",
+   "revised": null
+  },
   {
    "id": 274,
    "link": "https://sureshgehlot.com/india-ai-law-tracker/#e274",
@@ -315,6 +361,31 @@
     "bytes": 252960,
     "sha256": "577bd9cb27e782813af272e8ae450be9554f4e04b284942f16ffa498bf849ae8"
    }
+  },
+  {
+   "id": 275,
+   "link": "https://sureshgehlot.com/india-ai-law-tracker/#e275",
+   "date": "2026-09-12",
+   "date_precision": "day",
+   "title": "Amodei: We Must Pace the Frontier",
+   "kind": "Statement",
+   "jurisdiction": "United States",
+   "summary": "Anthropic’s chief executive argued that frontier developers should slow the rate at which model capabilities improve, citing AI systems’ growing part in building their successors and the OpenAI and Hugging Face incident. He proposed three steps: third-party evaluators embedded in each lab, common standards and limits among companies in democracies, and coordination with other governments where it can be verified. Anthropic committed on its own to host an external review team with access close to that of its internal risk teams and freedom to publish its findings. The essay calls regulation of all US frontier companies the most effective route and asks the government for a narrow antitrust waiver for safety talks between companies. Sam Altman replied the same day that OpenAI would also take evaluators with employee-like access.",
+   "why_it_matters": "A frontier developer asked in public to be slowed and tied the request to checks by outsiders, which gave legislators a working model to write into law.",
+   "status": "Voluntary. A second part on 30 November 2026 set out principles for legislation.",
+   "see_also": [
+    276,
+    249,
+    265
+   ],
+   "source_url": "https://darioamodei.com/post/we-must-pace-the-frontier",
+   "coverage_url": "https://x.com/sama/status/2098811563415150910",
+   "added": "2026-12-01",
+   "revised": null,
+   "posts": [
+    "https://x.com/DarioAmodei/status/2098773920774074715",
+    "https://x.com/sama/status/2098811563415150910"
+   ]
   },
   {
    "id": 2075,
