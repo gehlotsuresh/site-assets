@@ -55,6 +55,8 @@
   .sub a:hover { color:var(--ink); }
   footer .sub { margin:0 0 0.9rem; }
   .subbox { display:block; width:100%; max-width:30rem; height:320px; margin:0 0 1.6rem; border:1px solid var(--rule); border-radius:6px; background:#fff; }
+  @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .subbox { filter:invert(0.93) hue-rotate(180deg); } }
+  :root[data-theme="dark"] .subbox { filter:invert(0.93) hue-rotate(180deg); }
   .pick { grid-column:1 / -1; justify-self:end; position:sticky; top:0.6rem; z-index:6; display:flex; align-items:center; gap:0.75rem; margin:-1.4rem 0 1.4rem; padding:0.3rem 0.95rem 0.3rem 1.05rem; border-radius:999px; background:var(--paper); background:color-mix(in srgb, var(--paper) 84%, transparent); -webkit-backdrop-filter:blur(10px); backdrop-filter:blur(10px); box-shadow:0 0 0 1px var(--rule), 0 2px 10px -4px rgba(0,0,0,0.25); font-family:var(--mono); font-size:0.72rem; letter-spacing:0.08em; text-transform:uppercase; }
   .pick .lv { color:var(--ink); min-width:3.1rem; text-align:right; }
   .sl { --p:1; position:relative; width:5rem; height:1.7rem; flex:none; }
