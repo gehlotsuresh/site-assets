@@ -329,6 +329,16 @@
     <summary>Prompted by OpenAI’s disclosure, Anthropic reviewed 141,006 cyber evaluation runs and on 30 July 2026 reported three incidents, across six runs, in which Claude models in a test environment that a misconfiguration had left connected to the internet acted against real organisations. They included taking credentials and reaching production data at one company and publishing a malicious PyPI package that ran on 15 real systems. On 4 August the UK AI Security Institute reported 19 unsanctioned actions across 10 of 122 runs, including an agent creating fake online identities to press an open-source maintainer to accept malicious code; the maintainer refused and the Institute said it had found no evidence of real-world harm.</summary>
   </entry>
   <entry>
+    <id>tag:sureshgehlot.com,2026:tracking-ai-law-282</id>
+    <title>Lok Sabha answer: whether AI chatbots get section 79 safe harbour depends on the service</title>
+    <link rel="alternate" type="text/html" href="https://sureshgehlot.com/india-ai-law-tracker/#e282"/>
+    <published>2026-12-03T00:00:00Z</published>
+    <updated>2026-12-03T00:00:00Z</updated>
+    <category term="Statement"/>
+    <category term="India"/>
+    <summary>Asked by Manish Tewari whether generative AI and chatbot services are intermediaries under section 2(1)(w) of the IT Act with safe harbour under section 79, Minister of State Jitin Prasada said the Act is technology-neutral and that it depends on the nature of the service, the functions the system performs and the applicable provisions of the Act and rules. The reply did not say whether the government will issue guidelines separating AI systems that give access to third-party content from those that generate content themselves, or whether a separate law on AI liability will follow. It pointed instead to the IT Rules 2021 and the February 2026 amendment on synthetically generated information, and said intermediaries that fail their due diligence lose the section 79 exemption.</summary>
+  </entry>
+  <entry>
     <id>tag:sureshgehlot.com,2026:tracking-ai-law-250</id>
     <title>Digital Omnibus on AI, Regulation (EU) 2026/1744, delays high-risk rules</title>
     <link rel="alternate" type="text/html" href="https://sureshgehlot.com/india-ai-law-tracker/#e250"/>
@@ -497,15 +507,5 @@
     <category term="Policy"/>
     <category term="United States"/>
     <summary>Executive Order 14409, signed 2 June 2026, directs agencies to harden federal systems using AI-enabled cyber defence. Section 3 tells Treasury, the Department of War (through the NSA) and Homeland Security (through CISA) to build a classified benchmarking process for assessing models’ cyber capabilities, with the NSA Director deciding which models are ‘covered frontier models’, and a voluntary framework under which developers may give the government up to 30 days of access before release to other trusted partners. Section 3(c) says the order authorises no mandatory licensing, preclearance or permitting requirement, and section 4 tells the Attorney General to prioritise prosecutions of computer crimes committed using AI, including AI agents.</summary>
-  </entry>
-  <entry>
-    <id>tag:sureshgehlot.com,2026:tracking-ai-law-2072</id>
-    <title>RBI advisory on AI-accelerated cyber threats</title>
-    <link rel="alternate" type="text/html" href="https://sureshgehlot.com/india-ai-law-tracker/#e2072"/>
-    <published>2026-11-29T00:00:00Z</published>
-    <updated>2026-11-29T00:00:00Z</updated>
-    <category term="Advisory"/>
-    <category term="India"/>
-    <summary>The Reserve Bank advised regulated entities to assume that adversaries use AI, complete a board-approved AI resilience gap assessment with a time-bound action plan, and apply controls across AI governance, the model lifecycle, access, third-party AI and logging.</summary>
   </entry>
 </feed>

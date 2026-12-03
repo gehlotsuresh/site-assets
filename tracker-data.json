@@ -5,7 +5,7 @@
  "licence": "https://creativecommons.org/licenses/by/4.0/",
  "licence_note": "The summaries and data are free to reuse with credit. The documents themselves keep their own terms.",
  "updated": "2026-12-03",
- "count": 366,
+ "count": 367,
  "entries": [
   {
    "id": 278,
@@ -770,6 +770,34 @@
    "coverage_url": "https://www.aisi.gov.uk/blog/incident-report-unsanctioned-agent-behaviour-during-cyber-testing",
    "added": "2026-11-29",
    "revised": null
+  },
+  {
+   "id": 282,
+   "link": "https://sureshgehlot.com/india-ai-law-tracker/#e282",
+   "date": "2026-07-29",
+   "date_precision": "day",
+   "title": "Lok Sabha answer: whether AI chatbots get section 79 safe harbour depends on the service",
+   "kind": "Statement",
+   "jurisdiction": "India",
+   "summary": "Asked by Manish Tewari whether generative AI and chatbot services are intermediaries under section 2(1)(w) of the IT Act with safe harbour under section 79, Minister of State Jitin Prasada said the Act is technology-neutral and that it depends on the nature of the service, the functions the system performs and the applicable provisions of the Act and rules. The reply did not say whether the government will issue guidelines separating AI systems that give access to third-party content from those that generate content themselves, or whether a separate law on AI liability will follow. It pointed instead to the IT Rules 2021 and the February 2026 amendment on synthetically generated information, and said intermediaries that fail their due diligence lose the section 79 exemption.",
+   "why_it_matters": "It is the government’s first formal statement on whether chatbots are intermediaries, and it leaves the question to case-by-case analysis of what each service does.",
+   "status": "Written answer to Lok Sabha Unstarred Question 1647 (18th Lok Sabha, Session 8); no legal effect. The official copy is on Digital Sansad, which has no stable link to it; the copy shown is identical.",
+   "see_also": [
+    207,
+    1034,
+    178,
+    1031
+   ],
+   "source_url": "https://www.medianama.com/wp-content/uploads/2026/07/AU1647_t2GNUQ.pdf",
+   "coverage_url": "https://www.medianama.com/2026/07/223-meity-ai-platforms-safe-harbor/",
+   "added": "2026-12-03",
+   "revised": null,
+   "copy": {
+    "url": "https://docs.sureshgehlot.com/tal-282.pdf",
+    "pages": 4,
+    "bytes": 158139,
+    "sha256": "5eaeb688d38fcf31c8aead5242d903fe2dd210eff70537f38a80a9322621b89a"
+   }
   },
   {
    "id": 250,
