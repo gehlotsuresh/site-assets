@@ -45,7 +45,8 @@
   a:focus-visible, button:focus-visible, summary:focus-visible { outline:2px solid var(--ink); outline-offset:3px; border-radius:2px; }
   .wrap { display:grid; grid-template-columns:7rem minmax(0, 48rem); column-gap:3rem; max-width:64rem; margin:0 auto; padding:2.5rem 1.5rem 6rem; }
   .top { grid-column:1 / -1; display:flex; flex-wrap:wrap; align-items:baseline; gap:0.4rem 1.2rem; margin:0 0 3rem; padding-right:2.5rem; }
-  .top .home { font-size:0.95rem; color:var(--muted); }
+  .top .home { flex-basis:100%; font-size:0.95rem; color:var(--muted); }
+  .top h1 { flex-basis:100%; }
   .top h1 { font-weight:600; font-size:2rem; line-height:1.15; letter-spacing:-0.01em; margin:0; }
   .dek { flex-basis:100%; order:2; margin:0.5rem 0 0; max-width:38rem; font-size:1.05rem; line-height:1.5; color:var(--muted); }
   .top .pick { order:1; }
