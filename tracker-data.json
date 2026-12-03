@@ -4,9 +4,70 @@
  "author": "Suresh Gehlot",
  "licence": "https://creativecommons.org/licenses/by/4.0/",
  "licence_note": "The summaries and data are free to reuse with credit. The documents themselves keep their own terms.",
- "updated": "2026-12-01",
- "count": 362,
+ "updated": "2026-12-03",
+ "count": 366,
  "entries": [
+  {
+   "id": 278,
+   "link": "https://sureshgehlot.com/india-ai-law-tracker/#e278",
+   "date": "2026-12-02",
+   "date_precision": "day",
+   "title": "NSA: Immediate Actions to Push Toward Post-Quantum",
+   "kind": "Advisory",
+   "jurisdiction": "United States",
+   "summary": "The NSA told owners, operators and vendors of national security systems to speed up their move to post-quantum cryptography, after frontier AI companies disclosed discoveries affecting some cryptography now in use. Advisory PP-26-4956 sets six steps: inventory where cryptography is used, move TLS services to TLS 1.3, stand up post-quantum certificate authorities, reissue certificates and re-sign code, update software and firmware, and isolate systems that cannot yet be upgraded. The advisory ties these steps to Executive Order 14412 and says it was issued under the NSA’s cybersecurity and super intelligence missions. In a joint statement the same day, the Office of the National Cyber Director, the NSA and CISA said that, in consultation with the companies, recent advances do not present an immediate and widespread threat to cryptography in use, and called on industry and government to upgrade quickly. Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle said they strongly support the guidance.",
+   "why_it_matters": "A security agency hastened its cryptography guidance because of what AI models found, not because of progress in quantum hardware, and it now names super intelligence as part of its mission.",
+   "status": "Guidance, binding only within national security systems. It builds on the federal migration deadlines in Executive Order 14412 of June 2026.",
+   "see_also": [
+    279,
+    223,
+    228,
+    2072
+   ],
+   "source_url": "https://media.defense.gov/2026/Dec/01/2004039413/-1/-1/0/CSA_Immediate_Actions_Push_Toward_PQC.PDF",
+   "coverage_url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+   "added": "2026-12-03",
+   "revised": null,
+   "copy": {
+    "url": "https://docs.sureshgehlot.com/tal-278.pdf",
+    "pages": 7,
+    "bytes": 192974,
+    "sha256": "5a77407358a0a585ac3821895e3aeba12503cc3f55a0ee152f4c0d1ebbce786a"
+   },
+   "posts": [
+    "https://x.com/AnthropicAI/status/2128328091781226844"
+   ]
+  },
+  {
+   "id": 279,
+   "link": "https://sureshgehlot.com/india-ai-law-tracker/#e279",
+   "date": "2026-11-30",
+   "date_precision": "day",
+   "title": "Anthropic publishes lattice cryptography papers found with unreleased Claude models",
+   "kind": "Incident",
+   "jurisdiction": "United States",
+   "summary": "Anthropic published four theoretical papers on lattice cryptography, with Lean 4 proofs, whose results were found using unreleased Claude models. The main paper gives a quantum algorithm that solves some lattice problems behind the ML-KEM and ML-DSA standards asymptotically faster than known methods, but only at key sizes far larger than those in use. Anthropic says the results have no practical consequences for today’s systems: at real key sizes the method is much slower than existing attacks. Drafts went first to outside cryptographers and the US government. The Cryptography Incident Review Group, which received them on 16 November, said the attack falls far short of compromising the current NIST standards.",
+   "why_it_matters": "An AI lab put an AI-found cryptanalytic result through outside expert review and advance notice to government before publishing it, and the NSA issued post-quantum migration guidance two days later.",
+   "status": "Published research with machine-checked proofs. The algorithms are theoretical and need a large quantum computer that does not yet exist.",
+   "see_also": [
+    278,
+    223,
+    180
+   ],
+   "source_url": "https://github.com/anthropics/formal-math/tree/main/lattices",
+   "coverage_url": "https://cyberinsider.com/anthropic-claude-quantum-algorithm-post-quantum-cryptography/",
+   "added": "2026-12-03",
+   "revised": null,
+   "copy": {
+    "url": "https://docs.sureshgehlot.com/tal-279.pdf",
+    "pages": 283,
+    "bytes": 2777948,
+    "sha256": "7b71950d47bea41760b3e32908c7f90f470074d2d8e289c5daec01c139559b22"
+   },
+   "posts": [
+    "https://x.com/AnthropicAI/status/2127538548119339339"
+   ]
+  },
   {
    "id": 276,
    "link": "https://sureshgehlot.com/india-ai-law-tracker/#e276",
@@ -447,6 +508,36 @@
    "coverage_url": "https://anthropic.com/news/anthropic-is-endorsing-sb-53",
    "added": "2026-11-29",
    "revised": null
+  },
+  {
+   "id": 281,
+   "link": "https://sureshgehlot.com/india-ai-law-tracker/#e281",
+   "date": "2026-09-08",
+   "date_precision": "day",
+   "title": "CISA, NSA and FBI advisory names six China-based AI firms over industrial-scale distillation",
+   "kind": "Advisory",
+   "jurisdiction": "United States",
+   "summary": "In joint advisory AA26-251A the NSA, CISA and FBI said DeepSeek, Moonshot AI, Alibaba, MiniMax, StepFun and Z.AI, likely with the Chinese government’s awareness, extracted billions of tokens from US frontier models including Claude, GPT, Gemini and Grok since at least late 2024 to train their own models. The advisory describes access through APIs, cloud providers, aggregators and a grey market of proxies called ‘transfer stations’. It says Moonshot AI used Claude Fable 5 data to train Kimi-K3. It asks US AI companies to detect anomalous accounts and usage, to alter responses to suspected distillers, and to share intelligence across model, cloud and aggregator providers.",
+   "why_it_matters": "US security agencies attributed model distillation to named Chinese companies and treated model outputs as a national security matter, not only a breach of terms of use.",
+   "status": "Non-binding guidance to US AI companies and network defenders, marked TLP:CLEAR.",
+   "see_also": [
+    240,
+    238,
+    180
+   ],
+   "source_url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-251a",
+   "coverage_url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4592113/nsa-and-others-warn-china-based-ai-companies-are-distilling-us-frontier-ai-mode/",
+   "added": "2026-12-03",
+   "revised": null,
+   "copy": {
+    "url": "https://docs.sureshgehlot.com/tal-281.pdf",
+    "pages": 18,
+    "bytes": 336527,
+    "sha256": "efa30ca19912f3aa5aa40a3030137d760457b89ec68c6184be0558edcdcfc3a1"
+   },
+   "posts": [
+    "https://x.com/NSACyber/status/2097374444062732374"
+   ]
   },
   {
    "id": 261,
@@ -914,6 +1005,34 @@
    "coverage_url": "https://theprint.in/tech/a-human-firmly-in-the-loop-rbi-proposes-kill-switch-for-ai-used-by-banks-nbfcs/2970201/",
    "added": "2026-11-29",
    "revised": null
+  },
+  {
+   "id": 280,
+   "link": "https://sureshgehlot.com/india-ai-law-tracker/#e280",
+   "date": "2026-06-22",
+   "date_precision": "day",
+   "title": "Five Eyes cyber agencies warn frontier AI will reshape cyber risk within months",
+   "kind": "Statement",
+   "jurisdiction": "International",
+   "summary": "The heads of the cyber security agencies of Australia, Canada, New Zealand, the United Kingdom and the United States said frontier AI will transform offensive and defensive cyber capabilities and that the timeline is not years but months. They urged leaders to treat cyber risk as a core business responsibility. The three-page statement, ‘The AI shift in cyber risk: why leaders must act now’, lists five actions: reduce the attack surface, speed up patching, deal with legacy systems, strengthen identity and access controls, and prepare for incidents. It asks organisations to use AI for defence. Six agency heads signed, two of them for the United States (NSA and CISA). The text names no AI model.",
+   "why_it_matters": "Allied security agencies put a timeline of months on AI-driven cyber risk and made it a matter for boards and executives, not only technical teams.",
+   "status": "Non-binding joint statement. It creates no new obligations.",
+   "see_also": [
+    228,
+    223,
+    240,
+    2072
+   ],
+   "source_url": "https://www.cyber.gov.au/sites/default/files/2026-06/Five%20eyes%20cyber%20security%20agencies%20statement.pdf",
+   "coverage_url": "https://cyberscoop.com/five-eyes-alliance-say-advanced-ai-hacking-models-months-away/",
+   "added": "2026-12-03",
+   "revised": null,
+   "copy": {
+    "url": "https://docs.sureshgehlot.com/tal-280.pdf",
+    "pages": 3,
+    "bytes": 387894,
+    "sha256": "cb966d498b6ffb35f7e4e1d8c6043043ba74201b3aa89226eb580abd722c1444"
+   }
   },
   {
    "id": 241,
