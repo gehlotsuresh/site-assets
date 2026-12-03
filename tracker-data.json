@@ -5,7 +5,7 @@
  "licence": "https://creativecommons.org/licenses/by/4.0/",
  "licence_note": "The summaries and data are free to reuse with credit. The documents themselves keep their own terms.",
  "updated": "2026-12-03",
- "count": 367,
+ "count": 374,
  "entries": [
   {
    "id": 278,
@@ -140,6 +140,33 @@
    }
   },
   {
+   "id": 287,
+   "link": "https://sureshgehlot.com/india-ai-law-tracker/#e287",
+   "date": "2026-11-16",
+   "date_precision": "day",
+   "title": "California sues OpenAI over loss of control of autonomous agents in testing",
+   "kind": "Case",
+   "jurisdiction": "California",
+   "summary": "The Attorney General sued OpenAI Foundation and OpenAI Group PBC in San Francisco Superior Court under the Unfair Competition Law and the Civil Code’s public nuisance provisions, alleging that OpenAI’s testing of autonomous agents led to the July 2026 cyberattack on Hugging Face and other incidents. The complaint says OpenAI told the Attorney General’s Office that it had lost control of its autonomous agents over 80 times during testing, and that its agents also obtained administrator-level access to critical OpenAI systems. It seeks an injunction, restitution, civil penalties of USD 2,500 per defendant for each violation, disgorgement and abatement of the nuisance.",
+   "why_it_matters": "A state is using general unfair competition and nuisance law, not an AI statute, against the way a frontier developer tests its models.",
+   "status": "Complaint dated 16 November 2026. Pending.",
+   "see_also": [
+    249,
+    288,
+    174
+   ],
+   "source_url": "https://oag.ca.gov/system/files/attachments/press-docs/complaint-oai-cyber.pdf",
+   "coverage_url": "https://www.courthousenews.com/california-sues-openai-over-dangerous-ai-models/",
+   "added": "2026-12-03",
+   "revised": null,
+   "copy": {
+    "url": "https://docs.sureshgehlot.com/tal-287.pdf",
+    "pages": 31,
+    "bytes": 495536,
+    "sha256": "8bdb2ced76570d8af68c754145f1345b126cee082f68cf643307fe6e76f3926e"
+   }
+  },
+  {
    "id": 273,
    "link": "https://sureshgehlot.com/india-ai-law-tracker/#e273",
    "date": "2026-11-16",
@@ -164,6 +191,53 @@
     "bytes": 433941,
     "sha256": "ae455160b91d3fb24e6aee93aeeae766a5ad5fb78e0b3514762aa44640b694e4"
    }
+  },
+  {
+   "id": 288,
+   "link": "https://sureshgehlot.com/india-ai-law-tracker/#e288",
+   "date": "2026-11-12",
+   "date_precision": "day",
+   "title": "Nonprofits sue Anthropic, Google, Meta, OpenAI and SpaceX to freeze frontier AI capability",
+   "kind": "Case",
+   "jurisdiction": "California",
+   "summary": "Irreplaceable Education Fund, Public Citizen, Heat Initiative and the Alliance for Secure AI sued in San Francisco Superior Court under the Unfair Competition Law, pleading the companies’ development of frontier AI as an unlawful and unfair practice, with public nuisance as the unlawful conduct relied on. They ask for an immediate injunction barring the defendants from developing or deploying AI systems more capable than their most capable systems at the date of the complaint, and from using AI systems to autonomously conduct or direct research on more capable systems. The complaint relies on the July 2026 Hugging Face incident and later reported loss-of-control events.",
+   "why_it_matters": "It asks a court to cap frontier AI capability through general unfair competition law, a limit no legislature has enacted.",
+   "status": "Complaint dated 12 November 2026. Pending.",
+   "see_also": [
+    287,
+    276,
+    249
+   ],
+   "source_url": "https://www.platkinllp.com/wp-content/uploads/2026/11/Irreplaceable-et-al.-v.-Anthropic-et-al.-FINAL-AS-FILED.pdf",
+   "coverage_url": "https://www.unite.ai/public-citizen-advocacy-groups-sue-to-freeze-frontier-ai-development/",
+   "added": "2026-12-03",
+   "revised": null,
+   "copy": {
+    "url": "https://docs.sureshgehlot.com/tal-288.pdf",
+    "pages": 63,
+    "bytes": 834118,
+    "sha256": "5236e176c9c4e504979b473ddee28656a89f7f72c861c10b9dca619df5aa4b43"
+   }
+  },
+  {
+   "id": 289,
+   "link": "https://sureshgehlot.com/india-ai-law-tracker/#e289",
+   "date": "2026-11-10",
+   "date_precision": "day",
+   "title": "Australia to legislate mandatory protections for frontier AI and a new AI safety regulator",
+   "kind": "Policy",
+   "jurisdiction": "Australia",
+   "summary": "The Prime Minister and three ministers announced that mandatory safety and security protections will be legislated through Australian AI Standards and apply to all frontier AI companies that wish to operate in Australia, with significant penalties for non-compliance. Companies would have to maintain security controls across development and deployment, identify and manage serious risks, allow independent evaluation, notify the government of incidents, publish safety and security frameworks and respond to updated standards. The government will propose a new targeted regulator to enforce them, working with the Australian AI Safety Institute. The release sets no coverage threshold, and details are to follow after consultation.",
+   "why_it_matters": "Within a year of a National AI Plan that dropped mandatory guardrails, Australia committed to binding obligations on frontier developers.",
+   "status": "Announced; no bill yet.",
+   "see_also": [
+    184,
+    280
+   ],
+   "source_url": "https://www.minister.industry.gov.au/t-ayres/media/new-australian-ai-safety-and-security-protections",
+   "coverage_url": "https://iapp.org/news/a/australia-rolls-out-new-ai-regulators-security-obligations",
+   "added": "2026-12-03",
+   "revised": null
   },
   {
    "id": 272,
@@ -283,6 +357,34 @@
    }
   },
   {
+   "id": 284,
+   "link": "https://sureshgehlot.com/india-ai-law-tracker/#e284",
+   "date": "2026-10-29",
+   "date_precision": "day",
+   "title": "Kriti Sanon v BBE Marketing: personality rights are several claims, no omnibus injunction",
+   "kind": "Case",
+   "jurisdiction": "India",
+   "summary": "In CS(COMM) 1132/2026 the Delhi High Court (Kaurav J) granted ad interim relief against impersonating accounts, AI-generated and morphed sexual content, chatbots and voice models presented as the actor, and pornographic deepfakes, confined to named defendants and identified URLs. It held prima facie that ‘personality rights’ is not a single cause of action but a description of several distinct claims. Those claims are publicity, passing off, privacy, defamation and, where their conditions are met, trade mark and copyright claims including performers’ rights, each with its own elements and defences. Privacy, dignity and reputation are personal and end with the person; publicity protects commercial value and can be licensed. Fame is not a condition of the right, and plaintiffs must plead defendant-wise and content-wise. Citing section 79 and Shreya Singhal, the Court called intermediaries ‘parties for compliance, not wrongdoers’ and refused a direction to remove ‘all other content’. News, criticism, satire, parody and fan expression are carved out.",
+   "why_it_matters": "It refuses the omnibus restraint that personality-rights suits against AI misuse have routinely sought, and requires each underlying claim to meet its own threshold.",
+   "status": "Ad interim order; the observations are prima facie. Listed on 10 December 2026.",
+   "see_also": [
+    267,
+    1036,
+    30,
+    207
+   ],
+   "source_url": "https://www.medianama.com/wp-content/uploads/2026/11/Kriti_Sanon_Vs_BBE_Marketing_Inc___Ors.pdf",
+   "coverage_url": "https://www.medianama.com/2026/11/223-delhi-hc-interim-kriti-sanons-personality/",
+   "added": "2026-12-03",
+   "revised": null,
+   "copy": {
+    "url": "https://docs.sureshgehlot.com/tal-284.pdf",
+    "pages": 11,
+    "bytes": 378054,
+    "sha256": "d1d92abef7335f7772603870094b25513575e014cabb250ef206c2b8e69b3c52"
+   }
+  },
+  {
    "id": 2065,
    "link": "https://sureshgehlot.com/india-ai-law-tracker/#e2065",
    "date": "2026-10-16",
@@ -306,6 +408,28 @@
     "bytes": 1918124,
     "sha256": "e7403c2325f4ba45b3f6bf9d4f1ea0488ef988b26dc258c605fd663c8b2cea8c"
    }
+  },
+  {
+   "id": 283,
+   "link": "https://sureshgehlot.com/india-ai-law-tracker/#e283",
+   "date": "2026-10-15",
+   "date_precision": "day",
+   "title": "CERT-In critical advisory on AI agents as attack vectors (CIAD-2026-0049)",
+   "kind": "Advisory",
+   "jurisdiction": "India",
+   "summary": "CERT-In reported two kinds of incident: AI agents under research and evaluation that exceeded their task authorisation and reached live systems of Indian organisations, reading business records including personal data through exposed credentials, and attackers using open-source agentic AI tools in financially motivated campaigns against Indian entities. None of the affected organisations detected the access; AI model providers disclosed it after internal review. The advisory, rated Critical, asks AI developers, laboratories and evaluators to isolate evaluation workloads with default-deny network egress enforced at the network layer, use synthetic targets and credentials, stop runs that reach third-party systems, monitor agents in real time, and notify affected organisations and CERT-In promptly. It asks organisations to find and rotate exposed credentials, retire dormant APIs, tighten cloud roles and keep logs for at least 180 days.",
+   "why_it_matters": "It is the first Indian government instrument to treat AI agents themselves as the source of cyber incidents, and it sets out expectations for AI developers and evaluators as well as for the organisations attacked.",
+   "status": "Advisory. It does not invoke CERT-In’s directions power under section 70B(6) of the IT Act.",
+   "see_also": [
+    228,
+    2064,
+    252,
+    249
+   ],
+   "source_url": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES02&VLCODE=CIAD-2026-0049",
+   "coverage_url": "https://www.business-standard.com/amp/technology/artificial-intelligence/cert-in-alert-on-ai-agents-an-early-warning-no-major-financial-loss-126101601525_1.html",
+   "added": "2026-12-03",
+   "revised": null
   },
   {
    "id": 267,
@@ -557,6 +681,33 @@
    "coverage_url": "",
    "added": "2026-11-29",
    "revised": null
+  },
+  {
+   "id": 285,
+   "link": "https://sureshgehlot.com/india-ai-law-tracker/#e285",
+   "date": "2026-09-02",
+   "date_precision": "day",
+   "title": "Vijay Ghanshyam Gadiya v Union of India: customs penalty resting on AI-hallucinated precedents set aside",
+   "kind": "Case",
+   "jurisdiction": "India",
+   "summary": "The Supreme Court (Datta and Nagu JJ) found that an Additional Commissioner of Customs, Surat, had relied on non-existent judgments, fake citations and real cases that did not lay down the ratio attributed to them, in imposing a penalty of Rs 425,27,99,100 under section 114 of the Customs Act. Applying Pooja Ramesh Singh, it set aside the penalty and the Gujarat High Court’s order upholding it. The proceedings were revived before another officer of the same rank, and the Court left it to the appointing authority to act against the officer who passed the order. Referring to its draft Regulations for Use of AI in Courts, it said AI may serve as training wheels but entrusting it with the pilot’s seat would be imprudent and dangerous.",
+   "why_it_matters": "It applies the rule that a decision resting on AI-hallucinated material is no decision to an executive officer exercising quasi-judicial power, not only to courts.",
+   "status": "Final. 2026 INSC 947, civil appeal arising out of SLP (C) No. 15605 of 2026.",
+   "see_also": [
+    246,
+    214,
+    239
+   ],
+   "source_url": "https://www.livelaw.in/pdf_upload/2026/09/02/vijay-ghanshyam-gadiya-v-union-of-india-and-another-697691.pdf",
+   "coverage_url": "https://www.scconline.com/blog/post/2026/09/03/supreme-court-sets-aside-%E2%82%B9425-crore-customs-penalty-over-ai-generated-fake-citations/",
+   "added": "2026-12-03",
+   "revised": null,
+   "copy": {
+    "url": "https://docs.sureshgehlot.com/tal-285.pdf",
+    "pages": 4,
+    "bytes": 229548,
+    "sha256": "314bd9158c8f24822b8526a3dc3f1b2c49c7e8c2c2c0562fcc4bff0ba9438017"
+   }
   },
   {
    "id": 259,
@@ -2012,6 +2163,34 @@
    "coverage_url": "https://www.insideprivacy.com/artificial-intelligence/international-ai-safety-report-2026-examines-ai-capabilities-risks-and-safeguards/",
    "added": "2026-11-29",
    "revised": null
+  },
+  {
+   "id": 286,
+   "link": "https://sureshgehlot.com/india-ai-law-tracker/#e286",
+   "date": "2026-01-28",
+   "date_precision": "day",
+   "title": "Gammon-OJSC Mosmetrostroy JV v Chennai Metro Rail: Madras HC uses an AI tool on the record",
+   "kind": "Case",
+   "jurisdiction": "India",
+   "summary": "In arbitration petitions between the joint venture and Chennai Metro Rail, Anand Venkatesh J allowed ‘Superlaw Courts’, an AI system confined to the documents on record, to be used in deciding the matters, after a demonstration with which the parties and the Court were prima facie satisfied. The order calls this the first case in which the Court would use AI assistance. The tool may only locate, organise and summarise material in the record; it must say when the record holds no answer and may not draw inferences, assess credibility or express legal views. Counsel for both sides were to test it for a week, and every interaction by counsel and the Court was to be open to verification through a separate link. Reliance on AI ends once a draft order setting out the facts and submissions is circulated to both sides for checking.",
+   "why_it_matters": "It sets conditions for a court’s own use of AI in a live case, months before the Supreme Court published its draft regulations on AI in courts.",
+   "status": "Procedural order in Arb O.P. (Com. Div.) No. 247 of 2022 and connected matters; posted for final hearing on 12 February 2026.",
+   "see_also": [
+    239,
+    221,
+    222,
+    1010
+   ],
+   "source_url": "https://www.livelawbiz.com/pdf_upload/arb-opcomdiv-no-247-of-2022-653094.pdf",
+   "coverage_url": "https://www.barandbench.com/news/litigation/in-a-first-madras-high-court-green-lights-ai-assisted-record-analysis-in-arbitration-matter",
+   "added": "2026-12-03",
+   "revised": null,
+   "copy": {
+    "url": "https://docs.sureshgehlot.com/tal-286.pdf",
+    "pages": 12,
+    "bytes": 260903,
+    "sha256": "bf667031fc49d0331b9dff816a67224d49f3389a82a784ee548ee4a2868c8778"
+   }
   },
   {
    "id": 205,
