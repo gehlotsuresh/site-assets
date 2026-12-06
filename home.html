@@ -245,6 +245,9 @@ function draw(hop,sway,sx,aL,aR){
 function size(){WW=wrap.clientWidth;const rg=document.createRange();rg.selectNodeContents(h1);nameW=rg.getBoundingClientRect().width;
   restX=WW-dateEl.offsetWidth-PW-8;
   if(state==='rest'||state==='roam'){dateX=WW-dateEl.offsetWidth;x=clamp(x,nameW+12,restX);tx=clamp(tx,nameW+12,restX);if(bikeEl.style.display==='block'){bx=restX-BW;bikeEl.style.transform='translateX('+bx+'px)'}}
+  /* The bicycle only appears when it clears the name. If the name grows (web font arriving, a narrow window), it goes. */
+  if(bikeEl.style.display==='block'&&restX-BW<=nameW+24){bikeEl.style.display='none';wrap.style.height='';
+    if(state==='ride'||state==='hop'){state='rest';x=restX;tx=restX;y=0;dateX=WW-dateEl.offsetWidth;kick()}}
   if(!running)draw(0,0,1,22,REST_R)}
 function kick(){if(!running&&!reduce){running=true;requestAnimationFrame(loop)}}
 function loop(t){
@@ -284,13 +287,15 @@ head.addEventListener('pointermove',e=>{if(e.pointerType==='touch'||(state!=='re
 head.addEventListener('pointerleave',()=>{if(state==='roam'){tx=restX;kick()}});
 pup.addEventListener('pointerdown',()=>{if(state!=='rest'&&state!=='roam')return;if(chai){if(sipT<0){sipT=performance.now();kick()}}else if(spinT<0){spinT=performance.now();kick()}});
 function start(){setDate();size();
-  if(sunday&&restX-BW>nameW+16){bikeEl.style.display='block';wrap.style.height='112px';
+  if(sunday&&restX-BW>nameW+24){bikeEl.style.display='block';wrap.style.height='112px';
     if(reduce){state='rest';x=restX;tx=restX;y=0;bx=restX-BW;bikeEl.style.transform='translateX('+bx+'px)';dateX=WW-dateEl.offsetWidth;draw(0,0,1,22,REST_R);return}
-    state='ride';bx=rideX0=WW+20;x=bx+24.5*BS-12.5;y=-(49.5-21.6)*BS;dateX=bx+BW+PW+8;draw(0,0,1,55,55);setTimeout(kick,700);return}
+    state='ride';bx=rideX0=WW+20;bikeEl.style.transform='translateX('+bx+'px)';x=bx+24.5*BS-12.5;y=-(49.5-21.6)*BS;dateX=bx+BW+PW+8;draw(0,0,1,55,55);setTimeout(kick,700);return}
   if(reduce){state='rest';x=restX;tx=restX;dateX=WW-dateEl.offsetWidth;draw(0,0,1,22,REST_R);return}
   state='drop';x=WW-PW-4;y=-60;dateX=WW+40;draw(0,0,1,40,40);setTimeout(kick,900)}
 const ro=new ResizeObserver(size);ro.observe(wrap);
-start();if(document.fonts&&document.fonts.ready)document.fonts.ready.then(size);
+/* Start once the name's font has loaded, so the name is measured at its real width (at most 1.2 s wait). */
+(function(){let go=false;const s=()=>{if(go)return;go=true;start()};if(document.fonts&&document.fonts.ready){document.fonts.ready.then(s);setTimeout(s,1200)}else s()})();
+if(document.fonts&&document.fonts.ready)document.fonts.ready.then(size);
 (function midnight(){const n=new Date(),m=new Date(n.getFullYear(),n.getMonth(),n.getDate()+1,0,0,2);setTimeout(()=>{state='fetch';tx=WW+6;kick();midnight()},m-n)})();
 }</script>
 
