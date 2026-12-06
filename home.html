@@ -226,7 +226,11 @@ const REST_R=chai?48:22;let sipT=-1;
 /* Sunday ride (or #sunday to see it any time): he rides in on a high-wheeler, the date following, then hops down. */
 const sunday=location.hash==='#sunday'||new Date().getDay()===0;
 const bikeEl=document.getElementById('bike'),whl=document.getElementById('whl'),BS=77.8/50,BW=77.8;
-let bx=0,rideX0=0,hopT=-1;
+let bx=0,rideX0=0,hopT=-1,K=1,narrow=false,leaving=false;
+const bt=v=>'translateX('+v+'px)'+(K<1?' scale('+K+')':'');
+/* Where the bicycle stops: beside the puppet's spot on wide screens; on a phone, with his seat over his spot
+   but never closer than 10px to the name (the bicycle then rolls away and he fetches the date). */
+const parkAt=()=>narrow?Math.max(nameW+10,restX-(24.5*BS*K-12.5)):restX-BW;
 const setDate=()=>{dateEl.textContent=new Date().toLocaleDateString('en-GB',{day:'numeric',month:'long'})};
 /* states: drop (lowered on strings), fetch (walks off right), pull (drags date in), rest, roam (follows cursor in header) */
 let WW=0,nameW=0,restX=0,x=0,y=0,tx=0,phase=0,state='rest',spinT=-1,bowT=-1,running=false,dateX=0;
@@ -244,27 +248,31 @@ function draw(hop,sway,sx,aL,aR){
 }
 function size(){WW=wrap.clientWidth;const rg=document.createRange();rg.selectNodeContents(h1);nameW=rg.getBoundingClientRect().width;
   restX=WW-dateEl.offsetWidth-PW-8;
-  if(state==='rest'||state==='roam'){dateX=WW-dateEl.offsetWidth;x=clamp(x,nameW+12,restX);tx=clamp(tx,nameW+12,restX);if(bikeEl.style.display==='block'){bx=restX-BW;bikeEl.style.transform='translateX('+bx+'px)'}}
+  if(state==='rest'||state==='roam'){dateX=WW-dateEl.offsetWidth;x=clamp(x,nameW+12,restX);tx=clamp(tx,nameW+12,restX);if(bikeEl.style.display==='block'&&!narrow){bx=restX-BW;bikeEl.style.transform=bt(bx)}}
   /* The bicycle only appears when it clears the name. If the name grows (web font arriving, a narrow window), it goes. */
-  if(bikeEl.style.display==='block'&&restX-BW<=nameW+24){bikeEl.style.display='none';wrap.style.height='';
+  if(bikeEl.style.display==='block'&&!narrow&&restX-BW<=nameW+24){bikeEl.style.display='none';wrap.style.height='';
     if(state==='ride'||state==='hop'){state='rest';x=restX;tx=restX;y=0;dateX=WW-dateEl.offsetWidth;kick()}}
   if(!running)draw(0,0,1,22,REST_R)}
 function kick(){if(!running&&!reduce){running=true;requestAnimationFrame(loop)}}
 function loop(t){
   let hop=0,sway=0,sx=1,aL=22,aR=REST_R,busy=true;const dw=dateEl.offsetWidth;
   if(state==='ride'||state==='hop'){
-    const park=restX-BW;
+    const park=parkAt();
     if(state==='ride'){const dx=park-bx,st=Math.sign(dx)*Math.min(Math.abs(dx),Math.max(0.6,Math.abs(dx)*0.018+0.5));bx+=st;
-      whl.setAttribute('transform','rotate('+(-(rideX0-bx)/(14*BS)*57.3).toFixed(1)+' 17 35.5)');
-      x=bx+24.5*BS-12.5;y=-(49.5-21.6)*BS+Math.sin((rideX0-bx)/7)*0.6;aL=aR=55;
+      whl.setAttribute('transform','rotate('+(-(rideX0-bx)/(14*BS*K)*57.3).toFixed(1)+' 17 35.5)');
+      x=bx+24.5*BS*K-12.5;y=-(49.5-21.6)*BS*K+Math.sin((rideX0-bx)/7)*0.6;aL=aR=55;
       if(Math.abs(park-bx)<0.6){bx=park;state='hop';hopT=t}}
-    else{const p=Math.min(1,(t-hopT)/750),x0=park+24.5*BS-12.5,y0=-(49.5-21.6)*BS;
+    else{const p=Math.min(1,(t-hopT)/750),x0=park+24.5*BS*K-12.5,y0=-(49.5-21.6)*BS*K;
       x=x0+(restX-x0)*p;y=y0*(1-p)-Math.sin(p*Math.PI)*14;aL=aR=40+Math.sin(p*Math.PI)*60;
-      if(p>=1){x=restX;tx=restX;y=0;state='rest';bowT=t}}
-    bikeEl.style.transform='translateX('+bx.toFixed(2)+'px)';
-    dateX=Math.max(WW-dw,bx+BW+PW+8);
+      if(p>=1){x=restX;y=0;if(narrow){leaving=true;state='fetch';tx=WW+6}else{tx=restX;state='rest';bowT=t}}}
+    bikeEl.style.transform=bt(bx.toFixed(2));
+    dateX=narrow?WW+40:Math.max(WW-dw,bx+BW+PW+8);
     draw(hop,sway,sx,aL,aR);requestAnimationFrame(loop);return;
   }
+  /* Phone Sunday: the empty bicycle rolls off to the right while he walks after the date. */
+  if(leaving){bx+=Math.min(3.2,0.4+(t-hopT-750)*0.004);bikeEl.style.transform=bt(bx.toFixed(2));
+    whl.setAttribute('transform','rotate('+(-(rideX0-bx)/(14*BS*K)*57.3).toFixed(1)+' 17 35.5)');
+    if(bx>WW+30){leaving=false;bikeEl.style.display='none';wrap.style.height=''}}
   if(state==='drop'){y=Math.min(0,y+0.9);aL=aR=40;hop=0;if(y>=0){state='fetch';tx=WW+6}}
   else{
     const dx=tx-x,speed=state==='pull'?0.9:state==='fetch'?1.2:1.4;
@@ -274,7 +282,7 @@ function loop(t){
     else{phase=0;
       if(state==='fetch'){state='pull';setDate();x=WW+6;dateX=x+PW+2;tx=restX}
       else if(state==='pull'){state='rest';bowT=t}
-      else if(bowT<0&&spinT<0&&sipT<0)busy=false}
+      else if(bowT<0&&spinT<0&&sipT<0&&!leaving)busy=false}
     if(state==='pull')dateX=Math.max(WW-dw,x+PW+2);
   }
   if(bowT>=0){const p=(t-bowT)/900;if(p>=1)bowT=-1;else{sway=-Math.sin(p*Math.PI)*12;aL=aR=22+Math.sin(p*Math.PI)*25;busy=true}}
@@ -287,9 +295,10 @@ head.addEventListener('pointermove',e=>{if(e.pointerType==='touch'||(state!=='re
 head.addEventListener('pointerleave',()=>{if(state==='roam'){tx=restX;kick()}});
 pup.addEventListener('pointerdown',()=>{if(state!=='rest'&&state!=='roam')return;if(chai){if(sipT<0){sipT=performance.now();kick()}}else if(spinT<0){spinT=performance.now();kick()}});
 function start(){setDate();size();
-  if(sunday&&restX-BW>nameW+24){bikeEl.style.display='block';wrap.style.height='112px';
-    if(reduce){state='rest';x=restX;tx=restX;y=0;bx=restX-BW;bikeEl.style.transform='translateX('+bx+'px)';dateX=WW-dateEl.offsetWidth;draw(0,0,1,22,REST_R);return}
-    state='ride';bx=rideX0=WW+20;bikeEl.style.transform='translateX('+bx+'px)';x=bx+24.5*BS-12.5;y=-(49.5-21.6)*BS;dateX=bx+BW+PW+8;draw(0,0,1,55,55);setTimeout(kick,700);return}
+  if(sunday&&restX-BW<=nameW+24&&WW-nameW>=95){narrow=true;K=0.8;bikeEl.style.transformOrigin='0 100%'}
+  if(sunday&&(narrow||restX-BW>nameW+24)){bikeEl.style.display='block';wrap.style.height='112px';
+    if(reduce){state='rest';x=restX;tx=restX;y=0;if(narrow){bikeEl.style.display='none';wrap.style.height=''}else{bx=restX-BW;bikeEl.style.transform=bt(bx)}dateX=WW-dateEl.offsetWidth;draw(0,0,1,22,REST_R);return}
+    state='ride';bx=rideX0=WW+20;bikeEl.style.transform=bt(bx);x=bx+24.5*BS*K-12.5;y=-(49.5-21.6)*BS*K;dateX=narrow?WW+40:bx+BW+PW+8;draw(0,0,1,55,55);setTimeout(kick,700);return}
   if(reduce){state='rest';x=restX;tx=restX;dateX=WW-dateEl.offsetWidth;draw(0,0,1,22,REST_R);return}
   state='drop';x=WW-PW-4;y=-60;dateX=WW+40;draw(0,0,1,40,40);setTimeout(kick,900)}
 const ro=new ResizeObserver(size);ro.observe(wrap);
