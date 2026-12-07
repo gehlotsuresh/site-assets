@@ -4,8 +4,8 @@
  "author": "Suresh Gehlot",
  "licence": "https://creativecommons.org/licenses/by/4.0/",
  "licence_note": "The summaries and data are free to reuse with credit. The documents themselves keep their own terms.",
- "updated": "2026-12-03",
- "count": 374,
+ "updated": "2026-12-07",
+ "count": 375,
  "entries": [
   {
    "id": 278,
@@ -137,6 +137,34 @@
     "pages": 4,
     "bytes": 132944,
     "sha256": "66042ffce7b569d02cb221d68da75d8fd161e2779f9fa1e82723253b50e601a3"
+   }
+  },
+  {
+   "id": 290,
+   "link": "https://sureshgehlot.com/india-ai-law-tracker/#e290",
+   "date": "2026-11-18",
+   "date_precision": "day",
+   "title": "UK Commons committee calls for an AI Safety and Security Bill and a statutory AI regulator",
+   "kind": "Policy",
+   "jurisdiction": "United Kingdom",
+   "summary": "The House of Commons Business, Innovation, Science and Trade Committee (chair Liam Byrne) reported that the UK has no legislative framework for frontier AI safety and identified ten gaps in it. It recommended an AI Safety and Security Bill in the next session and a statutory AI regulator, separate from the AI Security Institute, and said that in defined circumstances the Government should be able to delay, restrict or prohibit a model’s deployment, training or testing in the UK. The ten gaps are: undefined acceptable harms and risk thresholds; no statutory power of model access; no independent verification of safety claims; weak controls on internal deployment, training and containment; no pre-release safety evidence; no mandatory incident reporting; no power to stop; weak safeguards for irreversible release of open-weight models; inadequate liability and redress; and weak whistleblower protection. The Committee also recommended a statutory duty on AI developers to prevent harm, mandatory reporting of frontier AI incidents, independent scrutiny before high-risk open-weight models are released, and protected confidential reporting to the regulator. It asked the Government to publish its G20 presidency objectives on AI safety within three months, with an international convention on AI safety as the centrepiece. It records that Anthropic, OpenAI and Google first withheld their latest models from AISI testing in September and October 2026 until US testing was complete, reportedly at the US administration’s request.",
+   "why_it_matters": "A cross-party Commons committee has set out the case for binding frontier AI law in the UK, where AISI’s access to models still rests on voluntary cooperation.",
+   "status": "Eleventh Report of Session 2026–27, HC 689. Recommendations only; not binding on the Government.",
+   "see_also": [
+    60,
+    42,
+    252,
+    289
+   ],
+   "source_url": "https://committees.parliament.uk/publications/55827/documents/315162/default/",
+   "coverage_url": "https://www.akingump.com/en/insights/ai-law-and-regulation-tracker/uk-parliamentary-committee-report-on-ai-safety-and-security-gaps-identified-potential-legislation-proposed",
+   "added": "2026-12-07",
+   "revised": null,
+   "copy": {
+    "url": "https://docs.sureshgehlot.com/tal-290.pdf",
+    "pages": 46,
+    "bytes": 458341,
+    "sha256": "c59fcaf628268f9da3f68096574ba2601eba0d6b8acf3d26b16600afb06ad41e"
    }
   },
   {

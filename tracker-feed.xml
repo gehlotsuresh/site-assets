@@ -59,6 +59,16 @@
     <summary>The Seventh Review Conference of the Convention on Certain Conventional Weapons, held in Geneva from 16 to 20 November 2026, gave its Group of Governmental Experts a mandate to elaborate by consensus, in 2027 and 2028, an instrument on lethal autonomous weapon systems without prejudging its nature, and to recommend its legal form in a 2028 report. Austria, Belgium, Brazil, Ireland, New Zealand, Panama and Mexico had asked in working paper CCW/CONF.VII/WP.7 for a one-year mandate to negotiate a legally binding protocol. The conference did not complete its review of the Convention because a procedural dispute led by Russia blocked consensus on the agenda and rules. The group’s September 2026 report had affirmed that human control and judgment are required for compliance with international law, in a text Human Rights Watch said the United States and Russia had weakened. Human Rights Watch counted 76 states in favour of negotiating a binding instrument.</summary>
   </entry>
   <entry>
+    <id>tag:sureshgehlot.com,2026:tracking-ai-law-290</id>
+    <title>UK Commons committee calls for an AI Safety and Security Bill and a statutory AI regulator</title>
+    <link rel="alternate" type="text/html" href="https://sureshgehlot.com/india-ai-law-tracker/#e290"/>
+    <published>2026-12-07T00:00:00Z</published>
+    <updated>2026-12-07T00:00:00Z</updated>
+    <category term="Policy"/>
+    <category term="United Kingdom"/>
+    <summary>The House of Commons Business, Innovation, Science and Trade Committee (chair Liam Byrne) reported that the UK has no legislative framework for frontier AI safety and identified ten gaps in it. It recommended an AI Safety and Security Bill in the next session and a statutory AI regulator, separate from the AI Security Institute, and said that in defined circumstances the Government should be able to delay, restrict or prohibit a model’s deployment, training or testing in the UK. The ten gaps are: undefined acceptable harms and risk thresholds; no statutory power of model access; no independent verification of safety claims; weak controls on internal deployment, training and containment; no pre-release safety evidence; no mandatory incident reporting; no power to stop; weak safeguards for irreversible release of open-weight models; inadequate liability and redress; and weak whistleblower protection. The Committee also recommended a statutory duty on AI developers to prevent harm, mandatory reporting of frontier AI incidents, independent scrutiny before high-risk open-weight models are released, and protected confidential reporting to the regulator. It asked the Government to publish its G20 presidency objectives on AI safety within three months, with an international convention on AI safety as the centrepiece. It records that Anthropic, OpenAI and Google first withheld their latest models from AISI testing in September and October 2026 until US testing was complete, reportedly at the US administration’s request.</summary>
+  </entry>
+  <entry>
     <id>tag:sureshgehlot.com,2026:tracking-ai-law-287</id>
     <title>California sues OpenAI over loss of control of autonomous agents in testing</title>
     <link rel="alternate" type="text/html" href="https://sureshgehlot.com/india-ai-law-tracker/#e287"/>
@@ -497,15 +507,5 @@
     <category term="Regulator"/>
     <category term="India"/>
     <summary>The RBI issued a draft covering all models used by 11 categories of regulated entities, including third-party and AI or ML models. It calls for a board-approved model risk framework, a central model inventory, board risk committee approval of high-risk models, human override and deactivation mechanisms including kill-switch arrangements, disclosure to customers dealing with AI, and continued accountability for vendor models; comments closed on 24 July 2026.</summary>
-  </entry>
-  <entry>
-    <id>tag:sureshgehlot.com,2026:tracking-ai-law-280</id>
-    <title>Five Eyes cyber agencies warn frontier AI will reshape cyber risk within months</title>
-    <link rel="alternate" type="text/html" href="https://sureshgehlot.com/india-ai-law-tracker/#e280"/>
-    <published>2026-12-03T00:00:00Z</published>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <category term="Statement"/>
-    <category term="International"/>
-    <summary>The heads of the cyber security agencies of Australia, Canada, New Zealand, the United Kingdom and the United States said frontier AI will transform offensive and defensive cyber capabilities and that the timeline is not years but months. They urged leaders to treat cyber risk as a core business responsibility. The three-page statement, ‘The AI shift in cyber risk: why leaders must act now’, lists five actions: reduce the attack surface, speed up patching, deal with legacy systems, strengthen identity and access controls, and prepare for incidents. It asks organisations to use AI for defence. Six agency heads signed, two of them for the United States (NSA and CISA). The text names no AI model.</summary>
   </entry>
 </feed>
