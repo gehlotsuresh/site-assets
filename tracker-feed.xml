@@ -19,6 +19,16 @@
     <summary>The NSA told owners, operators and vendors of national security systems to speed up their move to post-quantum cryptography, after frontier AI companies disclosed discoveries affecting some cryptography now in use. Advisory PP-26-4956 sets six steps: inventory where cryptography is used, move TLS services to TLS 1.3, stand up post-quantum certificate authorities, reissue certificates and re-sign code, update software and firmware, and isolate systems that cannot yet be upgraded. The advisory ties these steps to Executive Order 14412 and says it was issued under the NSA’s cybersecurity and super intelligence missions. In a joint statement the same day, the Office of the National Cyber Director, the NSA and CISA said that, in consultation with the companies, recent advances do not present an immediate and widespread threat to cryptography in use, and called on industry and government to upgrade quickly. Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle said they strongly support the guidance.</summary>
   </entry>
   <entry>
+    <id>tag:sureshgehlot.com,2026:tracking-ai-law-291</id>
+    <title>Bhuvan Bam v InkWynk: Delhi HC decrees a deepfake and merchandise suit without ruling on the merits</title>
+    <link rel="alternate" type="text/html" href="https://sureshgehlot.com/india-ai-law-tracker/#e291"/>
+    <published>2026-12-08T00:00:00Z</published>
+    <updated>2026-12-08T00:00:00Z</updated>
+    <category term="Case"/>
+    <category term="India"/>
+    <summary>In CS(COMM) 23/2026 the Delhi High Court (Kaurav J) decreed YouTuber Bhuvan Bam’s suit in terms of the interim orders of 13 January and 28 April 2026, after every identified URL and listing, including AI-generated and deepfake videos on Instagram, had been taken down and the merchandise sellers had not appeared. The Court said the decree follows from that compliance and the course of the proceedings, not from an adjudication, and made no finding on the merits because those questions are pending in other matters before it. The injunction is made absolute against the sellers (defendants 1 to 5, 16 and 17) and the John Doe defendant. The decree covers only the named defendants and content of the kind on record, is not to be read as recognising ‘any omnibus right in the persona’, and does not restrain news, review, criticism, commentary, satire, parody, caricature or fan expression outside the interim orders. eBay, YouTube/Google, Amazon, Flipkart, Spotify and Meta were arrayed only to secure compliance, and no liability is fastened on them beyond it. For later URLs of four kinds (merchandise using his name, image, characters, dialogues or marks; AI-generated or deepfake videos of him; copies of the plaintiffs’ works, including Dhindora clips and audio; and listings of the book ‘Chai, Chat, and Chaos: The Bhuvan Bam Playbook’), the plaintiffs must send the platform particulars on affidavit. The platform examines them under its own policies and the IT Rules 2021, and the plaintiffs may return to court if it does not act. The book’s reseller (defendant 6) undertook not to sell it. Damages, accounts and delivery up were not pressed, and there are no costs. The Court followed its decrees in Arjun Kapoor v Artist Booking Company (14 October 2026) and Abhishek Sharma v Ashok Kumar (23 November 2026).</summary>
+  </entry>
+  <entry>
     <id>tag:sureshgehlot.com,2026:tracking-ai-law-279</id>
     <title>Anthropic publishes lattice cryptography papers found with unreleased Claude models</title>
     <link rel="alternate" type="text/html" href="https://sureshgehlot.com/india-ai-law-tracker/#e279"/>
@@ -497,15 +507,5 @@
     <category term="Scholarship"/>
     <category term="United States"/>
     <summary>Peter Salib and Simon Goldstein (112 Virginia Law Review 1061) model relations between humans and advanced AI as a prisoner’s dilemma under present law. They argue that basic private law rights for AI systems (to contract, hold property and sue in tort) would make repeated trade more attractive than conflict.</summary>
-  </entry>
-  <entry>
-    <id>tag:sureshgehlot.com,2026:tracking-ai-law-243</id>
-    <title>RBI draft Guidance on Regulatory Principles for Model Risk Management, 2026</title>
-    <link rel="alternate" type="text/html" href="https://sureshgehlot.com/india-ai-law-tracker/#e243"/>
-    <published>2026-11-29T00:00:00Z</published>
-    <updated>2026-11-29T00:00:00Z</updated>
-    <category term="Regulator"/>
-    <category term="India"/>
-    <summary>The RBI issued a draft covering all models used by 11 categories of regulated entities, including third-party and AI or ML models. It calls for a board-approved model risk framework, a central model inventory, board risk committee approval of high-risk models, human override and deactivation mechanisms including kill-switch arrangements, disclosure to customers dealing with AI, and continued accountability for vendor models; comments closed on 24 July 2026.</summary>
   </entry>
 </feed>
