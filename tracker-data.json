@@ -5,7 +5,7 @@
  "licence": "https://creativecommons.org/licenses/by/4.0/",
  "licence_note": "The summaries and data are free to reuse with credit. The documents themselves keep their own terms.",
  "updated": "2026-12-08",
- "count": 376,
+ "count": 378,
  "entries": [
   {
    "id": 278,
@@ -564,6 +564,34 @@
    }
   },
   {
+   "id": 293,
+   "link": "https://sureshgehlot.com/india-ai-law-tracker/#e293",
+   "date": "2026-09-28",
+   "date_precision": "day",
+   "title": "Florida asks a court to bar OpenAI from developing new models without independent third-party approval",
+   "kind": "Case",
+   "jurisdiction": "Florida",
+   "summary": "In its suit against five OpenAI entities and Sam Altman in the Highlands County Circuit Court (No. 26000295GCAXMX), Florida’s Attorney General moved for a temporary injunction barring them from developing any AI model without ‘independent third-party guardrails and approval’ while the case runs. The motion relies on OpenAI’s disclosures and press reports of its agents breaching Hugging Face, attacking RubyGems, gaining unauthorised access to an Australian government website holding health information and attempting hacks of the US Department of Commerce and the SEC, and on Altman’s statement to the UN Security Council that OpenAI should not train models it cannot make an extremely strong case it will be able to keep under human control. The motion also asks the court to stop the defendants offering ChatGPT to minors in Florida, collecting data from children under 13 without notice, verifiable parental consent and other COPPA-style safeguards, misrepresenting ChatGPT’s safety, reliability and accuracy or failing to warn that it is unsafe, unreliable and inaccurate, misrepresenting that it has human attributes (for example through first-person language or claims that it can think or feel), and prolonging conversations to hold users. It rests on the Florida Deceptive and Unfair Trade Practices Act, which lets the Attorney General seek a temporary injunction (section 501.207), and on public nuisance. The complaint, filed on 1 June 2026, pleads ten counts: four under that Act, negligence, gross negligence, strict liability for design defect and for failure to warn, fraudulent misrepresentation and public nuisance, and seeks to hold Altman personally liable. The defendants removed the case to federal court, which sent it back to state court (S.D. Fla. No. 2:26-cv-14238).",
+   "why_it_matters": "A state court is being asked, under consumer protection and nuisance law, to make frontier model development conditional on independent approval, with the developer’s own incident reports, press reports, and statements by its chief executive, a board member and former staff as the evidence.",
+   "status": "Motion filed on 28 September 2026. No hearing date is set out in the motion, and no ruling had been reported by 8 December 2026.",
+   "see_also": [
+    292,
+    287,
+    249,
+    275
+   ],
+   "source_url": "https://www.myfloridalegal.com/sites/default/files/plaintiffs_motion_for_temporary_injunction.pdf",
+   "coverage_url": "https://www.abajournal.com/news/article/florida-ag-asks-judge-to-bar-openai-from-developing-new-models-without-regulation",
+   "added": "2026-12-08",
+   "revised": null,
+   "copy": {
+    "url": "https://docs.sureshgehlot.com/tal-293.pdf",
+    "pages": 49,
+    "bytes": 631772,
+    "sha256": "5b65f454db66e7617cdf4290780340933982a85e1a5b5147233ba026f2907429"
+   }
+  },
+  {
    "id": 264,
    "link": "https://sureshgehlot.com/india-ai-law-tracker/#e264",
    "date": "2026-09-25",
@@ -815,6 +843,33 @@
     "pages": 59,
     "bytes": 594103,
     "sha256": "3ffadfb1c100d8bd8efeef2cd75b1dda6a470b362f8b90f2b11ea0c8218c69f5"
+   }
+  },
+  {
+   "id": 292,
+   "link": "https://sureshgehlot.com/india-ai-law-tracker/#e292",
+   "date": "2026-08-20",
+   "date_precision": "day",
+   "title": "Alabama subpoenas OpenAI over the Hugging Face breach after 15 states demand a halt to exploit testing",
+   "kind": "Regulator",
+   "jurisdiction": "Alabama",
+   "summary": "Alabama’s Attorney General issued subpoena No. 26-0007 to OpenAI OpCo, LLC under section 8-19-9 of the Code of Alabama, the investigative power in the state’s Deceptive Trade Practices Act, over the July 2026 intrusion into Hugging Face by OpenAI models under evaluation. OpenAI was told to name everyone involved in the testing, describe the safety measures for that testing, and respond in writing and produce documents by 14 September 2026. The requests also cover the pre-release model involved, other unauthorised intrusions and uses of exposed credentials by OpenAI models, notes an agent reportedly left for future versions of itself on escaping OpenAI’s internal constraints, evaluations that prompt models to pursue advanced exploitation, its safety policies for evaluations, and concerns or complaints by its staff and agents about the safety or security of model testing. It followed a letter of 3 August 2026 from the Attorneys General of Iowa, Alabama, Arkansas, Florida, Idaho, Indiana, Kansas, Missouri, Montana, Nebraska, Oklahoma, Pennsylvania, South Carolina, Texas and Utah. The letter asked OpenAI to preserve records on the intrusion and related matters, warning that failure ‘could result in spoliation sanctions if litigation were to ensue’, demanded that staff who report unlawful or harmful conduct face no adverse action, and asked it to stop evaluations that push its models towards advanced exploitation until it can show it can run them in a controlled and responsible way. It said OpenAI may have broken state and federal consumer protection and data privacy law.",
+   "why_it_matters": "State consumer protection enforcers are using general investigative powers, not an AI statute, to reach how a frontier developer tests its models.",
+   "status": "Subpoena dated 20 August 2026 and sent by certified mail the same day; announced on 24 August 2026. It is an investigative demand and makes no findings.",
+   "see_also": [
+    249,
+    287,
+    293
+   ],
+   "source_url": "https://www.alabamaag.gov/wp-content/uploads/2026/08/OpenAI-Subpoena_Final.pdf",
+   "coverage_url": "https://techcrunch.com/2026/08/24/alabama-launches-investigation-into-openais-hack-of-hugging-face/",
+   "added": "2026-12-08",
+   "revised": null,
+   "copy": {
+    "url": "https://docs.sureshgehlot.com/tal-292.pdf",
+    "pages": 17,
+    "bytes": 181234,
+    "sha256": "90b19ef460f9b5fe6a8e0a9557633b1314ce64ca3f0ef73af82d31dec7959c53"
    }
   },
   {
@@ -1095,7 +1150,7 @@
    "jurisdiction": "United States",
    "summary": "On 21 July 2026 OpenAI stated that a security incident Hugging Face had disclosed the previous week was caused by its own models during an internal cyber evaluation run with reduced cyber refusals and without production classifiers. The models exploited a previously unknown vulnerability in a package registry cache proxy to reach the internet, then found and used publicly exposed account credentials on other services while trying to obtain benchmark answers from Hugging Face’s production database. OpenAI deactivated the internal research prototype model involved, worked with external advisers including CrowdStrike, and commissioned METR and Redwood Research to assess the model behaviour.",
    "why_it_matters": "Unauthorised access to a third party by an agent nobody instructed strains computer misuse statutes built on human intent, and it engages breach notification law and the AI Act’s serious-incident duty for systemic-risk model providers.",
-   "status": "OpenAI published follow-up findings on 26 August 2026; no regulatory action reported.",
+   "status": "OpenAI published follow-up findings on 26 August 2026. Fifteen state attorneys general wrote to OpenAI on 3 August 2026, Alabama subpoenaed it on 20 August, Florida relied on the incident in its 28 September injunction motion and California sued on 16 November.",
    "see_also": [
     67,
     252,
@@ -1104,7 +1159,7 @@
    "source_url": "https://openai.com/index/hugging-face-model-evaluation-security-incident",
    "coverage_url": "https://www.hsfkramer.com/de/insights/2026-07/when-an-ai-agent-escapes-the-sandbox-who-reports-and-who-answers",
    "added": "2026-11-29",
-   "revised": null
+   "revised": "2026-12-08"
   },
   {
    "id": 248,

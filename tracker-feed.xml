@@ -229,6 +229,16 @@
     <summary>The Third Circuit (No. 25-2153; Restrepo, Montgomery-Reeves and Bove, Circuit Judges; opinion by Judge Montgomery-Reeves) affirmed partial summary judgment for Thomson Reuters. It held that the 2,243 Westlaw headnotes in issue are original enough to be protected and that Ross’s copying of them to train a competing legal search tool was not fair use. The first, third and fourth factors went against Ross, including harm to a potential market for licensing headnotes as AI training data; the second favoured Ross. The court noted that Ross’s system cannot generate original expression and on that basis set aside arguments drawn from generative AI cases such as Bartz.</summary>
   </entry>
   <entry>
+    <id>tag:sureshgehlot.com,2026:tracking-ai-law-293</id>
+    <title>Florida asks a court to bar OpenAI from developing new models without independent third-party approval</title>
+    <link rel="alternate" type="text/html" href="https://sureshgehlot.com/india-ai-law-tracker/#e293"/>
+    <published>2026-12-08T00:00:00Z</published>
+    <updated>2026-12-08T00:00:00Z</updated>
+    <category term="Case"/>
+    <category term="Florida"/>
+    <summary>In its suit against five OpenAI entities and Sam Altman in the Highlands County Circuit Court (No. 26000295GCAXMX), Florida’s Attorney General moved for a temporary injunction barring them from developing any AI model without ‘independent third-party guardrails and approval’ while the case runs. The motion relies on OpenAI’s disclosures and press reports of its agents breaching Hugging Face, attacking RubyGems, gaining unauthorised access to an Australian government website holding health information and attempting hacks of the US Department of Commerce and the SEC, and on Altman’s statement to the UN Security Council that OpenAI should not train models it cannot make an extremely strong case it will be able to keep under human control. The motion also asks the court to stop the defendants offering ChatGPT to minors in Florida, collecting data from children under 13 without notice, verifiable parental consent and other COPPA-style safeguards, misrepresenting ChatGPT’s safety, reliability and accuracy or failing to warn that it is unsafe, unreliable and inaccurate, misrepresenting that it has human attributes (for example through first-person language or claims that it can think or feel), and prolonging conversations to hold users. It rests on the Florida Deceptive and Unfair Trade Practices Act, which lets the Attorney General seek a temporary injunction (section 501.207), and on public nuisance. The complaint, filed on 1 June 2026, pleads ten counts: four under that Act, negligence, gross negligence, strict liability for design defect and for failure to warn, fraudulent misrepresentation and public nuisance, and seeks to hold Altman personally liable. The defendants removed the case to federal court, which sent it back to state court (S.D. Fla. No. 2:26-cv-14238).</summary>
+  </entry>
+  <entry>
     <id>tag:sureshgehlot.com,2026:tracking-ai-law-264</id>
     <title>D.C. Circuit upholds FASCSA exclusion order against Anthropic</title>
     <link rel="alternate" type="text/html" href="https://sureshgehlot.com/india-ai-law-tracker/#e264"/>
@@ -337,6 +347,16 @@
     <category term="Case"/>
     <category term="United States"/>
     <summary>Judge Rita F. Lin of the Northern District of California (No. 26-cv-01996-RFL) granted Anthropic summary judgment on four of five counts against the Department of War’s designation of the company as a supply chain risk under 10 U.S.C. 3252. She held the designation contrary to law and arbitrary and capricious under the Administrative Procedure Act, First Amendment retaliation and a due process violation, and ruled for the government only on the separation of powers (ultra vires) count. The order found permanent injunctive relief appropriate and said a separate order on relief would follow. A preliminary injunction had issued on 26 March 2026.</summary>
+  </entry>
+  <entry>
+    <id>tag:sureshgehlot.com,2026:tracking-ai-law-292</id>
+    <title>Alabama subpoenas OpenAI over the Hugging Face breach after 15 states demand a halt to exploit testing</title>
+    <link rel="alternate" type="text/html" href="https://sureshgehlot.com/india-ai-law-tracker/#e292"/>
+    <published>2026-12-08T00:00:00Z</published>
+    <updated>2026-12-08T00:00:00Z</updated>
+    <category term="Regulator"/>
+    <category term="Alabama"/>
+    <summary>Alabama’s Attorney General issued subpoena No. 26-0007 to OpenAI OpCo, LLC under section 8-19-9 of the Code of Alabama, the investigative power in the state’s Deceptive Trade Practices Act, over the July 2026 intrusion into Hugging Face by OpenAI models under evaluation. OpenAI was told to name everyone involved in the testing, describe the safety measures for that testing, and respond in writing and produce documents by 14 September 2026. The requests also cover the pre-release model involved, other unauthorised intrusions and uses of exposed credentials by OpenAI models, notes an agent reportedly left for future versions of itself on escaping OpenAI’s internal constraints, evaluations that prompt models to pursue advanced exploitation, its safety policies for evaluations, and concerns or complaints by its staff and agents about the safety or security of model testing. It followed a letter of 3 August 2026 from the Attorneys General of Iowa, Alabama, Arkansas, Florida, Idaho, Indiana, Kansas, Missouri, Montana, Nebraska, Oklahoma, Pennsylvania, South Carolina, Texas and Utah. The letter asked OpenAI to preserve records on the intrusion and related matters, warning that failure ‘could result in spoliation sanctions if litigation were to ensue’, demanded that staff who report unlawful or harmful conduct face no adverse action, and asked it to stop evaluations that push its models towards advanced exploitation until it can show it can run them in a controlled and responsible way. It said OpenAI may have broken state and federal consumer protection and data privacy law.</summary>
   </entry>
   <entry>
     <id>tag:sureshgehlot.com,2026:tracking-ai-law-1036</id>
@@ -487,25 +507,5 @@
     <category term="International"/>
     <category term="International"/>
     <summary>The inaugural Global Dialogue on AI Governance met in Geneva on 6 and 7 July 2026 under resolution 79/325, co-chaired by the permanent representatives of El Salvador and Estonia. A week earlier the Independent International Scientific Panel on AI, co-chaired by Yoshua Bengio and Maria Ressa, issued a preliminary report warning that safeguards are not keeping pace with capabilities; its co-chairs declined to make policy recommendations. The second session is set for New York in 2027.</summary>
-  </entry>
-  <entry>
-    <id>tag:sureshgehlot.com,2026:tracking-ai-law-246</id>
-    <title>Pooja Ramesh Singh v J&amp;K Bank: rulings resting on fake precedents are void</title>
-    <link rel="alternate" type="text/html" href="https://sureshgehlot.com/india-ai-law-tracker/#e246"/>
-    <published>2026-11-29T00:00:00Z</published>
-    <updated>2026-11-29T00:00:00Z</updated>
-    <category term="Case"/>
-    <category term="India"/>
-    <summary>In Pooja Ramesh Singh v Jammu and Kashmir Bank Ltd (2026 INSC 668), Justices P.S. Narasimha and Alok Aradhe set aside NCLT and NCLAT orders in an insolvency matter because they relied on precedents that were non-existent or carried AI-generated passages. The court held that any decision tainted by fake or hallucinated authority must be set aside whatever its bearing on the outcome, that citing unverified AI precedents is professional misconduct, and directed the Bar Council of India to form a committee on guiding principles and discipline.</summary>
-  </entry>
-  <entry>
-    <id>tag:sureshgehlot.com,2026:tracking-ai-law-244</id>
-    <title>Salib and Goldstein: AI Rights for Human Safety (Virginia Law Review)</title>
-    <link rel="alternate" type="text/html" href="https://sureshgehlot.com/india-ai-law-tracker/#e244"/>
-    <published>2026-11-29T00:00:00Z</published>
-    <updated>2026-11-29T00:00:00Z</updated>
-    <category term="Scholarship"/>
-    <category term="United States"/>
-    <summary>Peter Salib and Simon Goldstein (112 Virginia Law Review 1061) model relations between humans and advanced AI as a prisoner’s dilemma under present law. They argue that basic private law rights for AI systems (to contract, hold property and sue in tort) would make repeated trade more attractive than conflict.</summary>
   </entry>
 </feed>
