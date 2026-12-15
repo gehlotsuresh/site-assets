@@ -1393,7 +1393,7 @@
    "jurisdiction": "India",
    "summary": "The RBI issued a draft covering all models used by 11 categories of regulated entities, including third-party and AI or ML models. It calls for a board-approved model risk framework, a central model inventory, board risk committee approval of high-risk models, human override and deactivation mechanisms including kill-switch arrangements, disclosure to customers dealing with AI, and continued accountability for vendor models; comments closed on 24 July 2026.",
    "why_it_matters": "It converts the FREE-AI recommendations into supervisory text and would be the first RBI instrument to impose AI-specific controls on banks and NBFCs.",
-   "status": "Draft; comments closed on 24 July 2026.",
+   "status": "The RBI issued the final Guidance on 3 December 2026 (Press Release 2026-2027/1635), saying it had made modifications after examining the feedback. This entry describes the June draft. Press release: https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64113",
    "see_also": [
     151,
     178
@@ -1401,7 +1401,7 @@
    "source_url": "https://www.rbi.org.in/Scripts/Bs_Connect2RegulateDetails.aspx?prid=487",
    "coverage_url": "https://theprint.in/tech/a-human-firmly-in-the-loop-rbi-proposes-kill-switch-for-ai-used-by-banks-nbfcs/2970201/",
    "added": "2026-11-29",
-   "revised": null
+   "revised": "2026-12-15"
   },
   {
    "id": 280,
