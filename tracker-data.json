@@ -26,7 +26,13 @@
    "source_url": "https://www.gov.ca.gov/wp-content/uploads/2026/12/N-16-26-AI-Implementation.FINAL-SIGNED.pdf",
    "coverage_url": "",
    "added": "2026-12-15",
-   "revised": null
+   "revised": null,
+   "copy": {
+    "url": "https://docs.sureshgehlot.com/tal-294.pdf",
+    "pages": 3,
+    "bytes": 123401,
+    "sha256": "e2defb26c4f58500aad52236afe3d071c701a750aa9ca159943db3c8934856f9"
+   }
   },
   {
    "id": 296,
@@ -47,7 +53,13 @@
    "source_url": "https://www.aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices",
    "coverage_url": "https://www.unite.ai/uk-aisi-publishes-draft-best-practices-for-frontier-ai-oversight/",
    "added": "2026-12-15",
-   "revised": null
+   "revised": null,
+   "copy": {
+    "url": "https://docs.sureshgehlot.com/tal-296.pdf",
+    "pages": 23,
+    "bytes": 296532,
+    "sha256": "fe3b837717917a8ca077f5ef554fda81f3d6cdf56261f866ae2b9692f062b42d"
+   }
   },
   {
    "id": 295,
@@ -68,7 +80,13 @@
    "source_url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1599",
    "coverage_url": "https://www.finnegan.com/en/insights/blogs/european-ip-blog/getty-images-v-stability-ai-uk-court-of-appeal-dismisses-secondary-copyright-infringement-appeal.html",
    "added": "2026-12-15",
-   "revised": null
+   "revised": null,
+   "copy": {
+    "url": "https://docs.sureshgehlot.com/tal-295.pdf",
+    "pages": 54,
+    "bytes": 753830,
+    "sha256": "30359f94802b5482dcbad3eba3f334485fa30df662a9cd78a405de1154763290"
+   }
   },
   {
    "id": 297,
@@ -88,7 +106,13 @@
    "source_url": "https://law.justia.com/cases/federal/appellate-courts/ca2/25-1756/25-1756-2026-12-04.html",
    "coverage_url": "https://www.techtimes.com/articles/332291/20261207/appeals-court-revives-raw-story-openai-lawsuit-byline-stripping-text-extraction-may-copying.htm",
    "added": "2026-12-15",
-   "revised": null
+   "revised": null,
+   "copy": {
+    "url": "https://docs.sureshgehlot.com/tal-297.pdf",
+    "pages": 27,
+    "bytes": 270290,
+    "sha256": "386fdf39a78aa75c5e41b55039570a0e318c8ebe7b2c67a0ac3963538f0b3c8b"
+   }
   },
   {
    "id": 278,
