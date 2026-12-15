@@ -4,9 +4,92 @@
  "author": "Suresh Gehlot",
  "licence": "https://creativecommons.org/licenses/by/4.0/",
  "licence_note": "The summaries and data are free to reuse with credit. The documents themselves keep their own terms.",
- "updated": "2026-12-08",
- "count": 378,
+ "updated": "2026-12-15",
+ "count": 382,
  "entries": [
+  {
+   "id": 294,
+   "link": "https://sureshgehlot.com/india-ai-law-tracker/#e294",
+   "date": "2026-12-11",
+   "date_precision": "day",
+   "title": "California Executive Order N-16-26 readies agencies for emergency shutdown and recursive self-improvement laws",
+   "kind": "Policy",
+   "jurisdiction": "California",
+   "summary": "Governor Newsom ordered state agencies to prepare to implement AI safety bills now before the Legislature. The Government Operations Agency is to draft a list of metrics on automated AI research and development that developers could be required to disclose, chosen to inform deliberations on a cap on recursive self-improvement. The Office of Emergency Services is to prepare guidance on risk containment protocols for large frontier developers, designed to facilitate orderly shutdowns in an emergency. Both are meant to be put to use quickly once authorising legislation is passed. The order also requires the Department of Technology, within 72 hours, to direct state entities to retire known and suspected weak encryption protocols and algorithms and replace them with methods robust to attacks enabled by AI and quantum computers. The Office of Emergency Services is to update its assessment of risks to critical infrastructure and coordinate with operators on adopting updated cryptographic standards. The Government Operations Agency is to begin updating hiring classifications and pay scales to bring in AI expertise, and agencies receiving information under the order must protect trade secrets and other sensitive data. The recitals refer to the administration’s recent report, which proposed mandatory independent verification of AI models, a risk-containment protocol to shut down models in an emergency and a cap on the development and use of recursive self-improvement, and to bills on those subjects introduced in the Legislature that week.",
+   "why_it_matters": "The order places no duty on AI developers. It readies the state to act on an emergency shutdown power and a cap on recursive self-improvement if the Legislature enacts them.",
+   "status": "Signed on 11 December 2026. It directs state agencies only, and the disclosure and shutdown measures depend on authorising legislation. The order states that it creates no enforceable rights.",
+   "see_also": [
+    161,
+    287,
+    278
+   ],
+   "source_url": "https://www.gov.ca.gov/wp-content/uploads/2026/12/N-16-26-AI-Implementation.FINAL-SIGNED.pdf",
+   "coverage_url": "",
+   "added": "2026-12-15",
+   "revised": null
+  },
+  {
+   "id": 296,
+   "link": "https://sureshgehlot.com/india-ai-law-tracker/#e296",
+   "date": "2026-12-10",
+   "date_precision": "day",
+   "title": "UK AI Security Institute publishes three draft technical best practices for frontier AI developers",
+   "kind": "Policy",
+   "jurisdiction": "United Kingdom",
+   "summary": "The AI Security Institute published version 1.0 of three voluntary technical best practices, each ‘for discussion’: monitoring of frontier AI systems, transparency into AI R&D automation, and risk documentation of high-stakes frontier AI activities. Each asks developers to make clear claims about safety, support them with independently verified evidence, and share them with their home governments and the public. The risk documentation practice covers decisions such as starting a large training run or a new internal deployment. Risks and safeguards are documented before the activity starts, the assessment is independently reviewed, a named senior person is accountable for accepting the risk, and activities are paused and reassessed if the assessment no longer holds. Home governments would receive the policy and activity register updated at least fortnightly, and notice within 48 hours when risk documentation is found to have been materially undermined and activities are paused. The R&D automation practice asks developers to review and update what they report to governments at least fortnightly and to publish updates at least monthly. The Institute says the practices are designed to support the White House Accord on Super Intelligence, and that following them would not on its own be enough to manage the risks or certify a developer as safe. It thanks Anthropic, Google DeepMind, Meta, OpenAI, METR and Guidelight AI Standards for input on earlier drafts, adding that this does not imply their endorsement.",
+   "why_it_matters": "A government body has set out in detail what frontier developers should document and disclose about training and internal use of their models, not only public releases. Nothing in it is binding.",
+   "status": "Version 1.0, published for discussion on 10 December 2026. Voluntary.",
+   "see_also": [
+    265,
+    290,
+    60
+   ],
+   "source_url": "https://www.aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices",
+   "coverage_url": "https://www.unite.ai/uk-aisi-publishes-draft-best-practices-for-frontier-ai-oversight/",
+   "added": "2026-12-15",
+   "revised": null
+  },
+  {
+   "id": 295,
+   "link": "https://sureshgehlot.com/india-ai-law-tracker/#e295",
+   "date": "2026-12-10",
+   "date_precision": "day",
+   "title": "Getty Images v Stability AI [2026] EWCA Civ 1599: model weights are not an infringing copy",
+   "kind": "Case",
+   "jurisdiction": "United Kingdom",
+   "summary": "The Court of Appeal (Arnold LJ, with Meade and Moylan LJJ agreeing) dismissed Getty’s appeal. It agreed with the trial judge that an article can only be an ‘infringing copy’ under section 27(2) and (3) of the Copyright, Designs and Patents Act 1988 if it consists of or contains a copy of the whole or a substantial part of the copyright work, and Getty accepted that the Stable Diffusion model contains no such copy. Disagreeing with the judge on a point raised by Stability, it also held that ‘article’ in sections 22 and 23 means a tangible object, which downloads of the model weights are not. The claim was one of secondary infringement by importing and distributing in the UK a model trained outside it. Subject to one question it left open about Stability’s model licensing programme, the Court also held that the judge was wrong to find that Stability had distributed the model weights in the UK. Arnold LJ stressed that the appeal arose on the specific facts and claims of the case, in which it was not suggested that the model had memorised any of the works, and that different claims on different facts might lead to different outcomes.",
+   "why_it_matters": "In UK law, a model trained abroad that holds no copy of the works is not an infringing copy, and a download of its weights is not an ‘article’ for secondary infringement. Whether training itself infringes was not before the Court.",
+   "status": "Appeal dismissed on 10 December 2026. Arnold LJ gave his views on both main issues partly because they would assist the Supreme Court if the case goes further (para 7).",
+   "see_also": [
+    176,
+    218,
+    251
+   ],
+   "source_url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1599",
+   "coverage_url": "https://www.finnegan.com/en/insights/blogs/european-ip-blog/getty-images-v-stability-ai-uk-court-of-appeal-dismisses-secondary-copyright-infringement-appeal.html",
+   "added": "2026-12-15",
+   "revised": null
+  },
+  {
+   "id": 297,
+   "link": "https://sureshgehlot.com/india-ai-law-tracker/#e297",
+   "date": "2026-12-04",
+   "date_precision": "day",
+   "title": "Raw Story v OpenAI: Second Circuit finds standing for a DMCA s 1202(b)(1) claim over training copies",
+   "kind": "Case",
+   "jurisdiction": "United States",
+   "summary": "By a majority (Wesley J, with Lee J; Jacobs J dissenting), the Second Circuit held that Raw Story Media and AlterNet Media plausibly allege Article III standing to sue OpenAI under section 1202(b)(1) of the DMCA for removing copyright management information from their news articles before using copies to train ChatGPT. It accepted their theory that the alleged method of removal, ‘text extraction’, consisted of unauthorised copying of the articles, a traditional form of copyright infringement. The judgment was vacated and the case remanded with directions to grant leave to amend the complaint. The decision is on standing only. Because the proposed amended complaint was enough, the Court did not reach whether the original complaint, which rested on the theory that the DMCA created rights in copyright management information whose violation is itself an injury, had been wrongly dismissed. Jacobs J dissented on causation: in his view the publishers would have suffered the same injury whether or not OpenAI’s unauthorised copies included the information.",
+   "why_it_matters": "A claim that copyright information was stripped at the training stage can now proceed in the Second Circuit. The Ninth Circuit left that theory undecided in Doe v GitHub.",
+   "status": "Decided on 4 December 2026 (No. 25-1756, In re OpenAI, Inc. Copyright Infringement Litigation). Remanded to the Southern District of New York, where the case is part of the multidistrict litigation before Stein J.",
+   "see_also": [
+    2063,
+    2033
+   ],
+   "source_url": "https://law.justia.com/cases/federal/appellate-courts/ca2/25-1756/25-1756-2026-12-04.html",
+   "coverage_url": "https://www.techtimes.com/articles/332291/20261207/appeals-court-revives-raw-story-openai-lawsuit-byline-stripping-text-extraction-may-copying.htm",
+   "added": "2026-12-15",
+   "revised": null
+  },
   {
    "id": 278,
    "link": "https://sureshgehlot.com/india-ai-law-tracker/#e278",
@@ -2868,7 +2951,7 @@
    "jurisdiction": "United Kingdom",
    "summary": "Joanna Smith J held that the Stable Diffusion model is not an ‘infringing copy’ under sections 22, 23 and 27 of the Copyright, Designs and Patents Act 1988, because a model that does not store the works is not itself a copy, although an intangible model can be an ‘article’. Getty had dropped its primary infringement claim since training took place outside the UK, and it succeeded only on limited trade mark claims under section 10(1) and 10(2) of the Trade Marks Act 1994 concerning watermarks in outputs.",
    "why_it_matters": "The judgment shows how territoriality can empty a training-data copyright claim of content, the same obstacle facing the pending Indian suit against OpenAI where training occurred abroad.",
-   "status": "On appeal as CA-2026-000007 on the construction of section 27(3). The Court of Appeal heard argument in November 2026, with judgment reported as expected in 2027; the trade mark findings are final.",
+   "status": "The Court of Appeal dismissed Getty’s appeal on 10 December 2026 ([2026] EWCA Civ 1599), holding in addition that an ‘article’ must be a tangible object. The trade mark findings are final.",
    "see_also": [
     179,
     218
@@ -2876,7 +2959,7 @@
    "source_url": "https://www.judiciary.uk/judgments/getty-images-v-stability-ai/",
    "coverage_url": "https://www.judiciary.uk/wp-content/uploads/2026/11/Appellants-Replacement-Appeal-Skeleton--CA-2026-000007-144861071_1.pdf",
    "added": "2026-11-29",
-   "revised": null,
+   "revised": "2026-12-15",
    "copy": {
     "url": "https://docs.sureshgehlot.com/tal-176.pdf",
     "pages": 205,

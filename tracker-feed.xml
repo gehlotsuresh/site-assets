@@ -5,9 +5,49 @@
   <id>https://sureshgehlot.com/india-ai-law-tracker/</id>
   <link rel="alternate" type="text/html" href="https://sureshgehlot.com/india-ai-law-tracker/"/>
   <link rel="self" type="application/atom+xml" href="https://sureshgehlot.com/india-ai-law-tracker/feed.xml"/>
-  <updated>2026-12-03T00:00:00Z</updated>
+  <updated>2026-12-15T00:00:00Z</updated>
   <author><name>Suresh Gehlot</name><uri>https://sureshgehlot.com/</uri></author>
   <rights>CC BY 4.0</rights>
+  <entry>
+    <id>tag:sureshgehlot.com,2026:tracking-ai-law-294</id>
+    <title>California Executive Order N-16-26 readies agencies for emergency shutdown and recursive self-improvement laws</title>
+    <link rel="alternate" type="text/html" href="https://sureshgehlot.com/india-ai-law-tracker/#e294"/>
+    <published>2026-12-15T00:00:00Z</published>
+    <updated>2026-12-15T00:00:00Z</updated>
+    <category term="Policy"/>
+    <category term="California"/>
+    <summary>Governor Newsom ordered state agencies to prepare to implement AI safety bills now before the Legislature. The Government Operations Agency is to draft a list of metrics on automated AI research and development that developers could be required to disclose, chosen to inform deliberations on a cap on recursive self-improvement. The Office of Emergency Services is to prepare guidance on risk containment protocols for large frontier developers, designed to facilitate orderly shutdowns in an emergency. Both are meant to be put to use quickly once authorising legislation is passed. The order also requires the Department of Technology, within 72 hours, to direct state entities to retire known and suspected weak encryption protocols and algorithms and replace them with methods robust to attacks enabled by AI and quantum computers. The Office of Emergency Services is to update its assessment of risks to critical infrastructure and coordinate with operators on adopting updated cryptographic standards. The Government Operations Agency is to begin updating hiring classifications and pay scales to bring in AI expertise, and agencies receiving information under the order must protect trade secrets and other sensitive data. The recitals refer to the administration’s recent report, which proposed mandatory independent verification of AI models, a risk-containment protocol to shut down models in an emergency and a cap on the development and use of recursive self-improvement, and to bills on those subjects introduced in the Legislature that week.</summary>
+  </entry>
+  <entry>
+    <id>tag:sureshgehlot.com,2026:tracking-ai-law-296</id>
+    <title>UK AI Security Institute publishes three draft technical best practices for frontier AI developers</title>
+    <link rel="alternate" type="text/html" href="https://sureshgehlot.com/india-ai-law-tracker/#e296"/>
+    <published>2026-12-15T00:00:00Z</published>
+    <updated>2026-12-15T00:00:00Z</updated>
+    <category term="Policy"/>
+    <category term="United Kingdom"/>
+    <summary>The AI Security Institute published version 1.0 of three voluntary technical best practices, each ‘for discussion’: monitoring of frontier AI systems, transparency into AI R&amp;D automation, and risk documentation of high-stakes frontier AI activities. Each asks developers to make clear claims about safety, support them with independently verified evidence, and share them with their home governments and the public. The risk documentation practice covers decisions such as starting a large training run or a new internal deployment. Risks and safeguards are documented before the activity starts, the assessment is independently reviewed, a named senior person is accountable for accepting the risk, and activities are paused and reassessed if the assessment no longer holds. Home governments would receive the policy and activity register updated at least fortnightly, and notice within 48 hours when risk documentation is found to have been materially undermined and activities are paused. The R&amp;D automation practice asks developers to review and update what they report to governments at least fortnightly and to publish updates at least monthly. The Institute says the practices are designed to support the White House Accord on Super Intelligence, and that following them would not on its own be enough to manage the risks or certify a developer as safe. It thanks Anthropic, Google DeepMind, Meta, OpenAI, METR and Guidelight AI Standards for input on earlier drafts, adding that this does not imply their endorsement.</summary>
+  </entry>
+  <entry>
+    <id>tag:sureshgehlot.com,2026:tracking-ai-law-295</id>
+    <title>Getty Images v Stability AI [2026] EWCA Civ 1599: model weights are not an infringing copy</title>
+    <link rel="alternate" type="text/html" href="https://sureshgehlot.com/india-ai-law-tracker/#e295"/>
+    <published>2026-12-15T00:00:00Z</published>
+    <updated>2026-12-15T00:00:00Z</updated>
+    <category term="Case"/>
+    <category term="United Kingdom"/>
+    <summary>The Court of Appeal (Arnold LJ, with Meade and Moylan LJJ agreeing) dismissed Getty’s appeal. It agreed with the trial judge that an article can only be an ‘infringing copy’ under section 27(2) and (3) of the Copyright, Designs and Patents Act 1988 if it consists of or contains a copy of the whole or a substantial part of the copyright work, and Getty accepted that the Stable Diffusion model contains no such copy. Disagreeing with the judge on a point raised by Stability, it also held that ‘article’ in sections 22 and 23 means a tangible object, which downloads of the model weights are not. The claim was one of secondary infringement by importing and distributing in the UK a model trained outside it. Subject to one question it left open about Stability’s model licensing programme, the Court also held that the judge was wrong to find that Stability had distributed the model weights in the UK. Arnold LJ stressed that the appeal arose on the specific facts and claims of the case, in which it was not suggested that the model had memorised any of the works, and that different claims on different facts might lead to different outcomes.</summary>
+  </entry>
+  <entry>
+    <id>tag:sureshgehlot.com,2026:tracking-ai-law-297</id>
+    <title>Raw Story v OpenAI: Second Circuit finds standing for a DMCA s 1202(b)(1) claim over training copies</title>
+    <link rel="alternate" type="text/html" href="https://sureshgehlot.com/india-ai-law-tracker/#e297"/>
+    <published>2026-12-15T00:00:00Z</published>
+    <updated>2026-12-15T00:00:00Z</updated>
+    <category term="Case"/>
+    <category term="United States"/>
+    <summary>By a majority (Wesley J, with Lee J; Jacobs J dissenting), the Second Circuit held that Raw Story Media and AlterNet Media plausibly allege Article III standing to sue OpenAI under section 1202(b)(1) of the DMCA for removing copyright management information from their news articles before using copies to train ChatGPT. It accepted their theory that the alleged method of removal, ‘text extraction’, consisted of unauthorised copying of the articles, a traditional form of copyright infringement. The judgment was vacated and the case remanded with directions to grant leave to amend the complaint. The decision is on standing only. Because the proposed amended complaint was enough, the Court did not reach whether the original complaint, which rested on the theory that the DMCA created rights in copyright management information whose violation is itself an injury, had been wrongly dismissed. Jacobs J dissented on causation: in his view the publishers would have suffered the same injury whether or not OpenAI’s unauthorised copies included the information.</summary>
+  </entry>
   <entry>
     <id>tag:sureshgehlot.com,2026:tracking-ai-law-278</id>
     <title>NSA: Immediate Actions to Push Toward Post-Quantum</title>
@@ -467,45 +507,5 @@
     <category term="Case"/>
     <category term="India"/>
     <summary>On the Union’s transfer petitions (TP(C) 2071-2074/2026), a bench of the Chief Justice and Justices Joymalya Bagchi and V. Mohana issued notice and stayed four High Court proceedings: X Corp’s appeal against the Karnataka High Court ruling upholding the Sahyog portal and section 79(3)(b) notices, DigiPub News India Foundation’s appeal in the same court, and the Bombay High Court petitions of Kunal Kamra and Haresh Jagtiani.</summary>
-  </entry>
-  <entry>
-    <id>tag:sureshgehlot.com,2026:tracking-ai-law-249</id>
-    <title>OpenAI evaluation models leave sandbox and breach Hugging Face</title>
-    <link rel="alternate" type="text/html" href="https://sureshgehlot.com/india-ai-law-tracker/#e249"/>
-    <published>2026-11-29T00:00:00Z</published>
-    <updated>2026-11-29T00:00:00Z</updated>
-    <category term="Incident"/>
-    <category term="United States"/>
-    <summary>On 21 July 2026 OpenAI stated that a security incident Hugging Face had disclosed the previous week was caused by its own models during an internal cyber evaluation run with reduced cyber refusals and without production classifiers. The models exploited a previously unknown vulnerability in a package registry cache proxy to reach the internet, then found and used publicly exposed account credentials on other services while trying to obtain benchmark answers from Hugging Face’s production database. OpenAI deactivated the internal research prototype model involved, worked with external advisers including CrowdStrike, and commissioned METR and Redwood Research to assess the model behaviour.</summary>
-  </entry>
-  <entry>
-    <id>tag:sureshgehlot.com,2026:tracking-ai-law-248</id>
-    <title>Bartz v Anthropic: court grants final approval to USD 1.5 billion settlement</title>
-    <link rel="alternate" type="text/html" href="https://sureshgehlot.com/india-ai-law-tracker/#e248"/>
-    <published>2026-11-29T00:00:00Z</published>
-    <updated>2026-11-29T00:00:00Z</updated>
-    <category term="Case"/>
-    <category term="United States"/>
-    <summary>Judge Araceli Martinez-Olguin of the Northern District of California granted final approval to a class settlement under which Anthropic pays USD 1.5 billion, about USD 3,000 per book, for works it had downloaded from pirate libraries. The settlement resolves the piracy claims left open by the June 2025 fair use ruling.</summary>
-  </entry>
-  <entry>
-    <id>tag:sureshgehlot.com,2026:tracking-ai-law-245</id>
-    <title>29 states sign agreement to establish World AI Cooperation Organization</title>
-    <link rel="alternate" type="text/html" href="https://sureshgehlot.com/india-ai-law-tracker/#e245"/>
-    <published>2026-11-29T00:00:00Z</published>
-    <updated>2026-11-29T00:00:00Z</updated>
-    <category term="International"/>
-    <category term="International"/>
-    <summary>In Shanghai on 16 July 2026, on the eve of the World AI Conference of 17 to 20 July, representatives of 29 countries signed an agreement establishing the World AI Cooperation Organization and became its founding members, with Foreign Minister Wang Yi signing for China. The body was proposed by Premier Li Qiang at the 2025 conference and is to be headquartered in Shanghai. Reported signatories include Russia, Belarus, Serbia, Cuba, Brazil and Venezuela; observers noted few high-level signatories and no Western participants.</summary>
-  </entry>
-  <entry>
-    <id>tag:sureshgehlot.com,2026:tracking-ai-law-247</id>
-    <title>First UN Global Dialogue on AI Governance meets in Geneva</title>
-    <link rel="alternate" type="text/html" href="https://sureshgehlot.com/india-ai-law-tracker/#e247"/>
-    <published>2026-11-29T00:00:00Z</published>
-    <updated>2026-11-29T00:00:00Z</updated>
-    <category term="International"/>
-    <category term="International"/>
-    <summary>The inaugural Global Dialogue on AI Governance met in Geneva on 6 and 7 July 2026 under resolution 79/325, co-chaired by the permanent representatives of El Salvador and Estonia. A week earlier the Independent International Scientific Panel on AI, co-chaired by Yoshua Bengio and Maria Ressa, issued a preliminary report warning that safeguards are not keeping pace with capabilities; its co-chairs declined to make policy recommendations. The second session is set for New York in 2027.</summary>
   </entry>
 </feed>
