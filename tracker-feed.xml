@@ -5,7 +5,7 @@
   <id>https://sureshgehlot.com/india-ai-law-tracker/</id>
   <link rel="alternate" type="text/html" href="https://sureshgehlot.com/india-ai-law-tracker/"/>
   <link rel="self" type="application/atom+xml" href="https://sureshgehlot.com/india-ai-law-tracker/feed.xml"/>
-  <updated>2026-12-18T00:00:00Z</updated>
+  <updated>2026-12-19T00:00:00Z</updated>
   <author><name>Suresh Gehlot</name><uri>https://sureshgehlot.com/</uri></author>
   <rights>CC BY 4.0</rights>
   <entry>
@@ -197,6 +197,16 @@
     <category term="Case"/>
     <category term="India"/>
     <summary>The High Court suspended a Jangaon Collector’s land order, noting his orders appeared to be passed using AI completely, and said a quasi-judicial authority cannot solely depend on AI.</summary>
+  </entry>
+  <entry>
+    <id>tag:sureshgehlot.com,2026:tracking-ai-law-324</id>
+    <title>Finland’s foreign ministry expert group: a stronger AI safety institute role and an ambassador to AI companies</title>
+    <link rel="alternate" type="text/html" href="https://sureshgehlot.com/india-ai-law-tracker/#e324"/>
+    <published>2026-12-19T00:00:00Z</published>
+    <updated>2026-12-19T00:00:00Z</updated>
+    <category term="Policy"/>
+    <category term="Finland"/>
+    <summary>An expert group set up by Finland’s Foreign Minister recommended examining a stronger AI safety institute role for the National Cyber Security Centre, and an ambassador accredited to leading AI, chip and cloud companies. It says frontier models could pose risks with ‘even existential consequences’, but leaves a full treatment of frontier AI safety and regulation outside its scope.</summary>
   </entry>
   <entry>
     <id>tag:sureshgehlot.com,2026:tracking-ai-law-300</id>
@@ -497,15 +507,5 @@
     <category term="Case"/>
     <category term="United States"/>
     <summary>A divided D.C. Circuit panel upheld the Department of War’s separate order excluding Anthropic’s products under 41 U.S.C. 4713 (FASCSA), holding the statute requires no hostile intent by the supplier.</summary>
-  </entry>
-  <entry>
-    <id>tag:sureshgehlot.com,2026:tracking-ai-law-312</id>
-    <title>A Call for Control of Frontier AI Models: leaders seek mandatory pre-deployment testing and a possible new body</title>
-    <link rel="alternate" type="text/html" href="https://sureshgehlot.com/india-ai-law-tracker/#e312"/>
-    <published>2026-12-18T00:00:00Z</published>
-    <updated>2026-12-18T00:00:00Z</updated>
-    <category term="International"/>
-    <category term="International"/>
-    <summary>Finland’s President and Norway’s Prime Minister launched a call for mandatory pre-deployment testing, shared incident reporting, and for UN members to explore an international body that could convene states when capability thresholds are crossed. By 7 December 2026 it had 39 signatories covering 37 states and the European Commission. The US, China and India have not signed.</summary>
   </entry>
 </feed>

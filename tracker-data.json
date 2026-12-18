@@ -4,8 +4,8 @@
  "author": "Suresh Gehlot",
  "licence": "https://creativecommons.org/licenses/by/4.0/",
  "licence_note": "The summaries and data are free to reuse with credit. The documents themselves keep their own terms.",
- "updated": "2026-12-18",
- "count": 407,
+ "updated": "2026-12-19",
+ "count": 408,
  "entries": [
   {
    "id": 309,
@@ -468,6 +468,32 @@
     "pages": 4,
     "bytes": 1587650,
     "sha256": "2611fd7b333130ef724ca8a169dbb39f9cea52c1e57bf80888a7474bc288607a"
+   }
+  },
+  {
+   "id": 324,
+   "link": "https://sureshgehlot.com/india-ai-law-tracker/#e324",
+   "date": "2026-11-30",
+   "date_precision": "day",
+   "title": "Finland’s foreign ministry expert group: a stronger AI safety institute role and an ambassador to AI companies",
+   "kind": "Policy",
+   "jurisdiction": "Finland",
+   "summary": "An expert group set up by Finland’s Foreign Minister recommended examining a stronger AI safety institute role for the National Cyber Security Centre, and an ambassador accredited to leading AI, chip and cloud companies. It says frontier models could pose risks with ‘even existential consequences’, but leaves a full treatment of frontier AI safety and regulation outside its scope.",
+   "why_it_matters": "Treats leading AI companies as diplomatic counterparts, with power comparable to that of states.",
+   "status": "Expert report, not government policy; not every member backs every recommendation. It asks the government to say within six months which recommendations it will take forward.",
+   "see_also": [
+    312,
+    300
+   ],
+   "source_url": "https://um.fi/publications/-/asset_publisher/TVOLgBmLyZvu/content/ai-geopolitics-and-finland/128338417",
+   "coverage_url": "",
+   "added": "2026-12-19",
+   "revised": null,
+   "copy": {
+    "url": "https://docs.sureshgehlot.com/tal-324.pdf",
+    "pages": 41,
+    "bytes": 420906,
+    "sha256": "9a96b50617dacd43cc190d0c398c2ccfe28af448f1983cb5ccce08bd77408b4d"
    }
   },
   {
