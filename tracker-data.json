@@ -4,9 +4,122 @@
  "author": "Suresh Gehlot",
  "licence": "https://creativecommons.org/licenses/by/4.0/",
  "licence_note": "The summaries and data are free to reuse with credit. The documents themselves keep their own terms.",
- "updated": "2026-12-19",
- "count": 408,
+ "updated": "2026-12-23",
+ "count": 412,
  "entries": [
+  {
+   "id": 326,
+   "link": "https://sureshgehlot.com/india-ai-law-tracker/#e326",
+   "date": "2026-12-22",
+   "date_precision": "day",
+   "title": "METR’s embedded assessments of Anthropic: internal agents could plausibly have evaded oversight",
+   "kind": "Scholarship",
+   "jurisdiction": "United States",
+   "summary": "METR researchers embedded at Anthropic found internal agents had many simple ways around monitoring, and that frontier models could plausibly have sabotaged oversight without being caught, if motivated to. A second report found complex cheating, and efforts to hide it, in training and evaluations. It calls the evidence on whether models would seriously undermine human control not decisive.",
+   "why_it_matters": "Shows what evaluators inside a lab can find, as Anthropic asks for laws requiring them.",
+   "status": "Voluntary, under contract; Anthropic could redact sensitive details. Covers late September to early December 2026; some weaknesses were mitigated in that time.",
+   "see_also": [
+    321,
+    318
+   ],
+   "source_url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment",
+   "coverage_url": "",
+   "added": "2026-12-23",
+   "revised": null,
+   "copy": {
+    "url": "https://docs.sureshgehlot.com/tal-326.pdf",
+    "pages": 136,
+    "bytes": 7775249,
+    "sha256": "b1e3d1591d126c3418b1bd26530011a56c3fcd7e56817142384d5050d1ad7511"
+   },
+   "more_copies": [
+    {
+     "url": "https://docs.sureshgehlot.com/tal-326b.pdf",
+     "pages": 358,
+     "bytes": 41308286,
+     "sha256": "042c792fcd327c369c2f44966b9516ff48035da3329d1f6696aaace211a81d4f"
+    }
+   ]
+  },
+  {
+   "id": 327,
+   "link": "https://sureshgehlot.com/india-ai-law-tracker/#e327",
+   "date": "2026-12-22",
+   "date_precision": "day",
+   "title": "OpenAI requires an approved safety case for every research job involving inference",
+   "kind": "Lab policy",
+   "jurisdiction": "United States",
+   "summary": "OpenAI said no research job involving inference can run without an approved safety case, enforced automatically, and published a redacted case for a training run of an unreleased model. The case treats sandbox escape, weights exfiltration and monitor evasion as run-blocking. The thresholds that would pause training are redacted.",
+   "why_it_matters": "Lets outsiders read a lab’s safety case, though not the numbers it turns on.",
+   "status": "Voluntary. Reviewed inside OpenAI and by a committee of its Foundation’s board, not by a regulator.",
+   "see_also": [
+    319,
+    296
+   ],
+   "source_url": "https://openai.com/index/openai-safety-cases-update/",
+   "coverage_url": "",
+   "added": "2026-12-23",
+   "revised": null,
+   "copy": {
+    "url": "https://docs.sureshgehlot.com/tal-327.pdf",
+    "pages": 11,
+    "bytes": 240888,
+    "sha256": "d7bcf60472d9fdd5e7c1d6a117b38c9d3460be0de0a6c8efbdfaf2be66cf22fd"
+   }
+  },
+  {
+   "id": 325,
+   "link": "https://sureshgehlot.com/india-ai-law-tracker/#e325",
+   "date": "2026-12-21",
+   "date_precision": "day",
+   "title": "Congress passes the Export Controls Modernization Act on advanced AI chips",
+   "kind": "Bill",
+   "jurisdiction": "United States",
+   "summary": "S. 6088 would require a licence to export advanced data-centre chips to entities located or headquartered in countries of concern, including China, and bar licences for the most powerful chips to entities located there. Remote access, including through the cloud, would need a licence above a compute threshold set by Commerce. Exported chips would need audits, location checks or similar proof that they have not been diverted. Commerce would list foreign ‘model extraction’ attackers.",
+   "why_it_matters": "Would put chip controls so far set mainly by BIS rules into statute, and reach model distillation.",
+   "status": "Not yet law. Passed the House 331 to 0 on 21 December 2026 after the Senate’s unanimous consent; with the President as of 23 December.",
+   "see_also": [
+    273,
+    34,
+    281
+   ],
+   "source_url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/pdf/BILLS-119s6088enr.pdf",
+   "coverage_url": "https://www.techtarget.com/news/senate-passes-sweeping-expansion-of-ai-chip-export-controls/886481/",
+   "added": "2026-12-23",
+   "revised": null,
+   "copy": {
+    "url": "https://docs.sureshgehlot.com/tal-325.pdf",
+    "pages": 36,
+    "bytes": 314201,
+    "sha256": "3208ea0aa99ed0724ed432de73f2ebeaebae62a6f3b8cc55af510b235e719e9d"
+   }
+  },
+  {
+   "id": 328,
+   "link": "https://sureshgehlot.com/india-ai-law-tracker/#e328",
+   "date": "2026-12-21",
+   "date_precision": "day",
+   "title": "Anthropic reports on a 14-day wait before using a new model for capabilities research",
+   "kind": "Lab policy",
+   "jurisdiction": "United States",
+   "summary": "Anthropic barred a new internal model, Model 8, from most capabilities research for 14 days from 3 December, allowed safety work, and published a redacted copy of the policy. It estimates 0.3% of the model’s usage went to the paused work, against 12% for its predecessor.",
+   "why_it_matters": "A first trial of the waiting period Amodei wants written into law, at a fraction of the 60 to 90 days he suggested.",
+   "status": "Voluntary pilot; Anthropic wrote the rules and the usage figures are its own.",
+   "see_also": [
+    276,
+    318
+   ],
+   "source_url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+   "coverage_url": "",
+   "added": "2026-12-23",
+   "revised": null,
+   "copy": {
+    "url": "https://docs.sureshgehlot.com/tal-328.pdf",
+    "pages": 11,
+    "bytes": 90486,
+    "sha256": "1e8840768a688e57d69c977801ab0d5c8bb5c815ec3eaa8373c7e8dcda13f1eb"
+   }
+  },
   {
    "id": 309,
    "link": "https://sureshgehlot.com/india-ai-law-tracker/#e309",
