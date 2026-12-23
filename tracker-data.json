@@ -237,7 +237,13 @@
    "source_url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
    "coverage_url": "",
    "added": "2026-12-18",
-   "revised": null
+   "revised": null,
+   "copy": {
+    "url": "https://docs.sureshgehlot.com/tal-321.pdf",
+    "pages": 9,
+    "bytes": 1581043,
+    "sha256": "0a248f405dd5847fd6768b51e1d34a2169fe64235686cea725f420c1c6841125"
+   }
   },
   {
    "id": 307,
@@ -256,7 +262,13 @@
    "source_url": "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/",
    "coverage_url": "https://hansard.parliament.uk/Lords/2026-12-16/debates/3E9828CB-66BD-4A6B-AD86-68CE0AF3F27B/G20Leaders%E2%80%99SummitOutcomes",
    "added": "2026-12-18",
-   "revised": null
+   "revised": null,
+   "copy": {
+    "url": "https://docs.sureshgehlot.com/tal-307.pdf",
+    "pages": 8,
+    "bytes": 100432,
+    "sha256": "1487f4378cf02cf45178c4a27b1ea133d758ca4597a71aaff9a0d42b6e561a9c"
+   }
   },
   {
    "id": 319,
@@ -276,7 +288,13 @@
    "source_url": "https://openai.com/index/preserving-human-understanding/",
    "coverage_url": "",
    "added": "2026-12-18",
-   "revised": null
+   "revised": null,
+   "copy": {
+    "url": "https://docs.sureshgehlot.com/tal-319.pdf",
+    "pages": 5,
+    "bytes": 63902,
+    "sha256": "d8de3fcecbac6362976fece838e8f8a896f6b71059fbb494302dc7e006697d89"
+   }
   },
   {
    "id": 302,
@@ -296,7 +314,13 @@
    "source_url": "https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/",
    "coverage_url": "https://www.cybersecuritydive.com/news/cybersecurity-information-sharing-white-house-memo-voluntary-regulators/876699/",
    "added": "2026-12-18",
-   "revised": null
+   "revised": null,
+   "copy": {
+    "url": "https://docs.sureshgehlot.com/tal-302.pdf",
+    "pages": 5,
+    "bytes": 74017,
+    "sha256": "3079f9c1fc952706267c32bccfaf3abaa7f0868ba58e9a57683566df7331194f"
+   }
   },
   {
    "id": 294,
