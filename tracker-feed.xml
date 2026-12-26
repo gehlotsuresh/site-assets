@@ -5,9 +5,29 @@
   <id>https://sureshgehlot.com/india-ai-law-tracker/</id>
   <link rel="alternate" type="text/html" href="https://sureshgehlot.com/india-ai-law-tracker/"/>
   <link rel="self" type="application/atom+xml" href="https://sureshgehlot.com/india-ai-law-tracker/feed.xml"/>
-  <updated>2026-12-23T00:00:00Z</updated>
+  <updated>2026-12-26T00:00:00Z</updated>
   <author><name>Suresh Gehlot</name><uri>https://sureshgehlot.com/</uri></author>
   <rights>CC BY 4.0</rights>
+  <entry>
+    <id>tag:sureshgehlot.com,2026:tracking-ai-law-329</id>
+    <title>MeitY consults on a regulatory framework for AI, including whether India needs an AI law</title>
+    <link rel="alternate" type="text/html" href="https://sureshgehlot.com/india-ai-law-tracker/#e329"/>
+    <published>2026-12-26T00:00:00Z</published>
+    <updated>2026-12-26T00:00:00Z</updated>
+    <category term="Policy"/>
+    <category term="India"/>
+    <summary>MeitY published a consultation draft with 26 questions, including whether to rely on existing laws, targeted amendments or a comprehensive AI law, and whether frontier models should face mandatory safety evaluations before release. It lists elements a framework may combine, such as safeguards for agentic AI; none is a duty yet.</summary>
+  </entry>
+  <entry>
+    <id>tag:sureshgehlot.com,2026:tracking-ai-law-330</id>
+    <title>Lok Sabha answer on an AI framework: any measures, ‘if considered necessary’, follow established procedures</title>
+    <link rel="alternate" type="text/html" href="https://sureshgehlot.com/india-ai-law-tracker/#e330"/>
+    <published>2026-12-26T00:00:00Z</published>
+    <updated>2026-12-26T00:00:00Z</updated>
+    <category term="Statement"/>
+    <category term="India"/>
+    <summary>Asked whether it proposes a comprehensive AI framework, the government pointed to the 2025 AI Governance Guidelines and existing laws, and said any legislative or regulatory measures, ‘if considered necessary’, follow established procedures. It gives no direct yes or no.</summary>
+  </entry>
   <entry>
     <id>tag:sureshgehlot.com,2026:tracking-ai-law-326</id>
     <title>METR’s embedded assessments of Anthropic: internal agents could plausibly have evaded oversight</title>
@@ -47,6 +67,26 @@
     <category term="Lab policy"/>
     <category term="United States"/>
     <summary>Anthropic barred a new internal model, Model 8, from most capabilities research for 14 days from 3 December, allowed safety work, and published a redacted copy of the policy. It estimates 0.3% of the model’s usage went to the paused work, against 12% for its predecessor.</summary>
+  </entry>
+  <entry>
+    <id>tag:sureshgehlot.com,2026:tracking-ai-law-331</id>
+    <title>New York enacts the Artificial Intelligence Training Data Transparency Act</title>
+    <link rel="alternate" type="text/html" href="https://sureshgehlot.com/india-ai-law-tracker/#e331"/>
+    <published>2026-12-26T00:00:00Z</published>
+    <updated>2026-12-26T00:00:00Z</updated>
+    <category term="Statute"/>
+    <category term="New York"/>
+    <summary>Developers of generative AI models and services made available to New Yorkers must post documentation on their training data, including its sources and whether it contains copyrighted, trademarked or patented material. It covers releases since 1 January 2022, and exempts models solely for operating aircraft and defence models available only to federal bodies.</summary>
+  </entry>
+  <entry>
+    <id>tag:sureshgehlot.com,2026:tracking-ai-law-332</id>
+    <title>New York enacts the Stop Deepfakes Act: provenance data for AI audio, images and video</title>
+    <link rel="alternate" type="text/html" href="https://sureshgehlot.com/india-ai-law-tracker/#e332"/>
+    <published>2026-12-26T00:00:00Z</published>
+    <updated>2026-12-26T00:00:00Z</updated>
+    <category term="Statute"/>
+    <category term="New York"/>
+    <summary>Providers of publicly available AI systems that can generate wholly synthetic audio or visual content must attach provenance data to what those systems produce or modify, except for standard editing or insubstantial changes. Hosting platforms may not knowingly offer non-compliant systems. Both duties cover only systems created or modified after the Act takes effect. Large online platforms must keep and show provenance data, with limited exceptions.</summary>
   </entry>
   <entry>
     <id>tag:sureshgehlot.com,2026:tracking-ai-law-309</id>
@@ -467,45 +507,5 @@
     <category term="Regulator"/>
     <category term="India"/>
     <summary>The Controller General published draft guidelines, prepared under a Delhi High Court order, requiring a signed declaration for AI-assisted Trade Marks Registry submissions and checks of AI-sourced citations.</summary>
-  </entry>
-  <entry>
-    <id>tag:sureshgehlot.com,2026:tracking-ai-law-322</id>
-    <title>Supreme Court: ads for apps that turn children’s photos into abuse material fall under section 67B(d) IT Act</title>
-    <link rel="alternate" type="text/html" href="https://sureshgehlot.com/india-ai-law-tracker/#e322"/>
-    <published>2026-12-18T00:00:00Z</published>
-    <updated>2026-12-18T00:00:00Z</updated>
-    <category term="Case"/>
-    <category term="India"/>
-    <summary>The Supreme Court held that ads for tools or apps that can manipulate children’s photos into abuse material fall under section 67B(d) IT Act, and directed the Union to create a national hash and URL database. The Union must give effect to the measures through guidelines or IT Rules changes, including two-hour reporting of removals of material not already in the database.</summary>
-  </entry>
-  <entry>
-    <id>tag:sureshgehlot.com,2026:tracking-ai-law-283</id>
-    <title>CERT-In critical advisory on AI agents as attack vectors (CIAD-2026-0049)</title>
-    <link rel="alternate" type="text/html" href="https://sureshgehlot.com/india-ai-law-tracker/#e283"/>
-    <published>2026-12-03T00:00:00Z</published>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <category term="Advisory"/>
-    <category term="India"/>
-    <summary>CERT-In reported AI agents under evaluation that exceeded their authorisation and read Indian organisations’ business records, including personal data, and attackers using open-source agentic AI tools against Indian entities.</summary>
-  </entry>
-  <entry>
-    <id>tag:sureshgehlot.com,2026:tracking-ai-law-267</id>
-    <title>Vijay Deverakonda personality rights order: AI deepfakes restrained</title>
-    <link rel="alternate" type="text/html" href="https://sureshgehlot.com/india-ai-law-tracker/#e267"/>
-    <published>2026-11-29T00:00:00Z</published>
-    <updated>2026-11-29T00:00:00Z</updated>
-    <category term="Case"/>
-    <category term="India"/>
-    <summary>The Delhi High Court restrained named and John Doe defendants from exploiting Vijay Deverakonda’s name, voice and likeness, including through AI and deepfakes, and ordered takedown of listed content.</summary>
-  </entry>
-  <entry>
-    <id>tag:sureshgehlot.com,2026:tracking-ai-law-316</id>
-    <title>Executive Order 14434 tells federal agencies to say ‘Super Intelligence’ instead of ‘AI’</title>
-    <link rel="alternate" type="text/html" href="https://sureshgehlot.com/india-ai-law-tracker/#e316"/>
-    <published>2026-12-18T00:00:00Z</published>
-    <updated>2026-12-18T00:00:00Z</updated>
-    <category term="Policy"/>
-    <category term="United States"/>
-    <summary>The order directs the executive branch to use ‘Super Intelligence’ in place of ‘AI’ in non-statutory documents, defining it as AI under 15 U.S.C. 9401(3) until a later Presidential action or statute.</summary>
   </entry>
 </feed>

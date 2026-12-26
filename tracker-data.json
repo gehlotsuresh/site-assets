@@ -4,9 +4,72 @@
  "author": "Suresh Gehlot",
  "licence": "https://creativecommons.org/licenses/by/4.0/",
  "licence_note": "The summaries and data are free to reuse with credit. The documents themselves keep their own terms.",
- "updated": "2026-12-23",
- "count": 412,
+ "updated": "2026-12-26",
+ "count": 416,
  "entries": [
+  {
+   "id": 329,
+   "link": "https://sureshgehlot.com/india-ai-law-tracker/#e329",
+   "date": "2026-12-24",
+   "date_precision": "day",
+   "title": "MeitY consults on a regulatory framework for AI, including whether India needs an AI law",
+   "kind": "Policy",
+   "jurisdiction": "India",
+   "summary": "MeitY published a consultation draft with 26 questions, including whether to rely on existing laws, targeted amendments or a comprehensive AI law, and whether frontier models should face mandatory safety evaluations before release. It lists elements a framework may combine, such as safeguards for agentic AI; none is a duty yet.",
+   "why_it_matters": "Puts the choice between existing laws and a new AI statute to public comment.",
+   "status": "Consultation draft, not a final decision. Two official copies give different comment deadlines: 15 January 2027 (MeitY’s website) and 31 January 2027 (MyGov).",
+   "see_also": [
+    1035,
+    330,
+    178
+   ],
+   "source_url": "https://innovateindia.mygov.in/ai-consultation/",
+   "coverage_url": "",
+   "added": "2026-12-26",
+   "revised": null,
+   "copy": {
+    "url": "https://docs.sureshgehlot.com/tal-329.pdf",
+    "pages": 20,
+    "bytes": 886083,
+    "sha256": "b2ee8b1cb01bb524ca02b3c21f9d765eebd7376344b5bd5212d93c8c2e7719ca"
+   },
+   "more_copies": [
+    {
+     "url": "https://docs.sureshgehlot.com/tal-329b.pdf",
+     "pages": 20,
+     "bytes": 886094,
+     "sha256": "397027f0a6aecdec77c2cab7e2c0b004f8bdd1e11295182ef873c55e29f8e29a"
+    }
+   ]
+  },
+  {
+   "id": 330,
+   "link": "https://sureshgehlot.com/india-ai-law-tracker/#e330",
+   "date": "2026-12-23",
+   "date_precision": "day",
+   "title": "Lok Sabha answer on an AI framework: any measures, ‘if considered necessary’, follow established procedures",
+   "kind": "Statement",
+   "jurisdiction": "India",
+   "summary": "Asked whether it proposes a comprehensive AI framework, the government pointed to the 2025 AI Governance Guidelines and existing laws, and said any legislative or regulatory measures, ‘if considered necessary’, follow established procedures. It gives no direct yes or no.",
+   "why_it_matters": "Press reports said ‘no immediate plan’ for an AI law; the answer does not say that.",
+   "status": "Unstarred Question 689, for answer on 23 December 2026. A government answer, not enacted law; no legal effect.",
+   "see_also": [
+    329,
+    282,
+    178,
+    207
+   ],
+   "source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU689_1GBUMO.pdf?source=lsapps",
+   "coverage_url": "https://www.tribuneindia.com/news/business/govt-has-no-immediate-plan-to-introduce-comprehensive-ai-law-in-india-mos-meity",
+   "added": "2026-12-26",
+   "revised": null,
+   "copy": {
+    "url": "https://docs.sureshgehlot.com/tal-330.pdf",
+    "pages": 4,
+    "bytes": 125334,
+    "sha256": "b83492a288f61ff5ce4d3bddbd20b02a59be33bf4d50aae8f0ac0fada77136e5"
+   }
+  },
   {
    "id": 326,
    "link": "https://sureshgehlot.com/india-ai-law-tracker/#e326",
@@ -118,6 +181,57 @@
     "pages": 11,
     "bytes": 90486,
     "sha256": "1e8840768a688e57d69c977801ab0d5c8bb5c815ec3eaa8373c7e8dcda13f1eb"
+   }
+  },
+  {
+   "id": 331,
+   "link": "https://sureshgehlot.com/india-ai-law-tracker/#e331",
+   "date": "2026-12-19",
+   "date_precision": "day",
+   "title": "New York enacts the Artificial Intelligence Training Data Transparency Act",
+   "kind": "Statute",
+   "jurisdiction": "New York",
+   "summary": "Developers of generative AI models and services made available to New Yorkers must post documentation on their training data, including its sources and whether it contains copyrighted, trademarked or patented material. It covers releases since 1 January 2022, and exempts models solely for operating aircraft and defence models available only to federal bodies.",
+   "why_it_matters": "Makes developers say whether training data includes copyrighted works.",
+   "status": "Chapter 507 of 2026 (A6578-B), signed 19 December 2026. In force; first postings due by 1 January 2027. The Act states no penalty.",
+   "see_also": [
+    219,
+    332
+   ],
+   "source_url": "https://www.nysenate.gov/legislation/bills/2025/A6578/amendment/B",
+   "coverage_url": "",
+   "added": "2026-12-26",
+   "revised": null,
+   "copy": {
+    "url": "https://docs.sureshgehlot.com/tal-331.pdf",
+    "pages": 3,
+    "bytes": 8737
+   }
+  },
+  {
+   "id": 332,
+   "link": "https://sureshgehlot.com/india-ai-law-tracker/#e332",
+   "date": "2026-12-19",
+   "date_precision": "day",
+   "title": "New York enacts the Stop Deepfakes Act: provenance data for AI audio, images and video",
+   "kind": "Statute",
+   "jurisdiction": "New York",
+   "summary": "Providers of publicly available AI systems that can generate wholly synthetic audio or visual content must attach provenance data to what those systems produce or modify, except for standard editing or insubstantial changes. Hosting platforms may not knowingly offer non-compliant systems. Both duties cover only systems created or modified after the Act takes effect. Large online platforms must keep and show provenance data, with limited exceptions.",
+   "why_it_matters": "Puts provenance duties on AI providers and on the platforms that carry their content.",
+   "status": "Chapter 573 of 2026 (S6954-B), signed 19 December 2026. In force from 17 June 2027; civil penalty of up to USD 25,000 per violation.",
+   "see_also": [
+    331,
+    207,
+    2077
+   ],
+   "source_url": "https://www.nysenate.gov/legislation/bills/2025/S6954/amendment/B",
+   "coverage_url": "",
+   "added": "2026-12-26",
+   "revised": null,
+   "copy": {
+    "url": "https://docs.sureshgehlot.com/tal-332.pdf",
+    "pages": 5,
+    "bytes": 15659
    }
   },
   {
