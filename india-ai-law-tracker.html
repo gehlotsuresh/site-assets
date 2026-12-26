@@ -200,7 +200,7 @@
   <header class="top">
     <a class="home" href="/">Suresh Gehlot</a>
     <h1>Tracking AI Law</h1>
-    <p class="dek">AI law and regulation in date order, from India and around the world. Updated <a id="upd"><time datetime="2026-12-26">26 December 2026</time></a>.</p>
+    <p class="dek">AI law and regulation in date order, from India and around the world. Updated <time datetime="2026-12-26">26 December 2026</time>.</p>
     <p class="sub"><a href="#subscribe">Regulatory updates, for as long as humans are still writing them.</a></p>
   </header>
   <div class="pick" role="group" aria-label="Show">
@@ -988,9 +988,11 @@
   qi.addEventListener('input', function () { clearTimeout(tmr); tmr = setTimeout(function () { q = qi.value; if (q.trim()) since = ''; apply(true); }, 120); });
   qx.addEventListener('click', clear);
   document.getElementById('qe').addEventListener('click', clear);
-  // The date at the top shows what was added or revised in the latest update.
-  var up = document.getElementById('upd'), ut = up && up.querySelector('time');
+  // The date at the top shows what was added or revised in the latest update. The link is added here, because the
+  // build reads "Updated <time datetime" from the page for the sitemap.
+  var ut = document.querySelector('.dek time'), up = document.createElement('a');
   if (ut) {
+    ut.parentNode.insertBefore(up, ut); up.appendChild(ut);
     up.href = '?since=' + ut.getAttribute('datetime'); up.title = 'What changed in this update';
     up.addEventListener('click', function (ev) {
       if (ev.metaKey || ev.ctrlKey || ev.shiftKey || ev.altKey) return;
