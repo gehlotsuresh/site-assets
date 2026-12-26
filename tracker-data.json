@@ -369,14 +369,14 @@
    "jurisdiction": "International",
    "summary": "G20 leaders backed sector-specific, risk-based approaches and national sovereignty in governing emerging technologies, with voluntary cooperation. A footnote explains the text’s use of ‘Super Intelligence’ for AI.",
    "why_it_matters": "No guardrails language, only general risk wording; the UK says it will pursue guardrails in 2027.",
-   "status": "Non-binding leaders’ declaration.",
+   "status": "Non-binding leaders’ declaration. The list of endorsers does not include Brazil or South Africa.",
    "see_also": [
     300
    ],
    "source_url": "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/",
    "coverage_url": "https://hansard.parliament.uk/Lords/2026-12-16/debates/3E9828CB-66BD-4A6B-AD86-68CE0AF3F27B/G20Leaders%E2%80%99SummitOutcomes",
    "added": "2026-12-18",
-   "revised": null,
+   "revised": "2026-12-26",
    "copy": {
     "url": "https://docs.sureshgehlot.com/tal-307.pdf",
     "pages": 8,
@@ -2018,7 +2018,7 @@
    "jurisdiction": "European Union",
    "summary": "Regulation (EU) 2026/1744 delays Annex III high-risk duties to 2 December 2027 and Annex I to 2 August 2028, and adds Article 5 bans on AI-generated non-consensual intimate imagery and CSAM. Article 50 is not deferred, except a grace period to 2 December 2026 for Article 50(2) marking by systems already on the market.",
    "why_it_matters": "The high-risk core was postponed within two years; the AI Act is no settled model.",
-   "status": "In force from 27 July 2026; the new Article 5 bans apply from 2 December 2026.",
+   "status": "In force from 27 July 2026; the new Article 5 bans have applied since 2 December 2026. Draft guidelines are open for comment until 8 January 2027.",
    "see_also": [
     93,
     122,
@@ -2027,7 +2027,7 @@
    "source_url": "https://data.europarl.europa.eu/distribution/doc/TA-10-2026-0198_en.pdf",
    "coverage_url": "https://www.regulation-ai.eu/en/omnibus/",
    "added": "2026-11-29",
-   "revised": null,
+   "revised": "2026-12-26",
    "copy": {
     "url": "https://docs.sureshgehlot.com/tal-250.pdf",
     "pages": 3,
@@ -2614,7 +2614,7 @@
    "jurisdiction": "Colorado",
    "summary": "SB 26-189 repealed and re-enacted the 2024 Act, replacing its reasonable care duty and impact assessments with notice, documentation and human review duties where automated decision-making materially influences consequential decisions.",
    "why_it_matters": "Cut back after xAI’s federal suit and Justice Department intervention, before any court ruled on validity.",
-   "status": "Enacted; duties apply from 1 January 2027. Attorney General enforcement only; 60-day cure period until 1 January 2030.",
+   "status": "Enacted; duties apply from 1 January 2027. Final rules filed on 9 December 2026. Attorney General enforcement only; 60-day cure period until 1 January 2030.",
    "see_also": [
     85,
     191,
@@ -2623,7 +2623,7 @@
    "source_url": "https://leg.colorado.gov/laws/session-laws/SB26-189/131/download",
    "coverage_url": "https://www.afslaw.com/perspectives/alerts/colorado-replaces-its-landmark-ai-act-new-framework-what-developers-and",
    "added": "2026-11-29",
-   "revised": null,
+   "revised": "2026-12-26",
    "copy": {
     "url": "https://docs.sureshgehlot.com/tal-234.pdf",
     "pages": 17,
