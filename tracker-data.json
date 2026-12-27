@@ -5,7 +5,7 @@
  "licence": "https://creativecommons.org/licenses/by/4.0/",
  "licence_note": "The summaries and data are free to reuse with credit. The documents themselves keep their own terms.",
  "updated": "2026-12-27",
- "count": 426,
+ "count": 432,
  "entries": [
   {
    "id": 337,
@@ -515,7 +515,7 @@
    "see_also": [
     263
    ],
-   "source_url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law",
+   "source_url": "https://www.ftc.gov/legal-library/browse/cases-proceedings/2423011-google-gemini",
    "coverage_url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
    "added": "2026-12-18",
    "revised": "2026-12-27",
@@ -1585,7 +1585,7 @@
    "jurisdiction": "India",
    "summary": "The Supreme Court held that ads for tools or apps that can manipulate children’s photos into abuse material fall under section 67B(d) IT Act, and directed the Union to create a national hash and URL database. The Union must give effect to the measures through guidelines or IT Rules changes, including two-hour reporting of removals of material not already in the database.",
    "why_it_matters": "Platform duties on abuse material now cover ads for the tools that generate it.",
-   "status": "2026 INSC 1149. Continuing directions to the Union in M.A. Nos. 2553-2554 of 2026 in Crl. A. 2161-2162 of 2024.",
+   "status": "2026 INSC 1149. Not finally disposed of. On 10 December 2026, according to press reports, the Union reported progress and the Court gave it until March 2027 to finalise the reporting procedure for platforms and file a detailed affidavit. M.A. Nos. 2553-2554 of 2026 in Crl. A. 2161-2162 of 2024.",
    "see_also": [
     207,
     2075
@@ -1593,7 +1593,7 @@
    "source_url": "https://api.sci.gov.in/supremecourt/2026/41028/41028_2026_5_24_75330_Judgement_15-Oct-2026.pdf",
    "coverage_url": "https://www.livelaw.in/supreme-court/supreme-court-directs-union-to-create-national-database-on-child-sexual-exploitation-abuse-materials-cseam-for-removal-across-platforms-555162",
    "added": "2026-12-18",
-   "revised": null,
+   "revised": "2026-12-27",
    "copy": {
     "url": "https://docs.sureshgehlot.com/tal-322.pdf",
     "pages": 137,
@@ -1906,7 +1906,7 @@
    "title": "California enacts SB 1119 on companion chatbots and children",
    "kind": "Statute",
    "jurisdiction": "California",
-   "summary": "SB 1119 requires companion chatbot operators allowing child users to apply crisis protocols, default to time limits, offer parental controls and undergo independent child safety audits by 1 January 2029.",
+   "summary": "SB 1119 requires companion chatbot operators allowing child users to apply crisis protocols, default to time limits, offer parental controls and undergo independent child safety audits by 1 January 2029, or before launch if later. Operators with annual gross revenue under USD 500 million need no audit before 2032.",
    "why_it_matters": "Goes beyond disclosure, in an area the federal preemption order leaves to the states.",
    "status": "Chapter 190, Statutes of 2026. Main duties apply from 1 July 2027; age determination and enforcement from 1 January 2027.",
    "see_also": [
@@ -1917,7 +1917,7 @@
    "source_url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB1119",
    "coverage_url": "https://www.wilmerhale.com/en/insights/blogs/wilmerhale-privacy-and-cybersecurity-law/20261002-california-finalizes-next-wave-of-state-ai-and-privacy-regulation",
    "added": "2026-11-29",
-   "revised": null
+   "revised": "2026-12-27"
   },
   {
    "id": 262,
@@ -2153,7 +2153,7 @@
    "title": "EU AI Act applies generally",
    "kind": "Statute",
    "jurisdiction": "European Union",
-   "summary": "Most AI Act provisions began to apply, including the Article 50 transparency duties and penalties. Annex III high-risk duties were deferred by Regulation (EU) 2026/1744.",
+   "summary": "Most AI Act provisions began to apply, including the Article 50 transparency duties and the Commission’s power to fine providers of general-purpose models (Article 101). The other penalty provisions had applied since 2 August 2025. Annex III high-risk duties were deferred by Regulation (EU) 2026/1744. Systems already on the market had until 2 December 2026 to meet the Article 50(2) marking duty.",
    "why_it_matters": "From this date most of the Act binds providers and deployers in the EU.",
    "status": "In force.",
    "see_also": [
@@ -2162,7 +2162,7 @@
    "source_url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
    "coverage_url": "",
    "added": "2026-11-29",
-   "revised": null
+   "revised": "2026-12-27"
   },
   {
    "id": 254,
@@ -2179,7 +2179,7 @@
     146,
     93
    ],
-   "source_url": "https://futurium.ec.europa.eu/ga/node/19670",
+   "source_url": "https://digital-strategy.ec.europa.eu/en/policies/enforcement-ai-act",
    "coverage_url": "https://www.matheson.com/insights/the-european-commissions-first-use-of-ai-act-enforcement-powers/",
    "added": "2026-11-29",
    "revised": "2026-12-18"
@@ -2301,15 +2301,15 @@
     122,
     205
    ],
-   "source_url": "https://data.europarl.europa.eu/distribution/doc/TA-10-2026-0198_en.pdf",
+   "source_url": "https://eur-lex.europa.eu/eli/reg/2026/1744/oj",
    "coverage_url": "https://www.regulation-ai.eu/en/omnibus/",
    "added": "2026-11-29",
-   "revised": "2026-12-26",
+   "revised": "2026-12-27",
    "copy": {
-    "url": "https://docs.sureshgehlot.com/tal-250.pdf",
-    "pages": 3,
-    "bytes": 88964,
-    "sha256": "ca1fd2005b3ed3b62c6da3a374e735de8f66ccae071e0a50f2d1ffb220a77a36"
+    "url": "https://docs.sureshgehlot.com/tal-250b.pdf",
+    "pages": 41,
+    "bytes": 1121625,
+    "sha256": "0bea4d808256b08275777949ba9cb3c70b7d02e4ebb3ac9b205671b1f552d386"
    }
   },
   {
@@ -2317,7 +2317,7 @@
    "link": "https://sureshgehlot.com/india-ai-law-tracker/#e251",
    "date": "2026-07-24",
    "date_precision": "day",
-   "title": "ANI Media v OpenAI: interim injunction refused, training held fair dealing",
+   "title": "ANI Media v OpenAI: interim injunction refused, training held prima facie fair dealing",
    "kind": "Case",
    "jurisdiction": "India",
    "summary": "Justice Amit Bansal refused ANI an interim injunction, holding prima facie that storing articles for training engages section 14(a)(i) but is fair dealing for research under section 52(1)(a)(i). No substantial reproduction in outputs was shown.",
@@ -2329,7 +2329,7 @@
    "source_url": "https://www.scobserver.in/wp-content/uploads/2026/08/DHC-OpenAI-v-ANI-Judgement.pdf",
    "coverage_url": "https://www.azbpartners.com/?p=89446",
    "added": "2026-11-29",
-   "revised": "2026-12-18",
+   "revised": "2026-12-27",
    "copy": {
     "url": "https://docs.sureshgehlot.com/tal-251.pdf",
     "pages": 137,
@@ -2362,6 +2362,32 @@
     "pages": 2,
     "bytes": 114232,
     "sha256": "63e804a46450111d5c886fdcf6519ee31d31e3a8dd347cd43cce96e503e4b109"
+   }
+  },
+  {
+   "id": 343,
+   "link": "https://sureshgehlot.com/india-ai-law-tracker/#e343",
+   "date": "2026-07-21",
+   "date_precision": "day",
+   "title": "Ireland enacts the Regulation of Artificial Intelligence Act 2026",
+   "kind": "Statute",
+   "jurisdiction": "Ireland",
+   "summary": "The Act gives further effect to the EU AI Act in Ireland. It sets up the AI Office of Ireland (Oifig IS na hÉireann) as coordinator and single point of contact, and provides for inspections, prohibition notices and administrative fines.",
+   "why_it_matters": "Gives Ireland’s sector regulators powers and procedures to enforce the EU AI Act, with the AI Office coordinating them. Fines take effect only once the High Court confirms them.",
+   "status": "Act No. 31 of 2026, signed on 21 July 2026. In operation since 31 July 2026, except the entries for Coimisiún na Meán and the Data Protection Commission in the section 78 list of authorities that can use the fines procedure (S.I. No. 403 of 2026). The AI Office was established the same day (S.I. No. 404 of 2026).",
+   "see_also": [
+    93,
+    2078
+   ],
+   "source_url": "https://www.irishstatutebook.ie/eli/2026/act/31/enacted/en/html",
+   "coverage_url": "",
+   "added": "2026-12-27",
+   "revised": null,
+   "copy": {
+    "url": "https://docs.sureshgehlot.com/tal-343.pdf",
+    "pages": 111,
+    "bytes": 923969,
+    "sha256": "ee7e5819f2e85e1997f130140b0d3ee0fbdab4f0872e5d69c995ce9d89f58bbb"
    }
   },
   {
@@ -2629,16 +2655,17 @@
    "jurisdiction": "India",
    "summary": "IT Minister Ashwini Vaishnaw told PTI a new AI law was needed because the IT Act dates from 2000, and that industry consultations were under way.",
    "why_it_matters": "An unqualified ministerial statement that India needs AI legislation, reversing the April 2023 reply.",
-   "status": "No consultation paper published as of 18 December 2026. On 11 December the Minister was reported as saying it was days away.",
+   "status": "On 24 December 2026 MeitY published a consultation paper asking, among other things, whether India needs an AI law. No bill yet.",
    "see_also": [
     1018,
     1025,
-    1031
+    1031,
+    329
    ],
    "source_url": "",
    "coverage_url": "https://www.ndtvprofit.com/india/exclusive-ai-models-may-need-to-pass-tests-before-launch-under-indias-draft-rules-12333172",
    "added": "2026-11-29",
-   "revised": "2026-12-18"
+   "revised": "2026-12-27"
   },
   {
    "id": 317,
@@ -2772,14 +2799,14 @@
    "jurisdiction": "Connecticut",
    "summary": "Section 2 bars frontier developers from rules, policies or contracts allowing retaliation against employees who report catastrophic-risk dangers. Large developers need an anonymous internal reporting channel by 1 January 2027. Other sections cover AI companions and minors, automated employment decisions and provenance data in synthetic media.",
    "why_it_matters": "Extends SB 53-style whistleblower protection to another state.",
-   "status": "Approved 27 May 2026. Section 2 in force from 1 October 2026; Attorney General enforcement, up to USD 1,000 per violation.",
+   "status": "Approved 27 May 2026. Section 2 in force from 1 October 2026; Attorney General enforcement, up to USD 1,000 per violation. The AI companion duties (sections 4 to 6) take effect on 1 January 2027. The automated employment decision duties cover technology deployed on or after 1 October 2027.",
    "see_also": [
     161
    ],
    "source_url": "https://prdext2.cga.ct.gov/2026/act/Pa/pdf/2026PA-00015-R00SB-00005-PA.PDF",
    "coverage_url": "",
    "added": "2026-12-18",
-   "revised": null,
+   "revised": "2026-12-27",
    "copy": {
     "url": "https://docs.sureshgehlot.com/tal-314.pdf",
     "pages": 74,
@@ -2818,17 +2845,17 @@
    "link": "https://sureshgehlot.com/india-ai-law-tracker/#e236",
    "date": "2026-05-18",
    "date_precision": "day",
-   "title": "Musk v OpenAI: advisory jury finds claims time-barred, court dismisses",
+   "title": "Musk v OpenAI: advisory jury finds trial claims time-barred, court adopts the verdict",
    "kind": "Case",
    "jurisdiction": "United States",
    "summary": "An advisory jury in the Northern District of California found Elon Musk’s charitable trust and unjust enrichment claims over OpenAI’s for-profit move time-barred, and the court dismissed them.",
    "why_it_matters": "Whether a donor can enforce a non-profit AI developer’s founding commitments remains untested.",
-   "status": "Order of 20 May 2026 adopted the advisory verdict as findings under Rule 52(a).",
+   "status": "Order of 20 May 2026 adopted the advisory verdict as findings under Rule 52(a). Other claims, including antitrust claims, and OpenAI’s counterclaims remain; the court appointed a mediator on 1 July 2026.",
    "see_also": [],
    "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.cand.433688/gov.uscourts.cand.433688.580.0_1.pdf",
    "coverage_url": "https://www.pbs.org/newshour/nation/jury-sides-with-openai-saying-elon-musks-lawsuit-was-not-filed-on-time",
    "added": "2026-11-29",
-   "revised": null,
+   "revised": "2026-12-27",
    "copy": {
     "url": "https://docs.sureshgehlot.com/tal-236.pdf",
     "pages": 1,
@@ -2866,14 +2893,14 @@
    "jurisdiction": "Council of Europe",
    "summary": "Under Council Decision (EU) 2026/1080, the EU deposited its ratification of the Framework Convention on AI; the Council of Europe called it the first Party.",
    "why_it_matters": "It ties the treaty’s implementation in 27 states to the AI Act.",
-   "status": "Not yet in force; five ratifications, including three Council of Europe members, are needed. Albania ratified on 11 December 2026.",
+   "status": "Not yet in force; five ratifications, including three Council of Europe members, are needed. Bosnia and Herzegovina ratified on 28 October 2026 and Albania on 11 December 2026.",
    "see_also": [
     99
    ],
    "source_url": "https://www.coe.int/en/web/artificial-intelligence/-/european-union-ratifies-the-council-of-europe-framework-convention-on-artificial-intelligence",
    "coverage_url": "https://eur-lex.europa.eu/eli/dec/2026/1080/oj",
    "added": "2026-11-29",
-   "revised": "2026-12-18",
+   "revised": "2026-12-27",
    "copy": {
     "url": "https://docs.sureshgehlot.com/tal-235.pdf",
     "pages": 4,
@@ -2917,7 +2944,7 @@
    "kind": "Policy",
    "jurisdiction": "China",
    "summary": "The State Council’s 2026 legislative work plan called for accelerating comprehensive AI legislation, renewing a commitment first made in its 2023 plan.",
-   "why_it_matters": "China regulates AI through agency measures and one statutory article, not the laws promised for 2025.",
+   "why_it_matters": "China regulates AI mainly through agency measures, not the comprehensive law first planned in 2023.",
    "status": "A draft AI Law was listed for review at the NPC Standing Committee’s 28 to 31 December 2026 session; the text is not yet public. On 3 November 2026 the NDRC said work on a basic AI law would be accelerated.",
    "see_also": [
     2,
@@ -3874,6 +3901,32 @@
    }
   },
   {
+   "id": 344,
+   "link": "https://sureshgehlot.com/india-ai-law-tracker/#e344",
+   "date": "2025-12-22",
+   "date_precision": "day",
+   "title": "Finland enacts Act 1377/2025 on supervising AI systems under the EU AI Act",
+   "kind": "Statute",
+   "jurisdiction": "Finland",
+   "summary": "The Act names Finland’s market surveillance authorities for the EU AI Act, by sector. The Data Protection Ombudsman supervises prohibited practices, the Transport and Communications Agency is the single point of contact, and a new board decides the administrative fines.",
+   "why_it_matters": "Spreads supervision across existing authorities. Public authorities cannot be fined.",
+   "status": "Published on 29 December 2025; in force since 1 January 2026. Parliament has approved an amendment to section 3 (HE 220/2026), and a wider amendment bill (HE 270/2026) is pending.",
+   "see_also": [
+    93,
+    2078
+   ],
+   "source_url": "https://www.finlex.fi/api/media/statute/898466/mainPdf/main.pdf",
+   "coverage_url": "",
+   "added": "2026-12-27",
+   "revised": null,
+   "copy": {
+    "url": "https://docs.sureshgehlot.com/tal-344.pdf",
+    "pages": 13,
+    "bytes": 1167469,
+    "sha256": "0449fb3f5273e2cf18121c780e522838313652725b052ff5abba0fe8591025ea"
+   }
+  },
+  {
    "id": 1031,
    "link": "https://sureshgehlot.com/india-ai-law-tracker/#e1031",
    "date": "2025-12-16",
@@ -3930,7 +3983,7 @@
    "jurisdiction": "Vietnam",
    "summary": "The National Assembly adopted Law No. 134/2025/QH15 on Artificial Intelligence, a 35-article risk-based statute with extraterritorial reach and regulatory sandboxes, effective 1 March 2026.",
    "why_it_matters": "Vietnam became one of the first developing countries with a standalone, EU-influenced AI statute.",
-   "status": "In force since 1 March 2026; detailed obligations depend on implementing decrees.",
+   "status": "In force since 1 March 2026. Decree 142/2026/ND-CP, in force since 1 May 2026, sets detailed rules. Decision 33/2026/QD-TTg, in force since 15 August 2026, lists high-risk systems.",
    "see_also": [
     182,
     200
@@ -3938,7 +3991,7 @@
    "source_url": "https://english.mst.gov.vn/first-ever-law-on-artificial-intelligence-approved-197251215231241888.htm",
    "coverage_url": "https://www.hlc.com/en/publications/vietnams-ai-law-now-in-force",
    "added": "2026-11-29",
-   "revised": null
+   "revised": "2026-12-27"
   },
   {
    "id": 2059,
@@ -4123,7 +4176,7 @@
    "jurisdiction": "Germany",
    "summary": "The Munich I Regional Court held that memorised lyrics in OpenAI’s model are reproductions under section 16 of the German Copyright Act, and OpenAI, not users, is responsible for infringing outputs. The section 44b text and data mining exception did not apply.",
    "why_it_matters": "The English court reached the opposite conclusion on model weights a week earlier.",
-   "status": "Injunction, disclosure and damages ordered; not final as of November 2026.",
+   "status": "Injunction and disclosure ordered; liability for damages declared. Not final: on appeal at the Higher Regional Court of Munich (6 U 3662/25 e).",
    "see_also": [
     176,
     271
@@ -4131,7 +4184,7 @@
    "source_url": "https://www.wipo.int/wipolex/en/judgments/details/3889",
    "coverage_url": "https://cms.law/en/deu/legal-updates/gema-vs.-openai-munich-regional-court-i-issues-landmark-copyright-decision",
    "added": "2026-11-29",
-   "revised": null
+   "revised": "2026-12-27"
   },
   {
    "id": 178,
@@ -4214,6 +4267,32 @@
    }
   },
   {
+   "id": 346,
+   "link": "https://sureshgehlot.com/india-ai-law-tracker/#e346",
+   "date": "2025-10-31",
+   "date_precision": "day",
+   "title": "Hungary enacts Act LXXV of 2025 to implement the EU AI Act",
+   "kind": "Statute",
+   "jurisdiction": "Hungary",
+   "summary": "The Act has the Government designate a notifying authority and a market surveillance authority for the EU AI Act, provides for a regulatory sandbox, and sets up a Hungarian Artificial Intelligence Council without decision-making powers.",
+   "why_it_matters": "Gives one authority general market surveillance powers over AI, with a carve-out for high-risk systems directly linked to financial services.",
+   "status": "Passed on 21 October 2025 and promulgated on 31 October 2025. In force since 1 December 2025; the sandbox provisions since 2 August 2026.",
+   "see_also": [
+    93,
+    2078
+   ],
+   "source_url": "https://njt.jog.gov.hu/eli/TV/2025/75",
+   "coverage_url": "",
+   "added": "2026-12-27",
+   "revised": null,
+   "copy": {
+    "url": "https://docs.sureshgehlot.com/tal-346.pdf",
+    "pages": 8,
+    "bytes": 75253,
+    "sha256": "28a028cc13a7fec85ffa6e7b31c3bb451c16a45e4b51f4633f9f1db3a0110794"
+   }
+  },
+  {
    "id": 2058,
    "link": "https://sureshgehlot.com/india-ai-law-tracker/#e2058",
    "date": "2025-10-29",
@@ -4268,7 +4347,7 @@
    "kind": "Statute",
    "jurisdiction": "China",
    "summary": "The National People’s Congress Standing Committee amended the Cybersecurity Law, adding Article 20: state support for basic AI research and computing infrastructure, and use of AI in cybersecurity work.",
-   "why_it_matters": "First AI mention in a Chinese national statute: support and oversight, not a code of obligations.",
+   "why_it_matters": "Support for AI and oversight of it in one article, not a code of obligations.",
    "status": "In force since 1 January 2026.",
    "see_also": [
     53,
@@ -4277,7 +4356,7 @@
    "source_url": "https://www.loc.gov/item/global-legal-monitor/2026-01-08/china-amended-cybersecurity-law-takes-effect/",
    "coverage_url": "https://npcobserver.com/legislation/cybersecurity-law",
    "added": "2026-11-29",
-   "revised": null
+   "revised": "2026-12-27"
   },
   {
    "id": 172,
@@ -4583,12 +4662,12 @@
    "link": "https://sureshgehlot.com/india-ai-law-tracker/#e153",
    "date": "2025-09-25",
    "date_precision": "day",
-   "title": "Greenopolis v Narender Singh: Delhi HC plea with fake citations withdrawn",
+   "title": "Greenopolis v Narender Singh: Delhi HC plea withdrawn after claims of non-existent citations",
    "kind": "Case",
    "jurisdiction": "India",
-   "summary": "The Delhi High Court dismissed as withdrawn a homebuyers’ association’s petition that cited paragraph 73 of a 27-paragraph judgment, an untraceable decision and quotations not matching their sources.",
-   "why_it_matters": "No costs were imposed; the Supreme Court ended that leniency in 2026.",
-   "status": "",
+   "summary": "The Delhi High Court dismissed a welfare association’s petition as withdrawn. Opposing counsel had submitted that some of the precedents cited for it do not exist and that some quoted passages do not appear in the judgments.",
+   "why_it_matters": "The order imposes no costs, makes no finding on the citations and does not mention AI.",
+   "status": "CM(M) 1909/2025, order of 25 September 2025. The order records the submission and makes no finding on it.",
    "see_also": [
     196,
     246
@@ -4596,7 +4675,7 @@
    "source_url": "https://delhihighcourt.nic.in/app/showFile/1758803716_72d19c3525b2f32e_608_19092025.pdf/2025",
    "coverage_url": "https://www.livelaw.in/high-court/delhi-high-court/delhi-high-court-allows-withdrawal-of-plea-over-false-citation-of-case-laws-paragraphs-from-non-existing-judgment-305350",
    "added": "2026-11-29",
-   "revised": null,
+   "revised": "2026-12-27",
    "copy": {
     "url": "https://docs.sureshgehlot.com/tal-153.pdf",
     "pages": 2,
@@ -4639,12 +4718,12 @@
    "jurisdiction": "Italy",
    "summary": "Law 132/2025 supplements the AI Act with national rules, including AI-use disclosure to patients and employees and an offence (one to five years’ imprisonment) of unlawfully disseminating AI-generated or altered content.",
    "why_it_matters": "Tests how much room the AI Act leaves for national law.",
-   "status": "In force since 10 October 2025; delegated decrees were due by October 2026.",
+   "status": "In force since 10 October 2025. Two implementing decrees followed: Legislative Decree 160/2026, on policing and liability, in force since 30 September 2026, and 179/2026, on national authorities, penalties and AI in training, in force since 23 October 2026.",
    "see_also": [],
    "source_url": "https://www.normattiva.it/eli/id/2025/09/25/25G00143/CONSOLIDATED/20260924",
    "coverage_url": "https://www.nortonrosefulbright.com/en/knowledge/publications/9bfedfea/italy-enacts-law-no-132-2025-on-artificial-intelligence-sector-rules-and-next-steps",
    "added": "2026-11-29",
-   "revised": null,
+   "revised": "2026-12-27",
    "copy": {
     "url": "https://docs.sureshgehlot.com/tal-2057.pdf",
     "pages": 64,
@@ -4698,6 +4777,29 @@
    "revised": null
   },
   {
+   "id": 150,
+   "link": "https://sureshgehlot.com/india-ai-law-tracker/#e150",
+   "date": "2025-09-12",
+   "date_precision": "day",
+   "title": "Karnataka gig workers Act: platforms must tell workers how to seek information on automated systems",
+   "kind": "Statute",
+   "jurisdiction": "Karnataka",
+   "summary": "Karnataka’s gig workers Act requires aggregators to tell workers how to seek information on the automated monitoring and decision-making parameters that affect their working conditions. Termination needs written reasons and 14 days’ notice; no notice is needed in cases of bodily harm.",
+   "why_it_matters": "Binding algorithmic transparency, rare in Indian law, came through state labour law, not an AI statute.",
+   "status": "Karnataka Act No. 72 of 2025: Governor’s assent 11 September 2025, published in the Gazette on 12 September 2025, deemed in force from 30 May 2025.",
+   "see_also": [],
+   "source_url": "https://prsindia.org/files/bills_acts/acts_states/karnataka/2025/Act72of2025KA.pdf",
+   "coverage_url": "https://prsindia.org/bills/states/the-karnataka-platform-based-gig-workers-social-security-and-welfare-bill-2025",
+   "added": "2026-11-29",
+   "revised": "2026-12-27",
+   "copy": {
+    "url": "https://docs.sureshgehlot.com/tal-150b.pdf",
+    "pages": 14,
+    "bytes": 1259215,
+    "sha256": "2c02bacea28ca795be852b3b519487bab898b9dbbcfc1adacc272df7c8b6896e"
+   }
+  },
+  {
    "id": 157,
    "link": "https://sureshgehlot.com/india-ai-law-tracker/#e157",
    "date": "2025-09-11",
@@ -4742,6 +4844,31 @@
     "pages": 16,
     "bytes": 348122,
     "sha256": "1b227a33bc5affce61802c44205707d1bc9ddd5ff274210b0b32e529da95106f"
+   }
+  },
+  {
+   "id": 348,
+   "link": "https://sureshgehlot.com/india-ai-law-tracker/#e348",
+   "date": "2025-09-09",
+   "date_precision": "day",
+   "title": "Peru approves the regulation of its AI promotion law, Law 31814",
+   "kind": "Rules",
+   "jurisdiction": "Peru",
+   "summary": "Supreme Decree 115-2025-PCM sets rules for AI use under Law 31814. It prohibits some uses, lists high-risk uses, and requires developers and deployers of high-risk systems to tell users in advance what the system is for and what kinds of decisions it can take.",
+   "why_it_matters": "Adds risk-based duties to a law written to promote AI.",
+   "status": "Published on 9 September 2025; most of it in force 90 working days later. The transparency duties (Article 25) and the specific duties in Title VI are phased in over one to three years for public bodies and one to four years for private developers and deployers. They are optional for some municipalities.",
+   "see_also": [
+    347
+   ],
+   "source_url": "https://busquedas.elperuano.pe/dispositivo/NL/2436426-1",
+   "coverage_url": "",
+   "added": "2026-12-27",
+   "revised": null,
+   "copy": {
+    "url": "https://docs.sureshgehlot.com/tal-348.pdf",
+    "pages": 23,
+    "bytes": 166324,
+    "sha256": "55930c1fc34110017abdb15a39bf7c1e5aae60a65e36a58ddcb22abd1e636d52"
    }
   },
   {
@@ -4900,29 +5027,6 @@
    "coverage_url": "https://rbi.org.in/Scripts/PublicationReportDetails.aspx?ID=1306",
    "added": "2026-11-29",
    "revised": "2026-12-18"
-  },
-  {
-   "id": 150,
-   "link": "https://sureshgehlot.com/india-ai-law-tracker/#e150",
-   "date": "2025-08-12",
-   "date_precision": "day",
-   "title": "Karnataka gig workers Bill requires disclosure of automated decision systems",
-   "kind": "Bill",
-   "jurisdiction": "Karnataka",
-   "summary": "Karnataka’s gig workers Bill requires aggregators to tell workers how automated monitoring and decision-making systems affect their working conditions, and to give 14 days’ reasoned notice before termination.",
-   "why_it_matters": "Binding algorithmic transparency, rare in Indian law, came through state labour law, not an AI statute.",
-   "status": "Enacted as Karnataka Act No. 72 of 2025; reported notified by October 2025.",
-   "see_also": [],
-   "source_url": "https://prsindia.org/files/bills_acts/bills_states/karnataka/2025/Bill31of2025KA.pdf",
-   "coverage_url": "https://prsindia.org/bills/states/the-karnataka-platform-based-gig-workers-social-security-and-welfare-bill-2025",
-   "added": "2026-11-29",
-   "revised": null,
-   "copy": {
-    "url": "https://docs.sureshgehlot.com/tal-150.pdf",
-    "pages": 20,
-    "bytes": 573270,
-    "sha256": "c469421f76d7614554d3ed02d53d2eca2303064de92af7a8968887aecaeb44b6"
-   }
   },
   {
    "id": 2054,
@@ -5407,7 +5511,7 @@
    "jurisdiction": "United States",
    "summary": "In a wrongful death suit over a 14-year-old, the Middle District of Florida declined at the pleading stage to hold Character.AI output protected speech, letting product liability and negligence claims proceed.",
    "why_it_matters": "Tort and product liability claims stay open against AI developers.",
-   "status": "Character Technologies and Google agreed in principle to settle this and four related suits (filing of 7 January 2026).",
+   "status": "Settled. The court dismissed the case on 7 January 2026, without prejudice for 90 days and with prejudice after that.",
    "see_also": [
     157,
     165,
@@ -5416,7 +5520,7 @@
    "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.flmd.433581/gov.uscourts.flmd.433581.115.0.pdf",
    "coverage_url": "https://ctse.aei.org/suicides-settlements-and-unresolved-chatbot-issues-a-long-litigation-road-lies-ahead/",
    "added": "2026-11-29",
-   "revised": null,
+   "revised": "2026-12-27",
    "copy": {
     "url": "https://docs.sureshgehlot.com/tal-132.pdf",
     "pages": 49,
@@ -5498,6 +5602,32 @@
     "pages": 20,
     "bytes": 338001,
     "sha256": "03b0925cf545e79e6fb9fd51791c986d0b09e6187c64930be434b3499df3da64"
+   }
+  },
+  {
+   "id": 345,
+   "link": "https://sureshgehlot.com/india-ai-law-tracker/#e345",
+   "date": "2025-05-14",
+   "date_precision": "day",
+   "title": "Denmark enacts Act No. 467 supplementing the EU AI Act",
+   "kind": "Statute",
+   "jurisdiction": "Denmark",
+   "summary": "The Act names the Agency for Digital Government, the Danish Data Protection Agency and the Danish Court Administration as national authorities under the EU AI Act. They can demand information, enter business premises without a court order, issue orders and temporarily ban AI systems. Breaching the prohibitions in Article 5(1)(a) to (g), obstructing inspections or ignoring orders is punishable by a fine.",
+   "why_it_matters": "Its supervision provisions centre on the AI Act’s prohibited practices, not its high-risk rules.",
+   "status": "In force since 2 August 2025, but about to be replaced: on 17 December 2026 Parliament passed a new AI Act (Bill L 3) that repeals it. Does not apply to the Faroe Islands or Greenland.",
+   "see_also": [
+    93,
+    146
+   ],
+   "source_url": "https://www.retsinformation.dk/eli/lta/2025/467",
+   "coverage_url": "",
+   "added": "2026-12-27",
+   "revised": null,
+   "copy": {
+    "url": "https://docs.sureshgehlot.com/tal-345.pdf",
+    "pages": 178,
+    "bytes": 1328751,
+    "sha256": "ccce505b569f6bed8e956bcd7aeb511c9c9345828c18826c6446903ef1804aac"
    }
   },
   {
@@ -5663,6 +5793,31 @@
    }
   },
   {
+   "id": 347,
+   "link": "https://sureshgehlot.com/india-ai-law-tracker/#e347",
+   "date": "2025-02-26",
+   "date_precision": "day",
+   "title": "El Salvador passes a law to promote artificial intelligence, Decree 234",
+   "kind": "Statute",
+   "jurisdiction": "El Salvador",
+   "summary": "The law creates a National Artificial Intelligence Agency and a national register, and gives registered persons who follow the technical rules legal safeguards, including limits on liability. Anyone using AI commercially, or for access to rights or services, must say when AI made or drove a decision and let it be contested before a person.",
+   "why_it_matters": "Pairs liability protection for AI developers with a way to contest AI decisions before a person.",
+   "status": "Published on 3 March 2025; in force from eight days after publication. Amended by Decree 363 of 16 July 2025; the copy here includes the amendment.",
+   "see_also": [
+    348
+   ],
+   "source_url": "https://www.jurisprudencia.gob.sv/DocumentosBoveda/D/2/2020-2029/2025/03/108ABE.PDF",
+   "coverage_url": "",
+   "added": "2026-12-27",
+   "revised": null,
+   "copy": {
+    "url": "https://docs.sureshgehlot.com/tal-347.pdf",
+    "pages": 11,
+    "bytes": 184361,
+    "sha256": "2f3246a89438eef521fe7ba1c9542b659733b77c9eb7f82790d53f64530f458f"
+   }
+  },
+  {
    "id": 126,
    "link": "https://sureshgehlot.com/india-ai-law-tracker/#e126",
    "date": "2025-02-11",
@@ -5725,7 +5880,7 @@
    "jurisdiction": "India",
    "summary": "SEBI made regulated entities using AI or ML tools, in-house or procured, solely responsible for investor data privacy and security, the output they rely on, and legal compliance.",
    "why_it_matters": "The first binding Indian rule allocating liability for AI output, placed wholly on the regulated deployer.",
-   "status": "Amends the Intermediaries Regulations 2008 and Stock Exchanges and Clearing Corporations Regulations 2018. In force.",
+   "status": "Amends the Intermediaries Regulations 2008, the Stock Exchanges and Clearing Corporations Regulations 2018 and the Depositories and Participants Regulations 2018. The Intermediaries amendment has been in force since its Gazette publication on 10 February 2025.",
    "see_also": [
     10,
     141
@@ -5733,7 +5888,7 @@
    "source_url": "https://www.sebi.gov.in/legal/regulations/feb-2025/securities-and-exchange-board-of-india-intermediaries-amendment-regulations-2025_91809.html",
    "coverage_url": "https://www.sebi.gov.in/sebi_data/meetingfiles/dec-2024/1735042007618_1.pdf",
    "added": "2026-11-29",
-   "revised": null,
+   "revised": "2026-12-27",
    "copy": {
     "url": "https://docs.sureshgehlot.com/tal-124.pdf",
     "pages": 5,
@@ -6305,7 +6460,7 @@
    "jurisdiction": "Germany",
    "summary": "The Hamburg Regional Court dismissed Kneschke’s claim: LAION’s downloading of his photograph to check it against its caption fell within the scientific research TDM exception (section 60d, German Copyright Act).",
    "why_it_matters": "Concerned dataset creation, not training. The court left section 44b open but suggested a natural-language reservation could count as machine-readable.",
-   "status": "310 O 227/23. Upheld on appeal on 10 December 2025, with different reasoning on the opt-out.",
+   "status": "310 O 227/23. Upheld on appeal on 10 December 2025, with different reasoning on the opt-out. On 17 December 2026 the Federal Court of Justice (I ZR 281/25) stayed the further appeal and referred questions to the CJEU.",
    "see_also": [
     2059,
     2037
@@ -6313,7 +6468,7 @@
    "source_url": "https://www.dalloz-actualite.fr/sites/dalloz-actualite.fr/files/resources/2024/10/2495651.pdf",
    "coverage_url": "https://www.technologyslegaledge.com/2025/12/robert-kneschke-v-laion-judgment-of-10-december-2025-ref-5-u-104-24/",
    "added": "2026-11-29",
-   "revised": null,
+   "revised": "2026-12-27",
    "copy": {
     "url": "https://docs.sureshgehlot.com/tal-2046.pdf",
     "pages": 9,
@@ -6403,14 +6558,14 @@
    "jurisdiction": "Council of Europe",
    "summary": "The Council of Europe Framework Convention on AI opened for signature; the EU, UK, US, Israel and several member states signed on the first day.",
    "why_it_matters": "The first binding international AI treaty, open to non-European states, so India could in principle join.",
-   "status": "Not yet in force: needs five ratifications, three by member states. EU ratified 15 May 2026; 21 signatories by mid-2026.",
+   "status": "Not yet in force: needs five ratifications, three of them by member states of the Council of Europe. Three so far: the EU (15 May 2026), Bosnia and Herzegovina (28 October 2026) and Albania (11 December 2026).",
    "see_also": [
     235
    ],
    "source_url": "https://www.coe.int/web/artificial-intelligence/-/framework-convention-marks-two-years-anniversary-conference-to-advance-trustworthy-ai",
    "coverage_url": "https://treatydatabase.overheid.nl/en/Treaty/Details/013947_p",
    "added": "2026-11-29",
-   "revised": null,
+   "revised": "2026-12-27",
    "copy": {
     "url": "https://docs.sureshgehlot.com/tal-99.pdf",
     "pages": 23,
@@ -9386,14 +9541,14 @@
    "jurisdiction": "Netherlands",
    "summary": "The Hague District Court held the legislation behind SyRI, a system linking government databases to flag likely welfare and tax fraud, contrary to Article 8(2) ECHR and without binding effect.",
    "why_it_matters": "The court treated the model’s opacity as a proportionality defect in a state risk-profiling system.",
-   "status": "ECLI:NL:RBDHA:2020:865 (English translation ECLI:NL:RBDHA:2020:1878); case number C/09/550982 / HA ZA 18-388.",
+   "status": "Final: on 23 April 2020 the State told Parliament it would not appeal. ECLI:NL:RBDHA:2020:865 (English translation ECLI:NL:RBDHA:2020:1878); case number C/09/550982 / HA ZA 18-388.",
    "see_also": [
     2013
    ],
    "source_url": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-den-haag/nieuws/2020/02/syri-legislation-in-breach-of-european-convention-on-human-rights",
    "coverage_url": "https://opmaat.sdu.nl/content/ECLI_NL_RBDHA_2020_1878",
    "added": "2026-11-29",
-   "revised": null,
+   "revised": "2026-12-27",
    "copy": {
     "url": "https://docs.sureshgehlot.com/tal-2010.pdf",
     "pages": 34,
@@ -9545,6 +9700,32 @@
    "revised": null
   },
   {
+   "id": 2009,
+   "link": "https://sureshgehlot.com/india-ai-law-tracker/#e2009",
+   "date": "2019-06-04",
+   "date_precision": "day",
+   "title": "San Francisco bans city use of facial recognition",
+   "kind": "Statute",
+   "jurisdiction": "San Francisco",
+   "summary": "San Francisco’s Board of Supervisors finally passed the Stop Secret Surveillance Ordinance on 4 June 2019, barring city departments, including police, from obtaining or using face recognition technology.",
+   "why_it_matters": "The first such ban by a major American city; other municipal and state limits followed.",
+   "status": "Ordinance No. 107-19 adds Chapter 19B to the Administrative Code; took effect mid-2019 without the mayor’s signature. City agencies only.",
+   "see_also": [
+    2018,
+    2031
+   ],
+   "source_url": "https://www.sfbos.org/sites/default/files/o0107-19.pdf",
+   "coverage_url": "https://www.eff.org/deeplinks/2019/05/san-francisco-takes-historic-step-forward-fight-privacy",
+   "added": "2026-11-29",
+   "revised": "2026-12-27",
+   "copy": {
+    "url": "https://docs.sureshgehlot.com/tal-2009.pdf",
+    "pages": 24,
+    "bytes": 1138537,
+    "sha256": "6ee85ac47f5cd34b620e9e9b9edfad539aa7e16ca3839e173693532e749159f1"
+   }
+  },
+  {
    "id": 13,
    "link": "https://sureshgehlot.com/india-ai-law-tracker/#e13",
    "date": "2019-05-22",
@@ -9568,32 +9749,6 @@
     "pages": 12,
     "bytes": 679046,
     "sha256": "88227000e69be9aad5864155bd3e06ebead1e76c5b7cf662d63c1605408e5060"
-   }
-  },
-  {
-   "id": 2009,
-   "link": "https://sureshgehlot.com/india-ai-law-tracker/#e2009",
-   "date": "2019-05-14",
-   "date_precision": "day",
-   "title": "San Francisco bans city use of facial recognition",
-   "kind": "Statute",
-   "jurisdiction": "San Francisco",
-   "summary": "San Francisco’s Board of Supervisors finally passed the Stop Secret Surveillance Ordinance on 4 June 2019, barring city departments, including police, from obtaining or using face recognition technology.",
-   "why_it_matters": "The first such ban by a major American city; other municipal and state limits followed.",
-   "status": "Ordinance No. 107-19 adds Chapter 19B to the Administrative Code; took effect mid-2019 without the mayor’s signature. City agencies only.",
-   "see_also": [
-    2018,
-    2031
-   ],
-   "source_url": "https://www.sfbos.org/sites/default/files/o0107-19.pdf",
-   "coverage_url": "https://www.eff.org/deeplinks/2019/05/san-francisco-takes-historic-step-forward-fight-privacy",
-   "added": "2026-11-29",
-   "revised": null,
-   "copy": {
-    "url": "https://docs.sureshgehlot.com/tal-2009.pdf",
-    "pages": 24,
-    "bytes": 1138537,
-    "sha256": "6ee85ac47f5cd34b620e9e9b9edfad539aa7e16ca3839e173693532e749159f1"
    }
   },
   {
@@ -9690,7 +9845,7 @@
     201
    ],
    "source_url": "https://www.pdpc.gov.sg/help-and-resources/2020/01/model-ai-governance-framework",
-   "coverage_url": "https://www.allenandgledhill.com/sg/publication/articles/9803/releases-asia-s-first-model-ai-governance-framework-for-public-consultation-pilot-adoption-and-feedback",
+   "coverage_url": "",
    "added": "2026-11-29",
    "revised": null,
    "copy": {

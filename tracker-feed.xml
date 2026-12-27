@@ -9,6 +9,66 @@
   <author><name>Suresh Gehlot</name><uri>https://sureshgehlot.com/</uri></author>
   <rights>CC BY 4.0</rights>
   <entry>
+    <id>tag:sureshgehlot.com,2026:tracking-ai-law-343</id>
+    <title>Ireland enacts the Regulation of Artificial Intelligence Act 2026</title>
+    <link rel="alternate" type="text/html" href="https://sureshgehlot.com/india-ai-law-tracker/#e343"/>
+    <published>2026-12-27T00:00:00Z</published>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <category term="Statute"/>
+    <category term="Ireland"/>
+    <summary>The Act gives further effect to the EU AI Act in Ireland. It sets up the AI Office of Ireland (Oifig IS na hÉireann) as coordinator and single point of contact, and provides for inspections, prohibition notices and administrative fines.</summary>
+  </entry>
+  <entry>
+    <id>tag:sureshgehlot.com,2026:tracking-ai-law-344</id>
+    <title>Finland enacts Act 1377/2025 on supervising AI systems under the EU AI Act</title>
+    <link rel="alternate" type="text/html" href="https://sureshgehlot.com/india-ai-law-tracker/#e344"/>
+    <published>2026-12-27T00:00:00Z</published>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <category term="Statute"/>
+    <category term="Finland"/>
+    <summary>The Act names Finland’s market surveillance authorities for the EU AI Act, by sector. The Data Protection Ombudsman supervises prohibited practices, the Transport and Communications Agency is the single point of contact, and a new board decides the administrative fines.</summary>
+  </entry>
+  <entry>
+    <id>tag:sureshgehlot.com,2026:tracking-ai-law-346</id>
+    <title>Hungary enacts Act LXXV of 2025 to implement the EU AI Act</title>
+    <link rel="alternate" type="text/html" href="https://sureshgehlot.com/india-ai-law-tracker/#e346"/>
+    <published>2026-12-27T00:00:00Z</published>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <category term="Statute"/>
+    <category term="Hungary"/>
+    <summary>The Act has the Government designate a notifying authority and a market surveillance authority for the EU AI Act, provides for a regulatory sandbox, and sets up a Hungarian Artificial Intelligence Council without decision-making powers.</summary>
+  </entry>
+  <entry>
+    <id>tag:sureshgehlot.com,2026:tracking-ai-law-348</id>
+    <title>Peru approves the regulation of its AI promotion law, Law 31814</title>
+    <link rel="alternate" type="text/html" href="https://sureshgehlot.com/india-ai-law-tracker/#e348"/>
+    <published>2026-12-27T00:00:00Z</published>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <category term="Rules"/>
+    <category term="Peru"/>
+    <summary>Supreme Decree 115-2025-PCM sets rules for AI use under Law 31814. It prohibits some uses, lists high-risk uses, and requires developers and deployers of high-risk systems to tell users in advance what the system is for and what kinds of decisions it can take.</summary>
+  </entry>
+  <entry>
+    <id>tag:sureshgehlot.com,2026:tracking-ai-law-345</id>
+    <title>Denmark enacts Act No. 467 supplementing the EU AI Act</title>
+    <link rel="alternate" type="text/html" href="https://sureshgehlot.com/india-ai-law-tracker/#e345"/>
+    <published>2026-12-27T00:00:00Z</published>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <category term="Statute"/>
+    <category term="Denmark"/>
+    <summary>The Act names the Agency for Digital Government, the Danish Data Protection Agency and the Danish Court Administration as national authorities under the EU AI Act. They can demand information, enter business premises without a court order, issue orders and temporarily ban AI systems. Breaching the prohibitions in Article 5(1)(a) to (g), obstructing inspections or ignoring orders is punishable by a fine.</summary>
+  </entry>
+  <entry>
+    <id>tag:sureshgehlot.com,2026:tracking-ai-law-347</id>
+    <title>El Salvador passes a law to promote artificial intelligence, Decree 234</title>
+    <link rel="alternate" type="text/html" href="https://sureshgehlot.com/india-ai-law-tracker/#e347"/>
+    <published>2026-12-27T00:00:00Z</published>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <category term="Statute"/>
+    <category term="El Salvador"/>
+    <summary>The law creates a National Artificial Intelligence Agency and a national register, and gives registered persons who follow the technical rules legal safeguards, including limits on liability. Anyone using AI commercially, or for access to rights or services, must say when AI made or drove a decision and let it be contested before a person.</summary>
+  </entry>
+  <entry>
     <id>tag:sureshgehlot.com,2026:tracking-ai-law-337</id>
     <title>Japan’s Prime Minister orders work on an AI Act amendment bill with safety and serious-incident reporting duties</title>
     <link rel="alternate" type="text/html" href="https://sureshgehlot.com/india-ai-law-tracker/#e337"/>
@@ -447,65 +507,5 @@
     <category term="Policy"/>
     <category term="Japan"/>
     <summary>A Cabinet Office expert working group proposed that providers of widely used high-performance AI services must take safety measures and report serious harm, with state powers to order compliance. It notes that investigations under the current AI Act rely on voluntary cooperation, and names recursive self-improvement as a possible later addition.</summary>
-  </entry>
-  <entry>
-    <id>tag:sureshgehlot.com,2026:tracking-ai-law-274</id>
-    <title>CCW Review Conference: two-year mandate on autonomous weapons, no treaty talks</title>
-    <link rel="alternate" type="text/html" href="https://sureshgehlot.com/india-ai-law-tracker/#e274"/>
-    <published>2026-11-29T00:00:00Z</published>
-    <updated>2026-12-18T00:00:00Z</updated>
-    <category term="International"/>
-    <category term="International"/>
-    <summary>The CCW Review Conference mandated its expert group to elaborate by consensus an instrument on lethal autonomous weapon systems, without prejudging its nature, and recommend its legal form in 2028.</summary>
-  </entry>
-  <entry>
-    <id>tag:sureshgehlot.com,2026:tracking-ai-law-290</id>
-    <title>UK Commons committee calls for an AI Safety and Security Bill and a statutory AI regulator</title>
-    <link rel="alternate" type="text/html" href="https://sureshgehlot.com/india-ai-law-tracker/#e290"/>
-    <published>2026-12-07T00:00:00Z</published>
-    <updated>2026-12-07T00:00:00Z</updated>
-    <category term="Policy"/>
-    <category term="United Kingdom"/>
-    <summary>A Commons committee recommended an AI Safety and Security Bill, a statutory regulator, and Government power, in defined circumstances, to delay, restrict or prohibit a model’s deployment, training or testing.</summary>
-  </entry>
-  <entry>
-    <id>tag:sureshgehlot.com,2026:tracking-ai-law-313</id>
-    <title>California GovOps report ‘AI Safety in 2026 and Beyond’ proposes emergency shutdown powers and RSI caps</title>
-    <link rel="alternate" type="text/html" href="https://sureshgehlot.com/india-ai-law-tracker/#e313"/>
-    <published>2026-12-18T00:00:00Z</published>
-    <updated>2026-12-18T00:00:00Z</updated>
-    <category term="Policy"/>
-    <category term="California"/>
-    <summary>A report to Governor Newsom recommends state power to cap recursive self-improvement, licensed independent verification, 48-hour incident reporting and an emergency shutdown order effective immediately pending judicial review.</summary>
-  </entry>
-  <entry>
-    <id>tag:sureshgehlot.com,2026:tracking-ai-law-287</id>
-    <title>California sues OpenAI over loss of control of autonomous agents in testing</title>
-    <link rel="alternate" type="text/html" href="https://sureshgehlot.com/india-ai-law-tracker/#e287"/>
-    <published>2026-12-03T00:00:00Z</published>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <category term="Case"/>
-    <category term="California"/>
-    <summary>California’s Attorney General sued OpenAI under the Unfair Competition Law and public nuisance, alleging its testing of autonomous agents led to the July 2026 Hugging Face cyberattack and other incidents. The complaint says OpenAI told the Attorney General’s Office it had lost control of its autonomous agents over 80 times during testing.</summary>
-  </entry>
-  <entry>
-    <id>tag:sureshgehlot.com,2026:tracking-ai-law-273</id>
-    <title>BIS rule on remote access to advanced chips formally rescinds AI Diffusion Rule</title>
-    <link rel="alternate" type="text/html" href="https://sureshgehlot.com/india-ai-law-tracker/#e273"/>
-    <published>2026-11-29T00:00:00Z</published>
-    <updated>2026-11-29T00:00:00Z</updated>
-    <category term="Rules"/>
-    <category term="United States"/>
-    <summary>BIS’s interim final rule requires a licence for advanced chips to overseas data centres supplying significant compute to companies headquartered in Country Group D:5 destinations, including China, or Macau.</summary>
-  </entry>
-  <entry>
-    <id>tag:sureshgehlot.com,2026:tracking-ai-law-288</id>
-    <title>Nonprofits sue Anthropic, Google, Meta, OpenAI and SpaceX to freeze frontier AI capability</title>
-    <link rel="alternate" type="text/html" href="https://sureshgehlot.com/india-ai-law-tracker/#e288"/>
-    <published>2026-12-03T00:00:00Z</published>
-    <updated>2026-12-18T00:00:00Z</updated>
-    <category term="Case"/>
-    <category term="California"/>
-    <summary>Public Citizen and other nonprofits sued under the Unfair Competition Law, relying on public nuisance as the unlawful conduct, to bar the defendants from developing or deploying AI beyond their most capable systems at the date of the complaint.</summary>
   </entry>
 </feed>
