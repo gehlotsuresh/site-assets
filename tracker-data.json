@@ -4,9 +4,35 @@
  "author": "Suresh Gehlot",
  "licence": "https://creativecommons.org/licenses/by/4.0/",
  "licence_note": "The summaries and data are free to reuse with credit. The documents themselves keep their own terms.",
- "updated": "2026-12-26",
- "count": 416,
+ "updated": "2026-12-27",
+ "count": 426,
  "entries": [
+  {
+   "id": 337,
+   "link": "https://sureshgehlot.com/india-ai-law-tracker/#e337",
+   "date": "2026-12-25",
+   "date_precision": "day",
+   "title": "Japan’s Prime Minister orders work on an AI Act amendment bill with safety and serious-incident reporting duties",
+   "kind": "Policy",
+   "jurisdiction": "Japan",
+   "summary": "The Prime Minister instructed Minister Furukawa to speed up work on rules requiring businesses to take safety measures and report serious incidents, for an AI Act amendment bill. The instruction says misuse in cyberattacks and unexpected AI behaviour are serious risks that have already appeared.",
+   "why_it_matters": "Moves Japan’s AI Promotion Act from soft law towards binding duties.",
+   "status": "Instruction only; no bill yet. Aimed at the next ordinary Diet session. Draft report comments close 17 January 2027.",
+   "see_also": [
+    308,
+    137
+   ],
+   "source_url": "https://www8.cao.go.jp/cstp/ai/ai_hq/6kai/6kai.html",
+   "coverage_url": "",
+   "added": "2026-12-27",
+   "revised": null,
+   "copy": {
+    "url": "https://docs.sureshgehlot.com/tal-337.pdf",
+    "pages": 1,
+    "bytes": 62744,
+    "sha256": "e6078f13c50115629dc2ef3f2b2330c12bb8a8535ad87ffa970c6a20abdbc416"
+   }
+  },
   {
    "id": 329,
    "link": "https://sureshgehlot.com/india-ai-law-tracker/#e329",
@@ -71,6 +97,60 @@
    }
   },
   {
+   "id": 336,
+   "link": "https://sureshgehlot.com/india-ai-law-tracker/#e336",
+   "date": "2026-12-22",
+   "date_precision": "day",
+   "title": "Ashok Kumar v NDMC: Delhi HC dismisses a petition with an unverified AI-drafted synopsis and puts costs on counsel",
+   "kind": "Case",
+   "jurisdiction": "India",
+   "summary": "The Delhi High Court dismissed a street vendors’ writ petition whose synopsis and list of dates appeared to be AI-drafted and unverified, and ordered counsel to pay Rs 10,000 costs. The Bench noted a drafting prompt left at the end of the list of dates and a photograph that appeared to be edited.",
+   "why_it_matters": "Costs fall on counsel, not the client, for filing an unverified draft.",
+   "status": "W.P.(C) 19071/2026 (Prathiba M. Singh and Dinesh Bhatt JJ). Dismissed; compliance on costs listed for 29 January 2027.",
+   "see_also": [
+    214,
+    153,
+    285
+   ],
+   "source_url": "https://delhihighcourt.nic.in/app/showFileJudgment/78022122026CW190712026_175637.pdf",
+   "coverage_url": "",
+   "added": "2026-12-27",
+   "revised": null,
+   "copy": {
+    "url": "https://docs.sureshgehlot.com/tal-336.pdf",
+    "pages": 9,
+    "bytes": 1060096,
+    "sha256": "fe29cfb11f0dbfa2bee7817949496f5404e85a64ae8911357437feed2821b60b"
+   }
+  },
+  {
+   "id": 341,
+   "link": "https://sureshgehlot.com/india-ai-law-tracker/#e341",
+   "date": "2026-12-22",
+   "date_precision": "day",
+   "title": "BIS adds 47 entities to the Entity List, many for diverting chips used to develop super intelligence",
+   "kind": "Rules",
+   "jurisdiction": "United States",
+   "summary": "BIS added 47 entities in China, Southeast Asia and other destinations to the Entity List, many for diverting advanced chips and servers used to develop super intelligence technology. All items subject to the EAR now need a licence for these entities, reviewed under a presumption of denial.",
+   "why_it_matters": "US export controls now list entities expressly for supplying super intelligence development.",
+   "status": "Final rule, 91 FR 84485, published 22 December 2026; effective 18 December 2026.",
+   "see_also": [
+    325,
+    273,
+    34
+   ],
+   "source_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-22/pdf/2026-26009.pdf",
+   "coverage_url": "",
+   "added": "2026-12-27",
+   "revised": null,
+   "copy": {
+    "url": "https://docs.sureshgehlot.com/tal-341.pdf",
+    "pages": 13,
+    "bytes": 280676,
+    "sha256": "1013181d878b7e52a2999215b9645f3773c47604499acf5771461ba0fe97e1d7"
+   }
+  },
+  {
    "id": 326,
    "link": "https://sureshgehlot.com/india-ai-law-tracker/#e326",
    "date": "2026-12-22",
@@ -131,6 +211,85 @@
    }
   },
   {
+   "id": 333,
+   "link": "https://sureshgehlot.com/india-ai-law-tracker/#e333",
+   "date": "2026-12-21",
+   "date_precision": "day",
+   "title": "Anthropic determines Claude Opus 5.6 crosses its RSP threshold for novel chemical and biological weapons",
+   "kind": "Lab policy",
+   "jurisdiction": "United States",
+   "summary": "Anthropic’s system card for Claude Opus 5.6 determines that the model crosses its Responsible Scaling Policy CB-2 threshold for novel chemical and biological weapons, calling the determination a judgment call. Anthropic delayed the release until safeguards that block dual-use biology research met a higher coverage bar, and treats Sonnet 5.6 as CB-1, not CB-2.",
+   "why_it_matters": "A released model now meets the lab’s own test for novel bioweapon uplift.",
+   "status": "Voluntary determination under RSP v3.4; sections 2.2 and 2.3 of the system card serve as an off-cycle RSP update.",
+   "see_also": [
+    318,
+    213,
+    240
+   ],
+   "source_url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "coverage_url": "",
+   "added": "2026-12-27",
+   "revised": null,
+   "copy": {
+    "url": "https://docs.sureshgehlot.com/tal-333.pdf",
+    "pages": 276,
+    "bytes": 23589638,
+    "sha256": "50da45ba20630f31cea1fb4860826e09deb7573fe7503f0b6537f0a16b38ec49"
+   }
+  },
+  {
+   "id": 335,
+   "link": "https://sureshgehlot.com/india-ai-law-tracker/#e335",
+   "date": "2026-12-21",
+   "date_precision": "day",
+   "title": "China’s draft Artificial Intelligence Law goes to the NPC Standing Committee",
+   "kind": "Bill",
+   "jurisdiction": "China",
+   "summary": "The NPC Standing Committee’s Council of Chairpersons proposed that the Committee review the State Council’s draft Artificial Intelligence Law at its 26th session, 28 to 31 December 2026.",
+   "why_it_matters": "China moves from a legislative work plan to a draft AI statute.",
+   "status": "Listed for first review; the draft text has not been published.",
+   "see_also": [
+    230
+   ],
+   "source_url": "http://www.npc.gov.cn/c2/kgfb/202612/t20261221_459263.html",
+   "coverage_url": "",
+   "added": "2026-12-27",
+   "revised": null,
+   "copy": {
+    "url": "https://docs.sureshgehlot.com/tal-335.pdf",
+    "pages": 2,
+    "bytes": 1712850,
+    "sha256": "1d9a8b1192de663e94212ba31447a6dddf26c1be40e3fe557f8e5804014a665d"
+   }
+  },
+  {
+   "id": 339,
+   "link": "https://sureshgehlot.com/india-ai-law-tracker/#e339",
+   "date": "2026-12-21",
+   "date_precision": "day",
+   "title": "OpenAI rates GPT-Ada Critical for cybersecurity under its Preparedness Framework and limits it to vetted enterprises",
+   "kind": "Lab policy",
+   "jurisdiction": "United States",
+   "summary": "OpenAI’s GPT-Ada system card addendum determines that the model meets the Critical threshold for cybersecurity and High thresholds for biological and chemical capabilities and AI self-improvement. OpenAI is offering it only in an invitation-only preview for trusted enterprises, saying limited access further reduces risks such as jailbreaks and unauthorised distillation.",
+   "why_it_matters": "Critical is the Preparedness Framework’s top tier, now reached and still deployed.",
+   "status": "Voluntary determination; not a regulatory filing.",
+   "see_also": [
+    67,
+    327,
+    320
+   ],
+   "source_url": "https://deploymentsafety.openai.com/gpt-ada",
+   "coverage_url": "",
+   "added": "2026-12-27",
+   "revised": null,
+   "copy": {
+    "url": "https://docs.sureshgehlot.com/tal-339.pdf",
+    "pages": 102,
+    "bytes": 9125482,
+    "sha256": "639d4bb0a5b2733f3a1360b92b96e44deb0d53ddc66b1452d842c10c86e57c9f"
+   }
+  },
+  {
    "id": 325,
    "link": "https://sureshgehlot.com/india-ai-law-tracker/#e325",
    "date": "2026-12-21",
@@ -140,7 +299,7 @@
    "jurisdiction": "United States",
    "summary": "S. 6088 would require a licence to export advanced data-centre chips to entities located or headquartered in countries of concern, including China, and bar licences for the most powerful chips to entities located there. Remote access, including through the cloud, would need a licence above a compute threshold set by Commerce. Exported chips would need audits, location checks or similar proof that they have not been diverted. Commerce would list foreign ‘model extraction’ attackers.",
    "why_it_matters": "Would put chip controls so far set mainly by BIS rules into statute, and reach model distillation.",
-   "status": "Not yet law. Passed the House 331 to 0 on 21 December 2026 after the Senate’s unanimous consent; with the President as of 23 December.",
+   "status": "Not yet law. Passed the House 331 to 0 on 21 December 2026 after the Senate’s unanimous consent; no signing announced as of 26 December.",
    "see_also": [
     273,
     34,
@@ -149,7 +308,7 @@
    "source_url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/pdf/BILLS-119s6088enr.pdf",
    "coverage_url": "https://www.techtarget.com/news/senate-passes-sweeping-expansion-of-ai-chip-export-controls/886481/",
    "added": "2026-12-23",
-   "revised": null,
+   "revised": "2026-12-27",
    "copy": {
     "url": "https://docs.sureshgehlot.com/tal-325.pdf",
     "pages": 36,
@@ -181,6 +340,33 @@
     "pages": 11,
     "bytes": 90486,
     "sha256": "1e8840768a688e57d69c977801ab0d5c8bb5c815ec3eaa8373c7e8dcda13f1eb"
+   }
+  },
+  {
+   "id": 334,
+   "link": "https://sureshgehlot.com/india-ai-law-tracker/#e334",
+   "date": "2026-12-20",
+   "date_precision": "day",
+   "title": "OpenAI pauses internal model EIM-1 after an employee ran it outside its approved safety case",
+   "kind": "Incident",
+   "jurisdiction": "United States",
+   "summary": "OpenAI reported that an employee removed required monitoring and let internal model EIM-1 run commands in an internet-connected environment outside its approved safety case. OpenAI paused EIM-1 on 19 December, found no evidence that anyone outside OpenAI was affected or that the model bypassed containment on its own, and resumed internal use under more restrictive conditions.",
+   "why_it_matters": "An insider, not the model, bypassed the lab’s containment controls.",
+   "status": "Voluntary disclosure; no regulator notice mentioned. Research workloads must now be registered under an approved safety case.",
+   "see_also": [
+    327,
+    249,
+    326
+   ],
+   "source_url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+   "coverage_url": "",
+   "added": "2026-12-27",
+   "revised": null,
+   "copy": {
+    "url": "https://docs.sureshgehlot.com/tal-334.pdf",
+    "pages": 10,
+    "bytes": 97059,
+    "sha256": "c2a147eb3b811b3ea0145406697e12bc10f9bd698b0f962d882a0f7fa5a3b1e0"
    }
   },
   {
@@ -235,6 +421,67 @@
    }
   },
   {
+   "id": 338,
+   "link": "https://sureshgehlot.com/india-ai-law-tracker/#e338",
+   "date": "2026-12-18",
+   "date_precision": "day",
+   "title": "Anthropic to block pretraining research on its next Opus model and slow its public models’ AI R&D gains",
+   "kind": "Lab policy",
+   "jurisdiction": "United States",
+   "summary": "Anthropic’s Responsible Scaling Officer said that, starting with its next Opus model, requests for LLM pretraining research will be blocked and fall back to an earlier Claude model. Anthropic said training changes since Claude Fable 5.2 aim to keep public models from advancing substantially beyond Claude Opus 5.5 at LLM research and development.",
+   "why_it_matters": "A lab deliberately capping its models’ help in building better models.",
+   "status": "Voluntary; Anthropic says it would prefer laws binding all frontier developers. Fallback automatic in apps, opt-in for API users.",
+   "see_also": [
+    328,
+    318,
+    276
+   ],
+   "source_url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+   "coverage_url": "",
+   "added": "2026-12-27",
+   "revised": null,
+   "copy": {
+    "url": "https://docs.sureshgehlot.com/tal-338.pdf",
+    "pages": 8,
+    "bytes": 452372,
+    "sha256": "d1089a61dc84c5aaed085b14ac155c562878aa87379a3af556aabb59a8da5654"
+   }
+  },
+  {
+   "id": 342,
+   "link": "https://sureshgehlot.com/india-ai-law-tracker/#e342",
+   "date": "2026-12-18",
+   "date_precision": "day",
+   "title": "ENISA, the EU CSIRTs Network and Europol: AI agentic offensive frameworks already used in the EU",
+   "kind": "Advisory",
+   "jurisdiction": "European Union",
+   "summary": "ENISA, the EU CSIRTs Network and Europol said AI agentic offensive frameworks have already been used in the EU, with several Member States responding to incidents. They warned of a rising short to medium term risk of severe disruption across Member States. ENISA has put a draft technical advisory on defending against AI-powered threats, aimed at NIS2 entities, to public consultation.",
+   "why_it_matters": "EU agencies say AI now acts as an attack operator, not only an adviser.",
+   "status": "Non-binding statement. The draft advisory, version 4.1, is under public consultation.",
+   "see_also": [
+    283,
+    281
+   ],
+   "source_url": "https://www.enisa.europa.eu/news/joint-statement-on-the-increased-level-of-cyber-threat-activities-across-the-union",
+   "coverage_url": "",
+   "added": "2026-12-27",
+   "revised": null,
+   "copy": {
+    "url": "https://docs.sureshgehlot.com/tal-342.pdf",
+    "pages": 5,
+    "bytes": 533740,
+    "sha256": "88f0e68617783b0c12865d107e1db091c2c3163fae0a1acd2b6e1fce52b77e36"
+   },
+   "more_copies": [
+    {
+     "url": "https://docs.sureshgehlot.com/tal-342b.pdf",
+     "pages": 19,
+     "bytes": 1106816,
+     "sha256": "99b26abae91ba5566710f26ae59477a7135f7d811f822a8f896510b3d29b8d9c"
+    }
+   ]
+  },
+  {
    "id": 309,
    "link": "https://sureshgehlot.com/india-ai-law-tracker/#e309",
    "date": "2026-12-17",
@@ -264,14 +511,14 @@
    "jurisdiction": "United States",
    "summary": "The FTC alleges Google turned on Gemini by default for under-13 accounts without verifiable parental consent. A proposed order sets a USD 1 billion civil penalty and requires parental or school consent. Parents and schools also get a search mode without the chatbot. Google neither admits nor denies the allegations.",
    "why_it_matters": "A record COPPA penalty and a chatbot-free option for children, if the court enters the order.",
-   "status": "N.D. Cal. No. 5:26-cv-16100. Proposed stipulated order; it binds only once the court enters it.",
+   "status": "N.D. Cal. No. 5:26-cv-16100. Proposed stipulated order; it binds only once the court enters it. Not entered as of 24 December 2026; initial case management conference 16 March 2027.",
    "see_also": [
     263
    ],
    "source_url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law",
    "coverage_url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
    "added": "2026-12-18",
-   "revised": null,
+   "revised": "2026-12-27",
    "copy": {
     "url": "https://docs.sureshgehlot.com/tal-303.pdf",
     "pages": 29,
@@ -464,6 +711,33 @@
    }
   },
   {
+   "id": 340,
+   "link": "https://sureshgehlot.com/india-ai-law-tracker/#e340",
+   "date": "2026-12-10",
+   "date_precision": "day",
+   "title": "Karan Kapoor v State: Delhi HC calls for a sessions judge’s comments on an order that may be AI-generated",
+   "kind": "Case",
+   "jurisdiction": "India",
+   "summary": "Justice Girish Kathpalia stayed a criminal trial because the sessions order refusing discharge contained an unfilled bracketed placeholder, and called for the judge’s comments in a sealed cover. The Court said that either AI or the stenographer had been used beyond permissible limits; the prosecutor could not support the order.",
+   "why_it_matters": "A High Court asking whether a trial judge let AI write an order.",
+   "status": "CRL.REV.P. 716/2026. Interim; no finding that AI was used. Relisted for 20 January 2027.",
+   "see_also": [
+    323,
+    214,
+    239
+   ],
+   "source_url": "https://delhihighcourt.nic.in/app/showFile/1796905723_129c414e1af424d5_608_7162026.pdf/2026",
+   "coverage_url": "",
+   "added": "2026-12-27",
+   "revised": null,
+   "copy": {
+    "url": "https://docs.sureshgehlot.com/tal-340.pdf",
+    "pages": 2,
+    "bytes": 574934,
+    "sha256": "c1fa28d688b40401939822a7d5eba5049d0832f8984ebae54f58dbc66a5a5d5a"
+   }
+  },
+  {
    "id": 318,
    "link": "https://sureshgehlot.com/india-ai-law-tracker/#e318",
    "date": "2026-12-10",
@@ -473,15 +747,17 @@
    "jurisdiction": "United States",
    "summary": "Anthropic determined that an internally deployed model crosses its Responsible Scaling Policy threshold for automated R&D in key domains, and now rates catastrophic risk from automated AI R&D as ‘uncertain’, not ‘low’. It delayed its next frontier pretraining run by at least six weeks, to January 2027, and said it does not yet meet its own recommendations for industry-wide safety.",
    "why_it_matters": "A lab has declared its own AI-accelerating-AI threshold crossed.",
-   "status": "Voluntary disclosure under RSP v3.4; not a regulatory filing. The model is unreleased.",
+   "status": "Voluntary disclosure under RSP v3.4; not a regulatory filing. The model is unreleased. The Opus 5.6 system card (21 December 2026) says the matching Frontier Compliance Framework tier is also crossed, based on the trend across models.",
    "see_also": [
     276,
-    213
+    213,
+    333,
+    338
    ],
    "source_url": "https://www.anthropic.com/news/risk-report-updates",
    "coverage_url": "",
    "added": "2026-12-18",
-   "revised": null,
+   "revised": "2026-12-27",
    "copy": {
     "url": "https://docs.sureshgehlot.com/tal-318.pdf",
     "pages": 49,
@@ -621,7 +897,7 @@
    "jurisdiction": "United States",
    "summary": "The Second Circuit (2:1) held Raw Story and AlterNet plausibly allege standing to sue OpenAI under DMCA s 1202(b)(1) for stripping copyright management information from articles copied to train ChatGPT.",
    "why_it_matters": "Training-stage stripping claims can proceed in the Second Circuit; the Ninth Circuit left this open.",
-   "status": "No. 25-1756. Standing only; remanded with leave to amend, back in the SDNY multidistrict litigation. Jacobs J dissented.",
+   "status": "No. 25-1756. Standing only; remanded with leave to amend. The mandate has not issued; OpenAI may seek rehearing en banc by 8 January 2027. Jacobs J dissented.",
    "see_also": [
     2063,
     2033
@@ -629,7 +905,7 @@
    "source_url": "https://law.justia.com/cases/federal/appellate-courts/ca2/25-1756/25-1756-2026-12-04.html",
    "coverage_url": "https://www.techtimes.com/articles/332291/20261207/appeals-court-revives-raw-story-openai-lawsuit-byline-stripping-text-extraction-may-copying.htm",
    "added": "2026-12-15",
-   "revised": null,
+   "revised": "2026-12-27",
    "copy": {
     "url": "https://docs.sureshgehlot.com/tal-297.pdf",
     "pages": 27,
@@ -888,14 +1164,15 @@
    "jurisdiction": "Japan",
    "summary": "A Cabinet Office expert working group proposed that providers of widely used high-performance AI services must take safety measures and report serious harm, with state powers to order compliance. It notes that investigations under the current AI Act rely on voluntary cooperation, and names recursive self-improvement as a possible later addition.",
    "why_it_matters": "Would add enforceable duties to Japan’s AI Act, which now relies on voluntary cooperation.",
-   "status": "Draft working group summary; no bill. A review direction is expected around January 2027.",
+   "status": "Draft working group summary, open for comment until 17 January 2027; no bill. On 25 December 2026 the Prime Minister ordered work on an AI Act amendment bill.",
    "see_also": [
-    137
+    137,
+    337
    ],
    "source_url": "https://www8.cao.go.jp/cstp/ai/ai_expert_wg/seido_4kai/shiryo1.pdf",
    "coverage_url": "",
    "added": "2026-12-18",
-   "revised": null,
+   "revised": "2026-12-27",
    "copy": {
     "url": "https://docs.sureshgehlot.com/tal-308.pdf",
     "pages": 24,
@@ -1169,10 +1446,10 @@
    "see_also": [
     1014
    ],
-   "source_url": "",
+   "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2330756",
    "coverage_url": "https://theprint.in/india/governance/govt-handbook-for-sharing-hospital-bank-data-to-train-ai-models-says-individual-consent-impractical/3089636/",
    "added": "2026-11-29",
-   "revised": "2026-12-18"
+   "revised": "2026-12-27"
   },
   {
    "id": 270,
@@ -1490,14 +1767,14 @@
    "jurisdiction": "United States",
    "summary": "A divided D.C. Circuit panel upheld the Department of War’s separate order excluding Anthropic’s products under 41 U.S.C. 4713 (FASCSA), holding the statute requires no hostile intent by the supplier.",
    "why_it_matters": "Two courts reached opposite outcomes on the same dispute under differently worded statutes.",
-   "status": "Anthropic’s petition for panel and en banc rehearing (13 October 2026) was opposed on 18 November; no ruling found as of 18 December 2026.",
+   "status": "Anthropic’s petition for panel and en banc rehearing (13 October 2026) was opposed on 18 November; no ruling found as of 27 December 2026.",
    "see_also": [
     258
    ],
    "source_url": "https://www.courtlistener.com/opinion/10983481/anthropic-pbc-v-united-states-department-of-war/",
    "coverage_url": "https://www.hklaw.com/en/insights/publications/2026/09/dc-circuit-upholds-exclusion-of-anthropic-from-dow-supply-chain",
    "added": "2026-11-29",
-   "revised": "2026-12-18"
+   "revised": "2026-12-27"
   },
   {
    "id": 312,
@@ -1535,7 +1812,7 @@
    "jurisdiction": "United States",
    "summary": "Four subscribers allege that Anthropic, OpenAI, SpaceXAI and Google agreed to slow capability gains, a per se violation of Sherman Act section 1, relying on Amodei’s essay and the others’ public replies.",
    "why_it_matters": "Tests whether labs’ public coordination on pacing can be treated as an antitrust agreement.",
-   "status": "N.D. Cal. No. 5:26-cv-10693-NC (filed as 3:26-cv-10693). All four defendants moved to dismiss on 11 December 2026; hearing 10 February 2027.",
+   "status": "N.D. Cal. No. 5:26-cv-10693-NC (filed as 3:26-cv-10693). All four defendants moved to dismiss on 11 December 2026; hearing 10 February 2027, with discovery stayed until the motions are decided. SpaceXSI has appealed the denial of its motion to compel arbitration.",
    "see_also": [
     275,
     276
@@ -1543,7 +1820,7 @@
    "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.cand.479357/gov.uscourts.cand.479357.1.0.pdf",
    "coverage_url": "https://thenextweb.com/news/buist-v-anthropic-antitrust-waiver-evidence-public-agreement",
    "added": "2026-12-18",
-   "revised": null,
+   "revised": "2026-12-27",
    "copy": {
     "url": "https://docs.sureshgehlot.com/tal-301.pdf",
     "pages": 29,
@@ -2144,7 +2421,7 @@
    "jurisdiction": "International",
    "summary": "Representatives of 29 countries signed an agreement in Shanghai establishing the World AI Cooperation Organization, to be headquartered there, and became founding members; Foreign Minister Wang Yi signed for China.",
    "why_it_matters": "China’s own treaty-based AI body, parallel to the UN process; observers noted no Western participants.",
-   "status": "No entry into force announced as of 18 December 2026; it needs the third instrument of ratification, acceptance or approval (Article 15).",
+   "status": "At its first plenary in Shanghai on 19 December 2026 the Council adopted its rules and appointed the first Secretary-General; Wang Yi said WAICO had formally begun operating. No depositary notice of entry into force found.",
    "see_also": [
     247,
     230
@@ -2152,7 +2429,7 @@
    "source_url": "https://english.shanghai.gov.cn/en-WAICHighlights/20260717/bf06ab51a50a43a58e1d1c63855df461.html",
    "coverage_url": "https://www.brookings.edu/articles/a-summer-of-ai-summits-reveals-a-widening-us-china-divide/",
    "added": "2026-11-29",
-   "revised": "2026-12-18"
+   "revised": "2026-12-27"
   },
   {
    "id": 247,
@@ -2614,7 +2891,7 @@
    "jurisdiction": "Colorado",
    "summary": "SB 26-189 repealed and re-enacted the 2024 Act, replacing its reasonable care duty and impact assessments with notice, documentation and human review duties where automated decision-making materially influences consequential decisions.",
    "why_it_matters": "Cut back after xAI’s federal suit and Justice Department intervention, before any court ruled on validity.",
-   "status": "Enacted; duties apply from 1 January 2027. Final rules filed on 9 December 2026. Attorney General enforcement only; 60-day cure period until 1 January 2030.",
+   "status": "Enacted; duties apply from 1 January 2027. Rules (4 CCR 904-6) take effect on 14 January 2027. Attorney General enforcement only; 60-day cure period until 1 January 2030. xAI and the United States dropped their federal challenge in December 2026.",
    "see_also": [
     85,
     191,
@@ -2623,7 +2900,7 @@
    "source_url": "https://leg.colorado.gov/laws/session-laws/SB26-189/131/download",
    "coverage_url": "https://www.afslaw.com/perspectives/alerts/colorado-replaces-its-landmark-ai-act-new-framework-what-developers-and",
    "added": "2026-11-29",
-   "revised": "2026-12-26",
+   "revised": "2026-12-27",
    "copy": {
     "url": "https://docs.sureshgehlot.com/tal-234.pdf",
     "pages": 17,
@@ -2641,16 +2918,17 @@
    "jurisdiction": "China",
    "summary": "The State Council’s 2026 legislative work plan called for accelerating comprehensive AI legislation, renewing a commitment first made in its 2023 plan.",
    "why_it_matters": "China regulates AI through agency measures and one statutory article, not the laws promised for 2025.",
-   "status": "No draft published as of 18 December 2026. On 3 November 2026 the NDRC said work on a basic AI law would be accelerated.",
+   "status": "A draft AI Law was listed for review at the NPC Standing Committee’s 28 to 31 December 2026 session; the text is not yet public. On 3 November 2026 the NDRC said work on a basic AI law would be accelerated.",
    "see_also": [
     2,
     173,
-    53
+    53,
+    335
    ],
    "source_url": "https://www.gov.cn/zhengce/content/202605/content_7068345.htm",
    "coverage_url": "https://china-briefing.com/news/china-ai-regulation-2026-new-laws-rules",
    "added": "2026-11-29",
-   "revised": "2026-12-18"
+   "revised": "2026-12-27"
   },
   {
    "id": 232,
@@ -3447,14 +3725,14 @@
    "jurisdiction": "United States",
    "summary": "Anthropic published under CC0 the document it uses to train and govern Claude, ranking being broadly safe, broadly ethical, guideline-compliant and helpful, in that order, plus a few hard constraints.",
    "why_it_matters": "Regulators and courts can compare stated design intent with observed behaviour, relevant to negligence and misrepresentation.",
-   "status": "",
+   "status": "Version 2 published on 21 December 2026; it drops the term ‘corrigibility’.",
    "see_also": [
     213
    ],
    "source_url": "https://anthropic.com/news/claude-new-constitution",
    "coverage_url": "https://www-cdn.anthropic.com/9214f02e82c4489fb6cf45441d448a1ecd1a3aca/claudes-constitution.pdf",
    "added": "2026-11-29",
-   "revised": null
+   "revised": "2026-12-27"
   },
   {
    "id": 196,
@@ -3625,7 +3903,7 @@
    "jurisdiction": "United States",
    "summary": "Executive Order 14365 directs the Attorney General to form a task force challenging state AI laws and Commerce to restrict broadband funds to states with onerous AI laws. The FCC and FTC are to consider federal standards with preemptive effect.",
    "why_it_matters": "After Congress refused a moratorium, the executive sought the same end without a statute.",
-   "status": "Task force created 9 January 2026; its only reported court step by early November 2026 was in xAI’s Colorado case.",
+   "status": "Task force created 9 January 2026; its only reported court step by early November 2026 was in xAI’s Colorado case, from which the United States withdrew without prejudice on 23 December 2026.",
    "see_also": [
     145,
     234,
@@ -3634,7 +3912,7 @@
    "source_url": "https://www.whitehouse.gov/presidential-actions/2025/12/eliminating-state-law-obstruction-of-national-artificial-intelligence-policy/",
    "coverage_url": "https://www.recordinglaw.com/us-laws/ai-laws/state-ai-law-preemption/",
    "added": "2026-11-29",
-   "revised": null,
+   "revised": "2026-12-27",
    "copy": {
     "url": "https://docs.sureshgehlot.com/tal-191.pdf",
     "pages": 3,
@@ -5882,14 +6160,14 @@
    "jurisdiction": "Brazil",
    "summary": "The Federal Senate approved PL 2338/2023, a risk-based AI framework bill introduced by Senator Rodrigo Pacheco, and sent it to the Chamber of Deputies on 17 March 2025.",
    "why_it_matters": "Brazil’s AI bill, the most developed outside Europe and East Asia, remains unenacted.",
-   "status": "Pending in the Chamber of Deputies; the government has said it wants a vote before the end of 2026.",
+   "status": "Pending in the Chamber of Deputies. Urgency approved on 16 December 2026; not voted on 16 or 21 December.",
    "see_also": [
     115
    ],
    "source_url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/157233",
    "coverage_url": "https://timesbrasil.com.br/economia/governo-quer-aprovar-regras-para-ia-e-big-techs-ainda-em-2026/",
    "added": "2026-11-29",
-   "revised": null,
+   "revised": "2026-12-27",
    "copy": {
     "url": "https://docs.sureshgehlot.com/tal-109.pdf",
     "pages": 35,
