@@ -48,6 +48,36 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400..600;1,8..60,400&display=swap" rel="stylesheet">
+<style id="type">
+/* The type of the whole site, in one place. type.js puts this block at the top of every page, and every page takes its
+   sizes from it, so a change here changes the book, not a chapter. Sizes are in rem; the comments give them in px. */
+:root {
+  --t-name:2.25rem;      /* 36  Suresh Gehlot, on the homepage */
+  --t-title:2.25rem;     /* 36  page titles */
+  --t-section:1.3125rem; /* 21  section headings, months */
+  --t-entry:1.1875rem;   /* 19  entry titles */
+  --t-intro:1.125rem;    /* 18  the opening lines of a page */
+  --t-read:1.0625rem;    /* 17  anything read at length; form fields */
+  --t-second:0.9375rem;  /* 15  credits, sources, navigation */
+  --t-small:0.875rem;    /* 14  dates and captions, nothing smaller */
+  --l-title:1.08; --l-head:1.25; --l-intro:1.5; --l-read:1.55; --l-second:1.45; --l-small:1.4;
+  --k-title:-0.02em; --k-head:-0.008em;
+  --measure:36rem;       /* about 70 characters of reading text */
+  --page:68rem;          /* every page is the same width, so titles start at the same place */
+}
+@media (min-width:48rem) {
+  :root {
+    --t-name:2.75rem;    /* 44 */
+    --t-title:2.5rem;    /* 40 */
+    --t-section:1.375rem;/* 22 */
+    --t-entry:1.25rem;   /* 20 */
+    --t-intro:1.1875rem; /* 19 */
+  }
+}
+@media print {
+  :root { --t-name:22pt; --t-title:20pt; --t-section:13pt; --t-entry:12pt; --t-intro:11.5pt; --t-read:10.5pt; --t-second:9pt; --t-small:8.5pt; }
+}
+</style>
 <style>
   :root {
     --paper:#ffffff; --ink:#161616; --muted:#72706b; --rule:#e4e2dc; --line:#b4b0a7;
@@ -63,27 +93,26 @@
   html { -webkit-text-size-adjust:100%; overflow-x:clip; }
   body {
     margin:0; background:var(--paper); color:var(--ink);
-    font-family:var(--serif); font-size:1.0625rem; line-height:1.55;
+    font-family:var(--serif); 
     font-optical-sizing:auto; text-rendering:optimizeLegibility; -webkit-font-smoothing:antialiased;
   }
   .vh { position:absolute; width:1px; height:1px; margin:-1px; padding:0; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; border:0; }
   main { max-width:36rem; margin:0 auto; padding:3.5rem 1.5rem 3.5rem; }
-  h1 { font-weight:600; font-size:1.875rem; line-height:1.2; margin:0; }
+  h1 { font-weight:600; margin:0; }
   p { margin:0 0 0.9rem; text-wrap:pretty; }
   /* The opening lines are the introduction, so they are set a size larger than the list. */
-  .bio { font-size:1.1875rem; line-height:1.5; }
   /* No rules between sections: the only line on the page is the one the puppet walks on. */
-  h2 { font-weight:400; font-style:italic; font-size:1.25rem; line-height:1.3; margin:3.25rem 0 1.35rem; }
+  h2 { font-weight:400; font-style:italic; margin:3.25rem 0 1.35rem; }
   ul { list-style:none; margin:0; padding:0; display:flex; flex-direction:column; gap:2.1rem; }
 
   .works > li { position:relative; }
   .row { display:grid; grid-template-columns:minmax(0,1fr) auto; column-gap:1rem; align-items:baseline; }
-  .tt { display:block; font-weight:600; font-size:1.0625rem; line-height:1.3; text-wrap:balance; }
+  .tt { display:block; font-weight:600; text-wrap:balance; }
   .tt a { text-decoration-color:transparent; }
   .tt a:hover, .tt a:focus-visible { text-decoration-color:var(--ink); }
-  .yr { color:var(--muted); font-size:0.9rem; white-space:nowrap; font-variant-numeric:tabular-nums; }
+  .yr { color:var(--muted); white-space:nowrap; font-variant-numeric:tabular-nums; }
   .hook { display:block; margin-top:0.25rem; text-wrap:pretty; }
-  .where { display:block; margin-top:0.45rem; font-size:0.875rem; line-height:1.45; color:var(--muted); text-wrap:pretty; }
+  .where { display:block; margin-top:0.45rem; color:var(--muted); text-wrap:pretty; }
   .where a { color:inherit; }
 
 
@@ -93,7 +122,7 @@
   ul.else { display:grid; grid-template-columns:repeat(3,auto); justify-content:space-between; align-items:end; gap:1.6rem 1rem; }
   ul.else li { position:relative; }
   ul.else a { display:flex; flex-direction:column; align-items:center; justify-content:flex-end; min-width:44px; min-height:44px; text-decoration:none; }
-  ul.else a::after { content:attr(data-short); display:block; margin-top:7px; font-size:0.875rem; font-style:italic; line-height:1.2; color:var(--muted); white-space:nowrap; transition:color .2s; }
+  ul.else a::after { content:attr(data-short); display:block; margin-top:7px; font-style:italic; color:var(--muted); white-space:nowrap; transition:color .2s; }
   ul.else a:hover::after, ul.else a:focus-visible::after { color:var(--ink); }
   .pic { display:block; height:44px; background:var(--ink); opacity:.82; zoom:1.3; transition:opacity .2s;
     -webkit-mask-size:contain; mask-size:contain; -webkit-mask-repeat:no-repeat; mask-repeat:no-repeat; -webkit-mask-position:bottom center; mask-position:bottom center; }
@@ -111,7 +140,7 @@
   #pupwrap { position:absolute; left:0; right:0; bottom:0; height:64px; overflow:hidden; pointer-events:none; }
   #actor { position:absolute; left:0; bottom:0; width:25px; height:54px; will-change:transform; }
   #pup { display:block; width:25px; height:54px; overflow:visible; color:var(--ink); pointer-events:auto; cursor:pointer; }
-  #date { position:absolute; left:0; bottom:0.75rem; white-space:nowrap; font-style:italic; font-size:0.9rem; line-height:1.45; color:var(--muted); }
+  #date { position:absolute; left:0; bottom:0.75rem; white-space:nowrap; font-style:italic; color:var(--muted); }
   /* Sunday ride: the high-wheeler he arrives on. Drawn at the scale that makes him look the right size on it. */
   #bike { position:absolute; left:0; bottom:-3.9px; width:77.8px; height:52.9px; overflow:visible; color:var(--ink); display:none; will-change:transform; }
   #bike .bk { fill:none; stroke:currentColor; stroke-width:0.65; stroke-linecap:round; }
@@ -126,13 +155,9 @@
   a:focus-visible, .mk:focus-visible, #slip button:focus-visible { outline:2px solid var(--ink); outline-offset:3px; border-radius:2px; }
   @media (min-width:40rem) { ul.else { grid-template-columns:repeat(6,auto); } }
   @media (min-width:48rem) {
-    body { font-size:1.125rem; }
     main { padding-top:4.5rem; padding-bottom:5rem; }
-    h1 { font-size:2.125rem; }
-    .bio { font-size:1.3125rem; }
-    h2 { margin-top:4rem; margin-bottom:1.6rem; font-size:1.375rem; }
+    h2 { margin-top:4rem; margin-bottom:1.6rem; }
     .works { gap:2.5rem; }
-    .tt { font-size:1.25rem; }
   }
   /* With room to spare, the dates hang in the margin, the way an Act carries its marginal notes. */
   @media (min-width:54rem) {
@@ -146,15 +171,13 @@
 <style>
   /* Composition. An illustrated contents page: years in the margin, a small drawing at the end of every line, close
      enough together that most of the list is seen at once. Rank comes from position and contrast more than size. */
-  body { font-size:1rem; }
   main { padding-top:1.5rem; padding-bottom:2.2rem; }
-  h1 { font-weight:400; font-size:2.125rem; line-height:1; letter-spacing:-0.022em; }
-  h2 { font-style:normal; font-size:1.25rem; line-height:1.2; letter-spacing:-0.008em; margin:1.7rem 0 0.8rem; }
-  .bio { font-size:1.125rem; line-height:1.45; }
+  h1 { font-weight:400; }
+  h2 { font-style:normal; margin:1.7rem 0 0.8rem; }
   .bio + .bio { margin-top:0.45rem; }
-  .tt { font-weight:400; font-size:1.25rem; line-height:1.25; letter-spacing:-0.008em; }
-  .hook { margin-top:0.05rem; font-size:1.0625rem; line-height:1.42; }
-  .where { margin-top:0.1rem; line-height:1.4; }
+  .tt { font-weight:400; }
+  .hook { margin-top:0.05rem; }
+  .where { margin-top:0.1rem; }
   .works { gap:1.05rem; }
   /* Phones: the name takes the full line and the puppet gets a stage of his own under it, taller on Sundays for the bicycle. */
   @media (max-width:47.99rem) {
@@ -166,14 +189,13 @@
   }
   @media (min-width:48rem) {
     main { max-width:62rem; padding:2.2rem 2rem 2rem; }
-    h1 { font-size:2.75rem; margin-left:-0.03em; }
+    h1 { margin-left:-0.03em; }
     header { padding-bottom:0.6rem; margin-bottom:1.1rem; }
     #date { bottom:0.6rem; }
-    .bio { font-size:1.1875rem; }
     .open, .works > li { display:grid; column-gap:1.5rem; }
     .open > .say, .works > li > .say { grid-column:2; grid-row:1; }
     .works > li > .say { align-self:start; }
-    h2 { margin:1.5rem 0 0.8rem 5.5rem; font-size:1.375rem; }
+    h2 { margin:1.5rem 0 0.8rem 5.5rem; }
     .row { display:block; }
     .yr { position:absolute; right:auto; left:0; top:0.22rem; }
     .yr.same { opacity:0; }
@@ -186,18 +208,18 @@
   }
   /* With the width of a laptop, each work is one line of a table: year, title, what it is, drawing. */
   @media (min-width:64rem) {
-    main { max-width:68rem; padding-top:1.7rem; }
+    main { max-width:var(--page); padding-top:1.7rem; }
     .sun main { padding-top:2.4rem; }  /* on Sundays he rides in on the bicycle and needs the headroom */
     .open .bio { max-width:45rem; }
-    .works > li > .say { display:grid; grid-template-columns:14rem minmax(0,1fr); column-gap:1.75rem; align-self:start; }
+    .works > li > .say { display:grid; grid-template-columns:13.25rem minmax(0,1fr); column-gap:1.75rem; align-self:start; }
     .works .row { grid-column:1; grid-row:1 / span 3; }
     .works .hook, .works .where { grid-column:2; }
     .works .hook { margin-top:0.08rem; }
     .works { gap:1rem; }
     /* Elsewhere: the heading sits at the start of its own row of engravings */
-    .elsewrap { display:grid; grid-template-columns:14rem minmax(0,34rem); column-gap:1.75rem; align-items:center; margin-top:2rem; }
+    .elsewrap { display:grid; grid-template-columns:13.25rem minmax(0,34rem); column-gap:1.75rem; align-items:center; margin-top:2rem; }
     .elsewrap h2 { margin:0; }
-    main .teaw { margin:1.4rem 0 0 21.25rem; }
+    main .teaw { margin:1.4rem 0 0 20.5rem; }
   }
   /* Nyaya Tools and Underwrite, each a small round seal in front of the people it is for. Logo and word never part. */
   a.sl { white-space:nowrap; }
@@ -269,10 +291,23 @@
   ul.else .pic { transform-origin:50% 100%; }
   @media (hover:hover) { ul.else a:hover .pic { transform:scale(1.3); } }
   ul.else a:focus-visible .pic { transform:scale(1.3); }
-  .colophon { position:relative; z-index:1; pointer-events:none; margin:1.2rem 0 0; font-size:0.875rem; line-height:1.4; }
+  .colophon { position:relative; z-index:1; pointer-events:none; margin:1.2rem 0 0; }
   .colophon a { pointer-events:auto; color:var(--muted); display:inline-block; padding:0.5rem 0; }
   .colophon a:hover { color:var(--ink); }
   @media (min-width:48rem) { .colophon { margin:-2.4rem 0 0; text-align:right; } }
+  /* Type. Every size on the page is set here, from the shared scale in type.css. */
+  body { font-size:var(--t-read); line-height:var(--l-read); }
+  h1 { font-size:var(--t-name); line-height:1; letter-spacing:-0.022em; }
+  h2 { font-size:var(--t-section); line-height:var(--l-head); letter-spacing:var(--k-head); }
+  .bio { font-size:var(--t-intro); line-height:var(--l-intro); }
+  .tt { font-size:var(--t-entry); line-height:var(--l-head); letter-spacing:var(--k-head); }
+  .hook { font-size:var(--t-read); line-height:1.5; }
+  .where { font-size:var(--t-second); line-height:var(--l-second); }
+  .yr, #date { font-size:var(--t-small); line-height:var(--l-small); }
+  ul.else a::after { font-size:var(--t-small); line-height:1.2; }
+  .colophon { font-size:var(--t-second); line-height:var(--l-second); }
+  @media (min-width:48rem) { .yr { top:0.32rem; } }
+  @media (min-width:64rem) { .hook { max-width:37.2rem; } }
 </style>
 <script>document.documentElement.classList.add('io');if(new Date().getDay()===0||location.hash==='#sunday')document.documentElement.classList.add('sun')</script>
 </head>
@@ -510,10 +545,10 @@ try{
   #tea .steam { position:absolute; width:14.5px; height:22px; left:calc(44.81% - 7.25px); bottom:calc(18.40% + 1px); overflow:visible; }
   #tea .steam path { fill:none; stroke:var(--muted); stroke-width:1.2; stroke-linecap:round; opacity:.75; transition:opacity .6s; }
   #tea.empty .steam path { opacity:0; }
-  #tea::after { content:attr(data-label); position:absolute; left:calc(100% + 1.5rem); bottom:0; width:min(16.5rem, calc(100vw - 132px - 4.5rem)); font-size:1rem; font-style:italic; line-height:1.4; text-wrap:balance; color:var(--muted); transition:color .2s; }
+  #tea::after { content:attr(data-label); position:absolute; left:calc(100% + 1.5rem); bottom:0; width:min(16.5rem, calc(100vw - 132px - 4.5rem)); font-size:var(--t-read); font-style:italic; line-height:1.4; text-wrap:balance; color:var(--muted); transition:color .2s; }
   #tea:hover::after, #tea:focus-visible::after { color:var(--ink); }
   #tea:focus-visible { outline:2px solid var(--ink); outline-offset:6px; }
-  @media (min-width:48rem) { .teaw { margin-top:5rem; } #tea { width:168px; height:97px; } #tea .steam { width:18.5px; height:28px; left:calc(44.81% - 9.25px); } #tea::after { font-size:1.0625rem; } }
+  @media (min-width:48rem) { .teaw { margin-top:5rem; } #tea { width:168px; height:97px; } #tea .steam { width:18.5px; height:28px; left:calc(44.81% - 9.25px); } }
 </style>
 <script>{
 const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;

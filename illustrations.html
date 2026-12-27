@@ -9,28 +9,58 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400..600;1,8..60,400&display=swap" rel="stylesheet">
+<style id="type">
+/* The type of the whole site, in one place. type.js puts this block at the top of every page, and every page takes its
+   sizes from it, so a change here changes the book, not a chapter. Sizes are in rem; the comments give them in px. */
+:root {
+  --t-name:2.25rem;      /* 36  Suresh Gehlot, on the homepage */
+  --t-title:2.25rem;     /* 36  page titles */
+  --t-section:1.3125rem; /* 21  section headings, months */
+  --t-entry:1.1875rem;   /* 19  entry titles */
+  --t-intro:1.125rem;    /* 18  the opening lines of a page */
+  --t-read:1.0625rem;    /* 17  anything read at length; form fields */
+  --t-second:0.9375rem;  /* 15  credits, sources, navigation */
+  --t-small:0.875rem;    /* 14  dates and captions, nothing smaller */
+  --l-title:1.08; --l-head:1.25; --l-intro:1.5; --l-read:1.55; --l-second:1.45; --l-small:1.4;
+  --k-title:-0.02em; --k-head:-0.008em;
+  --measure:36rem;       /* about 70 characters of reading text */
+  --page:68rem;          /* every page is the same width, so titles start at the same place */
+}
+@media (min-width:48rem) {
+  :root {
+    --t-name:2.75rem;    /* 44 */
+    --t-title:2.5rem;    /* 40 */
+    --t-section:1.375rem;/* 22 */
+    --t-entry:1.25rem;   /* 20 */
+    --t-intro:1.1875rem; /* 19 */
+  }
+}
+@media print {
+  :root { --t-name:22pt; --t-title:20pt; --t-section:13pt; --t-entry:12pt; --t-intro:11.5pt; --t-read:10.5pt; --t-second:9pt; --t-small:8.5pt; }
+}
+</style>
 <style>
   :root { --paper:#ffffff; --ink:#161616; --muted:#72706b; --line:#b9b5aa; color-scheme:light; }
   @media (prefers-color-scheme:dark) { :root:not([data-theme="light"]) { --paper:#121212; --ink:#e9e7e2; --muted:#96938b; --line:#5c5a55; color-scheme:dark; } }
   :root[data-theme="dark"] { --paper:#121212; --ink:#e9e7e2; --muted:#96938b; --line:#5c5a55; color-scheme:dark; }
   * { box-sizing:border-box; }
-  body { margin:0; background:var(--paper); color:var(--ink); font-family:"Source Serif 4", "Iowan Old Style", Charter, Georgia, serif; font-size:1rem; line-height:1.45; font-optical-sizing:auto; -webkit-font-smoothing:antialiased; }
-  main { max-width:62rem; margin:0 auto; padding:1.4rem 1.5rem 2.2rem; }
+  body { margin:0; background:var(--paper); color:var(--ink); font-family:"Source Serif 4", "Iowan Old Style", Charter, Georgia, serif; font-size:var(--t-read); line-height:var(--l-read); font-optical-sizing:auto; -webkit-font-smoothing:antialiased; }
+  main { max-width:var(--page); margin:0 auto; padding:1.4rem 1.5rem 2.2rem; }
   a { color:inherit; text-decoration:underline; text-decoration-color:var(--line); text-decoration-thickness:1px; text-underline-offset:0.22em; }
   a:hover { text-decoration-color:currentColor; }
   a:focus-visible { outline:2px solid var(--ink); outline-offset:3px; border-radius:2px; }
-  .home { font-size:0.95rem; color:var(--muted); }
-  h1 { font-weight:400; font-size:2.25rem; line-height:1.08; letter-spacing:-0.02em; margin:0.9rem 0 0.4rem; }
-  .lede { font-size:1.125rem; margin:0; }
+  .home { font-size:var(--t-second); line-height:var(--l-second); color:var(--muted); }
+  h1 { font-weight:400; font-size:var(--t-title); line-height:var(--l-title); letter-spacing:var(--k-title); margin:0.9rem 0 0.4rem; }
+  .lede { font-size:var(--t-intro); line-height:var(--l-intro); margin:0; }
   ul { list-style:none; margin:1.4rem 0 0; padding:0; }
   li { display:grid; grid-template-columns:6.75rem minmax(0,1fr); column-gap:1.1rem; align-items:center; padding:0.7rem 0; }
   .p { display:grid; place-items:center; }
   .cut { display:block; width:var(--w); max-width:100%; height:auto; }
   :root[data-theme="dark"] .cut { filter:invert(.91); }
   @media (prefers-color-scheme:dark) { :root:not([data-theme="light"]) .cut { filter:invert(.91); } }
-  .n { font-weight:400; font-size:1.1875rem; line-height:1.3; letter-spacing:-0.006em; margin:0; }
-  .t { margin:0; font-size:1rem; line-height:1.4; }
-  .c, .w { display:block; margin:0; font-size:0.95rem; line-height:1.4; color:var(--muted); }
+  .n { font-weight:400; font-size:var(--t-entry); line-height:var(--l-head); letter-spacing:var(--k-head); margin:0; }
+  .t { margin:0; font-size:var(--t-read); line-height:1.45; }
+  .c, .w { display:block; margin:0; font-size:var(--t-second); line-height:var(--l-second); color:var(--muted); }
   /* The entry named in the address is the one that is open: it shows the print as it is in the book, paper and caption and
      all. A drawing on the homepage leads straight to its own entry, and the Back button leads out again. No script. */
   figure { display:none; margin:0.7rem 0 0.4rem; }
@@ -46,11 +76,12 @@
   @media (prefers-color-scheme:dark) { :root:not([data-theme="light"]) figure img { filter:brightness(.88); } }
   @media print { figure { display:block; } .see { display:none; } }
   .c { overflow-wrap:break-word; }
+  .b { max-width:var(--measure); }
   .w { grid-column:2; }
-  .note { max-width:44rem; margin:1.6rem 0 0; font-size:0.95rem; color:var(--muted); }
+  .note { max-width:var(--measure); margin:1.6rem 0 0; font-size:var(--t-second); line-height:1.5; color:var(--muted); }
   @media (min-width:48rem) {
     main { padding:1.5rem 2rem 2.2rem; }
-    h1 { font-size:2.5rem; margin:0.3rem 0 0.25rem -0.03em; }
+    h1 { margin:0.3rem 0 0.25rem -0.03em; }
     li { grid-template-columns:7rem minmax(0,1fr) 11rem; column-gap:2rem; }
     .w { grid-column:3; }
     .note { margin-left:9rem; }
