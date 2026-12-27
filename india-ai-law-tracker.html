@@ -58,17 +58,19 @@
   .subbox { display:block; width:100%; max-width:30rem; height:320px; margin:0 0 1.6rem; border:1px solid #e4e2dc; border-radius:6px; background:#fff; }
   @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .subbox { filter:invert(0.93) hue-rotate(180deg); } }
   :root[data-theme="dark"] .subbox { filter:invert(0.93) hue-rotate(180deg); }
-  .pick { grid-column:1 / -1; justify-self:end; position:sticky; top:0.6rem; z-index:6; display:flex; align-items:center; gap:0.75rem; margin:-1.4rem 0 1.4rem; padding:0.3rem 0.95rem 0.3rem 1.05rem; border-radius:999px; background:var(--paper); background:color-mix(in srgb, var(--paper) 84%, transparent); -webkit-backdrop-filter:blur(10px); backdrop-filter:blur(10px); box-shadow:0 0 0 1px var(--rule), 0 2px 10px -4px rgba(0,0,0,0.25); font-family:var(--mono); font-size:0.72rem; letter-spacing:0.08em; text-transform:uppercase; }
-  .pick .lv { color:var(--ink); min-width:3.1rem; text-align:right; }
-  .sl { --p:1; position:relative; width:5rem; height:1.7rem; flex:none; }
-  .sl::before, .sl .fl { content:""; position:absolute; left:0.45rem; top:50%; height:1px; margin-top:-0.5px; width:calc(100% - 0.9rem); background:var(--muted); opacity:0.45; }
+  .pick { grid-column:1 / -1; justify-self:end; position:sticky; top:0.6rem; z-index:6; display:flex; align-items:center; gap:0.75rem; margin:-1.4rem 0 1.4rem; padding:0.3rem 0.95rem 0.3rem 1.05rem; border-radius:999px; background:var(--paper); background:color-mix(in srgb, var(--paper) 84%, transparent); -webkit-backdrop-filter:blur(10px); backdrop-filter:blur(10px); box-shadow:0 0 0 1px var(--rule), 0 2px 10px -4px rgba(0,0,0,0.25); font-family:var(--mono); font-size:0.8125rem; letter-spacing:0.02em; }
+  .sl { --p:1; position:relative; width:8.5rem; height:2.5rem; margin:0 0.75rem; flex:none; }
+  .sl::before, .sl .fl { content:""; position:absolute; left:0.45rem; top:0.75rem; height:1px; margin-top:-0.5px; width:calc(100% - 0.9rem); background:var(--muted); opacity:0.45; }
   .sl .fl { opacity:1; background:var(--ink); width:calc((100% - 0.9rem) * var(--p)); transition:width .2s ease; }
-  .sl .tk { position:absolute; top:50%; width:0.36rem; height:0.36rem; margin:-0.18rem 0 0 -0.18rem; border-radius:50%; background:var(--paper); border:1px solid var(--muted); box-sizing:border-box; }
+  .sl .tk { position:absolute; top:0.75rem; width:0.36rem; height:0.36rem; margin:-0.18rem 0 0 -0.18rem; border-radius:50%; background:var(--paper); border:1px solid var(--muted); box-sizing:border-box; }
   .sl .tk:nth-of-type(2) { left:0.45rem; } .sl .tk:nth-of-type(3) { left:50%; } .sl .tk:nth-of-type(4) { left:calc(100% - 0.45rem); }
   .sl[data-l="1"] .tk:nth-of-type(2), .sl[data-l="2"] .tk:nth-of-type(2), .sl[data-l="2"] .tk:nth-of-type(3) { background:var(--ink); border-color:var(--ink); }
-  .sl .kn { position:absolute; top:50%; left:calc(0.45rem + (100% - 0.9rem) * var(--p)); width:0.9rem; height:0.9rem; margin:-0.45rem 0 0 -0.45rem; border-radius:50%; background:var(--ink); box-shadow:0 0 0 3px var(--paper); transition:left .2s ease; }
-  .sl input { position:absolute; left:-0.3rem; top:-0.5rem; width:calc(100% + 0.6rem); height:calc(100% + 1rem); margin:0; opacity:0; cursor:pointer; -webkit-appearance:none; appearance:none; touch-action:pan-y; }
-  .sl:focus-within { outline:2px solid var(--ink); outline-offset:4px; border-radius:99px; }
+  .sl .kn { position:absolute; top:0.75rem; left:calc(0.45rem + (100% - 0.9rem) * var(--p)); width:0.9rem; height:0.9rem; margin:-0.45rem 0 0 -0.45rem; border-radius:50%; background:var(--ink); box-shadow:0 0 0 3px var(--paper); transition:left .2s ease; }
+  .sl .nm { position:absolute; top:1.2rem; line-height:1.3; transform:translateX(-50%); color:var(--muted); }
+  .sl .nm:nth-of-type(1) { left:0.45rem; } .sl .nm:nth-of-type(2) { left:50%; } .sl .nm:nth-of-type(3) { left:calc(100% - 0.45rem); }
+  .sl[data-l="0"] .nm:nth-of-type(1), .sl[data-l="1"] .nm:nth-of-type(2), .sl[data-l="2"] .nm:nth-of-type(3) { color:var(--ink); }
+  .sl input { position:absolute; left:-0.75rem; top:-0.3rem; width:calc(100% + 1.5rem); height:calc(100% + 0.6rem); margin:0; opacity:0; cursor:pointer; -webkit-appearance:none; appearance:none; touch-action:pan-y; }
+  .pick:has(#lvr:focus-visible) { outline:2px solid var(--ink); outline-offset:3px; }
   .pick .ind { font:inherit; letter-spacing:inherit; text-transform:inherit; color:var(--muted); background:none; border:0; border-left:1px solid var(--rule); padding:0.2rem 0 0.2rem 0.75rem; cursor:pointer; display:flex; align-items:center; gap:0.4rem; -webkit-tap-highlight-color:transparent; }
   .pick .ind::before { content:""; width:0.45rem; height:0.45rem; border-radius:50%; border:1px solid var(--muted); box-sizing:border-box; }
   .pick .ind:hover { color:var(--ink); }
@@ -85,7 +87,7 @@
   .wrap.kx .e:not(.f) h3 a { text-decoration-color:transparent; }
   .wrap.ix .mo + .mo { margin-top:0.6rem; }
   @media (prefers-reduced-motion:reduce) { .sl .fl, .sl .kn { transition:none; } }
-  .rail { position:sticky; top:5rem; align-self:start; display:flex; flex-direction:column; gap:0.85rem; font-family:var(--mono); font-size:0.8rem; letter-spacing:0.08em; }
+  .rail { position:sticky; top:5rem; align-self:start; display:flex; flex-direction:column; gap:0.85rem; font-family:var(--mono); font-size:0.8125rem; letter-spacing:0.08em; }
   .rail a { color:var(--muted); text-decoration:none; display:flex; align-items:center; gap:0.6rem; }
   .rail a::before { content:""; width:0.9rem; height:1px; background:var(--rule); transition:width .2s; }
   .rail a:hover, .rail a.on { color:var(--ink); }
@@ -98,14 +100,14 @@
   #rdp:focus-visible { outline:2px solid var(--ink); outline-offset:-2px; }
   .mo { scroll-margin-top:1.5rem; }
   .mo[hidden], .e[hidden] { display:none; }
-  .mo h2 { position:sticky; top:0; z-index:2; background:var(--paper); display:flex; align-items:center; gap:0.9rem; font-family:var(--mono); font-weight:400; font-size:0.8rem; letter-spacing:0.04em; margin:0; padding:0.85rem 0; }
+  .mo h2 { position:sticky; top:0; z-index:2; background:var(--paper); display:flex; align-items:center; gap:0.9rem; font-family:var(--mono); font-weight:400; font-size:0.8125rem; letter-spacing:0.04em; margin:0; padding:0.85rem 0; }
   .mo + .mo { margin-top:1.4rem; }
   .mo h2 .sq { width:0.7rem; height:0.7rem; background:var(--ink); flex:none; margin-left:0.02rem; }
   .tl { border-left:1px solid var(--rule); margin-left:0.35rem; padding-bottom:0.6rem; }
   .e { position:relative; display:grid; grid-template-columns:5.2rem minmax(0,1fr); column-gap:1.4rem; padding:1.1rem 0 1.3rem 1.5rem; scroll-margin-top:3.5rem; }
   .e::before { content:""; position:absolute; left:-0.34rem; top:1.5rem; width:0.6rem; height:0.6rem; border-radius:50%; background:var(--paper); border:1px solid var(--muted); }
   .e.in::before { background:var(--ink); border-color:var(--ink); }
-  .e .d { font-family:var(--mono); font-size:0.72rem; letter-spacing:0.08em; color:var(--muted); padding:0.42rem 0 1.2rem; white-space:nowrap; text-decoration:none; align-self:start; }
+  .e .d { font-family:var(--mono); font-size:0.8125rem; letter-spacing:0.02em; color:var(--muted); padding:0.32rem 0 1.2rem; white-space:nowrap; text-decoration:none; align-self:start; }
   .e .d:hover { color:var(--ink); text-decoration:underline; }
   .e h3 { font-weight:600; font-size:1.22rem; line-height:1.3; margin:0 0 0.2rem; text-wrap:balance; }
   .e h3 a { text-decoration-color:transparent; }
@@ -118,7 +120,7 @@
   .e.f h3 { font-size:1.75rem; line-height:1.18; letter-spacing:-0.005em; }
   .e.f .s { font-size:1.08rem; }
   .e details { font-size:0.93rem; line-height:1.5; color:var(--muted); max-width:38rem; }
-  .e summary { cursor:pointer; width:max-content; list-style:none; min-height:2.75rem; display:flex; align-items:center; font-family:var(--mono); font-size:0.8rem; letter-spacing:0.02em; }
+  .e summary { cursor:pointer; width:max-content; list-style:none; min-height:2.75rem; display:flex; align-items:center; font-family:var(--mono); font-size:0.8125rem; letter-spacing:0.02em; }
   .e summary::-webkit-details-marker { display:none; }
   .e summary::after { content:"\00a0+"; }
   .e details[open] summary::after { content:"\00a0\2212"; }
@@ -129,10 +131,10 @@
   .doc .dv { display:block; width:100%; padding:0; margin:0; background:#fff; border:1px solid var(--rule); border-radius:3px; cursor:pointer; overflow:hidden; }
   .doc .dv:hover { border-color:var(--muted); }
   .doc img { display:block; width:100%; height:auto; max-height:26rem; object-fit:cover; object-position:top; }
-  .doc figcaption { font-family:var(--mono); font-size:0.8rem; letter-spacing:0.02em; color:var(--muted); margin-top:0.5rem; line-height:1.5; }
+  .doc figcaption { font-family:var(--mono); font-size:0.8125rem; letter-spacing:0.02em; color:var(--muted); margin-top:0.5rem; line-height:1.5; }
   #rd { position:fixed; inset:0; z-index:20; background:var(--paper); display:flex; flex-direction:column; }
   #rd[hidden] { display:none; }
-  #rd .bar { display:flex; align-items:center; gap:1rem; padding:0.7rem 1rem; border-bottom:1px solid var(--rule); font-family:var(--mono); font-size:0.8rem; letter-spacing:0.02em; color:var(--muted); }
+  #rd .bar { display:flex; align-items:center; gap:1rem; padding:0.7rem 1rem; border-bottom:1px solid var(--rule); font-family:var(--mono); font-size:0.8125rem; letter-spacing:0.02em; color:var(--muted); }
   #rd .bar .ti { flex:1; min-width:0; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; font-family:var(--serif); font-size:0.95rem; letter-spacing:0; text-transform:none; color:var(--ink); }
   #rd .bar a { color:var(--muted); white-space:nowrap; }
   #rd .bar button { font:inherit; letter-spacing:inherit; text-transform:inherit; color:var(--ink); background:none; border:1px solid var(--rule); border-radius:99px; padding:0.25rem 0.8rem; cursor:pointer; }
@@ -193,6 +195,91 @@
     a { text-decoration:none; }
   }
   @media (prefers-reduced-motion: reduce) { html.ready { scroll-behavior:auto; } .rail a::before { transition:none; } }
+  /* Composition. A cause list: date, matter, and the document itself at the end of the line, so the page reads across. */
+  .top h1 { font-weight:400; font-size:2.25rem; line-height:1.05; letter-spacing:-0.02em; margin:0.5rem 0 0; }
+  .q select { flex:none; font:inherit; font-size:1rem; color:var(--ink); background:transparent; border:0; border-bottom:1px solid var(--muted); border-radius:0; min-height:2.75rem; padding:0.55rem 1.4rem 0.55rem 0; -webkit-appearance:none; appearance:none; cursor:pointer; background:linear-gradient(45deg,transparent 50%,currentColor 50%) right 0.42rem center/0.32rem 0.32rem no-repeat, linear-gradient(-45deg,transparent 50%,currentColor 50%) right 0.1rem center/0.32rem 0.32rem no-repeat; }
+  .q select option { background:var(--paper); color:var(--ink); }
+  .q select:focus-visible { outline:2px solid var(--ink); outline-offset:3px; }
+  .e.f h3 { font-weight:400; letter-spacing:-0.014em; }
+  .q select { order:1; } #qn, #qx { order:2; }
+  @media (max-width:52rem) { .q { flex-wrap:wrap; gap:0 1rem; margin-bottom:0.8rem; } .q input { flex:1 1 9rem; } .q select { width:8.5rem; } #qn:not(:empty) { flex-basis:auto; padding-top:0.4rem; } .rail { margin-bottom:0.4rem; } .top { margin-bottom:0.8rem; } .e h3, .e p { overflow-wrap:anywhere; } }
+  /* An entry is a row: when and what kind on the left, the matter in the middle, its document on the right. */
+  .doc { position:relative; }
+  .doc .dv::after { content:""; position:absolute; inset:0; }
+  @media screen {
+    .e .b { display:contents; }
+    .e .b > * { grid-column:2; }
+    .e .k { grid-column:1; }
+  }
+  @media screen and (max-width:52rem) {
+    .wrap { padding-top:1.7rem; }
+    .top h1 { margin-top:0.2rem; }
+    .dek { margin-top:0.25rem; line-height:1.4; }
+    .sub { margin-top:0.15rem; line-height:1.4; }
+    .rail a { padding:0.55rem 0; }
+    .mo h2 { padding:0.6rem 0; }
+    .e { grid-template-columns:auto minmax(0,1fr); column-gap:0.9rem; padding-top:0.55rem; padding-bottom:0.2rem; }
+    .e::before { top:1.02rem; }
+    .e .d { grid-column:1; grid-row:1; margin-bottom:-0.6rem; }
+    .e .k { grid-column:2; grid-row:1; margin:0; align-self:center; font-size:0.875rem; line-height:1.3; }
+    .e .b > *:not(.k) { grid-column:1 / -1; }
+    .e h3 { line-height:1.25; margin-bottom:0.15rem; }
+    .e .s, .e.f .s { font-size:1rem; line-height:1.45; margin-bottom:0.3rem; }
+    .e.f .s { font-size:1.08rem; }
+    .e.f { padding-top:0.7rem; padding-bottom:0.3rem; }
+    .e.f h3 { font-size:1.3125rem; line-height:1.2; }
+    /* the document becomes a small page with its label beside it; the whole strip opens it */
+    .doc { display:flex; align-items:center; gap:0.8rem; max-width:none; margin:0.2rem 0 0; }
+    .doc .dv { flex:none; width:3.5rem; }
+    .doc img { height:4rem; max-height:none; }
+    .doc figcaption { margin:0; }
+    .e summary { min-height:2.75rem; }
+    .wrap.ix .e h3, .wrap.kx .e:not(.f) h3 { grid-column:2; }
+    .wrap.ix .e .d, .wrap.kx .e:not(.f) .d { margin-bottom:0; }
+  }
+  @media screen and (min-width:52.01rem) {
+    .wrap { max-width:72rem; grid-template-columns:4.25rem minmax(0,1fr); column-gap:1.75rem; padding-top:1.4rem; }
+    .top h1 { font-size:2.5rem; margin:0.1rem 0 0 -0.03em; }
+    .top { margin-bottom:1.2rem; row-gap:0.2rem; }
+    .dek { font-size:1.0625rem; margin-top:0.15rem; max-width:none; }
+    .sub { margin-top:0; }
+    .rail { gap:0.45rem; }
+    .pick { margin-top:-2.6rem; margin-bottom:0.5rem; }
+    #qn, #qx { order:0; }
+    .q { margin-bottom:0.3rem; gap:1.5rem; }
+    .q input, .q select { min-height:2.25rem; padding-top:0.3rem; padding-bottom:0.3rem; }
+    .q select { width:9.5rem; }
+    .mo h2 { padding:0.5rem 0; }
+    .mo + .mo { margin-top:0.4rem; }
+    .e { grid-template-columns:5.6rem minmax(0,1fr) 7.1rem; grid-template-rows:auto auto auto 1fr; column-gap:1.5rem; padding:0.55rem 0 0.35rem 1.2rem; }
+    .e::before { top:0.88rem; }
+    .e .d { grid-column:1; grid-row:1; padding:0.2rem 0 0; }
+    .e .k { grid-row:1 / span 3; align-self:start; margin:1.6rem 0 0; font-size:0.875rem; line-height:1.3; }
+    .e h3 { font-size:1.125rem; line-height:1.3; margin:0 0 0.1rem; max-width:44rem; text-wrap:pretty; }
+    .e .s, .e.f .s { font-size:1rem; line-height:1.45; margin:0; max-width:44rem; }
+    .e details { max-width:44rem; }
+    .e summary { min-height:1.6rem; }
+    .e .b > .doc { grid-column:3; grid-row:1 / span 4; margin:0.2rem 0 0.3rem; width:100%; }
+    .e:has(.doc ~ .doc) { grid-template-columns:5.6rem minmax(0,1fr) 7.1rem 7.1rem; }
+    .e .b > .doc ~ .doc { grid-column:4; }
+    .doc img { max-height:4.9rem; }
+    .doc figcaption { margin-top:0.2rem; line-height:1.3; }
+    .doc .dv { transition:transform .18s ease, box-shadow .18s ease; }
+    .doc:hover .dv { box-shadow:0 6px 12px -8px rgba(0,0,0,.45); border-color:var(--muted); }
+    .e.f { padding-top:0.75rem; padding-bottom:0.55rem; }
+    .e.f h3 { font-size:1.375rem; line-height:1.22; }
+    .e.f .doc img { max-height:6.2rem; }
+    .e.f::before { top:1.12rem; }
+    .e.f .d { padding-top:0.28rem; }
+    .e.f .k { margin-top:1.75rem; }
+    .wrap.ix .e, .wrap.kx .e:not(.f) { padding-top:0.08rem; padding-bottom:0.08rem; }
+    .wrap.ix .e::before, .wrap.kx .e:not(.f)::before { top:0.48rem; }
+    .wrap.ix .e h3, .wrap.kx .e:not(.f) h3 { grid-column:2 / -1; max-width:none; font-size:1rem; line-height:1.45; }
+    .wrap.ix .e.f h3 { margin:0; font-weight:600; letter-spacing:0; }
+    .wrap.ix .e .d, .wrap.kx .e:not(.f) .d { padding-top:0.18rem; }
+  }
+  @media screen and (min-width:72.01rem) { .pick { margin-top:-3.5rem; margin-bottom:0.7rem; } }
+  @media (prefers-reduced-motion:reduce) { .doc .dv { transition:none; } }
 </style>
 </head>
 <body>
@@ -204,13 +291,13 @@
     <p class="sub"><a href="#subscribe">Regulatory updates, for as long as humans are still writing them.</a></p>
   </header>
   <div class="pick" role="group" aria-label="Show">
-    <span class="lv" id="lvn" aria-hidden="true">All</span>
-    <span class="sl" id="sl" data-l="2"><i class="fl"></i><i class="tk"></i><i class="tk"></i><i class="tk"></i><i class="kn"></i><input type="range" id="lvr" min="0" max="2" step="1" value="2" aria-label="How much to show" aria-valuetext="All: every entry in full"></span>
+    <span class="lv" id="lvn" hidden>All</span>
+    <span class="sl" id="sl" data-l="2"><i class="fl"></i><i class="tk"></i><i class="tk"></i><i class="tk"></i><i class="kn"></i><span class="nm" aria-hidden="true">Index</span><span class="nm" aria-hidden="true">Key</span><span class="nm" aria-hidden="true">All</span><input type="range" id="lvr" min="0" max="2" step="1" value="2" aria-label="How much to show" aria-valuetext="All: every entry in full"></span>
     <button type="button" class="ind" id="ind" aria-pressed="false">India</button>
   </div>
   <nav class="rail" aria-label="Jump to year"><a href="#y2026" data-y="2026">2026</a><a href="#y2025" data-y="2025">2025</a><a href="#y2024" data-y="2024">2024</a><a href="#y2023" data-y="2023">2023</a><a href="#y2022" data-y="2022">2022</a><a href="#y2021" data-y="2021">2021</a><a href="#y2020" data-y="2020">2020</a><a href="#y2019" data-y="2019">2019</a><a href="#y2018" data-y="2018">2018</a><a href="#y2017" data-y="2017">2017</a></nav>
   <main>
-    <div class="q"><label for="q" class="vh">Search entries</label><input type="search" id="q" placeholder="Search entries" autocomplete="off" spellcheck="false"><span id="qn" aria-live="polite"></span><button type="button" id="qx" hidden>Clear</button><span class="vh" id="live" aria-live="polite"></span></div>
+    <div class="q"><label for="q" class="vh">Search entries</label><input type="search" id="q" placeholder="Search entries" autocomplete="off" spellcheck="false"><span id="qn" aria-live="polite"></span><button type="button" id="qx" hidden>Clear</button><label for="kd" class="vh">Kind of document</label><select id="kd"><option value="">Every kind</option></select><span class="vh" id="live" aria-live="polite"></span></div>
     <p id="pq"></p>
 <section class="mo" data-y="2026" id="y2026"><h2><span class="sq"></span>December 2026</h2><div class="tl">
 <article class="e" id="e337" data-p="world" data-f="0" data-a="2026-12-27"><a class="d" href="#e337" title="Link to this entry (25 Dec 2026)"><time datetime="2026-12-25">25 Dec</time></a><div class="b"><h3><a href="https://www8.cao.go.jp/cstp/ai/ai_hq/6kai/6kai.html" rel="noopener">Japan’s Prime Minister orders work on an AI Act amendment bill with safety and serious-incident reporting duties</a></h3><p class="k">Policy, Japan</p><p class="s">The Prime Minister instructed Minister Furukawa to speed up work on rules requiring businesses to take safety measures and report serious incidents, for an AI Act amendment bill.</p><figure class="doc"><button class="dv" type="button" data-pdf="https://docs.sureshgehlot.com/tal-337.pdf" data-src="https://www8.cao.go.jp/cstp/ai/ai_hq/6kai/souri_shiji.pdf" data-t="Japan’s Prime Minister orders work on an AI Act amendment bill with safety and serious-incident reporting duties"><img src="https://cdn.jsdelivr.net/gh/gehlotsuresh/site-assets@main/tal-337.jpg" width="761" height="1077" loading="lazy" decoding="async" alt="First page of the document: Japan’s Prime Minister orders work on an AI Act amendment bill with safety and serious-incident reporting duties"></button><figcaption>Read, 1 page</figcaption></figure><details><summary>More</summary><p>The instruction says misuse in cyberattacks and unexpected AI behaviour are serious risks that have already appeared.</p><p><b>Why it matters. </b>Moves Japan’s AI Promotion Act from soft law towards binding duties.</p><p><b>Status. </b>Instruction only; no bill yet. Aimed at the next ordinary Diet session. Draft report comments close 17 January 2027.</p><p><b>See also. </b><a href="#e308">Japan’s AI strategy panel proposes binding safety and incident-reporting duties for high-performance AI services</a>; <a href="#e137">Japan: Diet passes the AI Promotion Act</a></p><p><b>Source. </b><a href="https://www8.cao.go.jp/cstp/ai/ai_hq/6kai/6kai.html" rel="noopener">www8.cao.go.jp</a>; instruction <a href="https://www8.cao.go.jp/cstp/ai/ai_hq/6kai/souri_shiji.pdf" rel="noopener">www8.cao.go.jp</a>; comment call <a href="https://www8.cao.go.jp/cstp/stmain/20261218ai.html" rel="noopener">www8.cao.go.jp</a></p></details></div></article>
@@ -837,7 +924,7 @@
 (function () {
   var all = [].slice.call(document.querySelectorAll('.e')), mos = [].slice.call(document.querySelectorAll('.mo'));
   var sl = document.getElementById('sl'), rng = document.getElementById('lvr'), ib = document.getElementById('ind'), lvn = document.getElementById('lvn'), wrap = document.querySelector('.wrap'), links = [].slice.call(document.querySelectorAll('.rail a'));
-  var lvl = 2, ind = false, LV = ['Index', 'Key', 'All'], LT = ['Index: every headline, one line each', 'Key: key developments in full, the rest as one-line rows', 'All: every entry in full'], q = '', since = '', qi = document.getElementById('q'), qn = document.getElementById('qn'), qx = document.getElementById('qx');
+  var lvl = 2, ind = false, LV = ['Index', 'Key', 'All'], LT = ['Index: every headline, one line each', 'Key: key developments in full, the rest as one-line rows', 'All: every entry in full'], q = '', since = '', kind = '', kd = document.getElementById('kd'), qi = document.getElementById('q'), qn = document.getElementById('qn'), qx = document.getElementById('qx');
   var pq = document.getElementById('pq'), live = document.getElementById('live'), N = all.length;
   // Search. Both the entries and the query are folded the same way: case, accents, punctuation, plurals and
   // British or American spelling. Words of one or two letters match whole words; longer ones match the start of a word.
@@ -944,13 +1031,18 @@
     if (rs.length) CSS.highlights.set('q', new Highlight(rs[0]));
     if (rs.length > 1) { var h = CSS.highlights.get('q'); for (var i = 1; i < rs.length; i++) h.add(rs[i]); }
   }
+  // The kinds are read from the entries ("Case, India"), so a new kind of entry appears here by itself.
+  var KN = {};
+  all.forEach(function (a) { a._k = txt(a.querySelector('.k')).split(',')[0].trim(); if (a._k) KN[a._k] = (KN[a._k] || 0) + 1; });
+  Object.keys(KN).sort(function (x, y) { return KN[y] - KN[x]; }).forEach(function (k) { var o = document.createElement('option'); o.value = k; o.textContent = k + ' (' + KN[k] + ')'; kd.appendChild(o); });
   function apply(push) {
     var terms = parse(q), shown = 0, years = {};
     sl.setAttribute('data-l', lvl); sl.style.setProperty('--p', lvl / 2); sl.title = LT[lvl]; lvn.textContent = LV[lvl]; rng.value = lvl; rng.setAttribute('aria-valuetext', LT[lvl]);
     wrap.classList.toggle('ix', lvl === 0); wrap.classList.toggle('kx', lvl === 1);
-    ib.setAttribute('aria-pressed', String(ind));
+    ib.setAttribute('aria-pressed', String(ind)); kd.value = kind;
     all.forEach(function (a) {
       var ok = !ind || a.dataset.p === 'india';
+      if (ok && kind) ok = a._k === kind;
       if (ok && since) ok = a.dataset.a >= since || (a.dataset.c || '') >= since;
       if (ok && terms.length) ok = terms.every(function (x) { return has(a._t, x); });
       a.hidden = !ok; if (ok) shown++;
@@ -964,10 +1056,11 @@
     mos.forEach(function (m) { var n = m.querySelector('.e:not([hidden])'); m.hidden = !n; if (n) years[m.dataset.y] = 1; });
     links.forEach(function (l) { l.hidden = !years[l.dataset.y]; });
     document.getElementById('empty').hidden = shown > 0;
-    var act = terms.length || ind || since, qt = q.trim(), bits = [];
+    var act = terms.length || ind || since || kind, qt = q.trim(), bits = [];
     qn.textContent = !act ? '' : since ? shown + ' new or revised' : shown + ' of ' + N;
-    qx.hidden = !qt && !since;
+    qx.hidden = !qt && !since && !kind;
     if (ind) bits.push('India only');
+    if (kind) bits.push('kind: ' + kind);
     if (since) bits.push('added or revised since ' + +since.slice(8, 10) + ' ' + MN[+since.slice(5, 7) - 1].replace(/^./, function (c) { return c.toUpperCase(); }) + ' ' + since.slice(0, 4));
     if (qt) bits.push('matching \u201c' + qt.replace(/"/g, '') + '\u201d');
     pq.textContent = act ? 'Showing ' + shown + ' of ' + N + ' entries' + (bits.length ? ', ' + bits.join(', ') : '') + '.' : '';
@@ -976,6 +1069,7 @@
       var p = [];
       if (lvl < 2) p.push('v=' + (lvl ? 'f' : 'index'));
       if (ind) p.push('in=1');
+      if (kind) p.push('kind=' + encodeURIComponent(kind));
       if (since) p.push('since=' + since);
       if (qt) p.push('q=' + encodeURIComponent(qt));
       // An entry link that the filter now hides leaves the address, or opening the address again would clear the search.
@@ -984,7 +1078,7 @@
       try { history.replaceState(history.state, '', location.pathname + (p.length ? '?' + p.join('&') : '') + hs); } catch (e) {}
     }
   }
-  function clear() { q = ''; since = ''; qi.value = ''; apply(true); qi.focus(); }
+  function clear() { q = ''; since = ''; kind = ''; qi.value = ''; apply(true); qi.focus(); }
   // Changing how much is shown keeps the entry you were reading where it was on the screen.
   function keep(fn) {
     var a = null, y = 0;
@@ -994,6 +1088,7 @@
   }
   rng.addEventListener('input', function () { var n = +rng.value; if (n !== lvl) keep(function () { lvl = n; apply(true); }); });
   ib.addEventListener('click', function () { keep(function () { ind = !ind; apply(true); }); });
+  kd.addEventListener('change', function () { keep(function () { kind = kd.value; since = ''; apply(true); }); });
   var tmr;
   qi.addEventListener('input', function () { clearTimeout(tmr); tmr = setTimeout(function () { q = qi.value; if (q.trim()) since = ''; apply(true); }, 120); });
   qx.addEventListener('click', clear);
@@ -1006,7 +1101,7 @@
     up.href = '?since=' + ut.getAttribute('datetime'); up.title = 'What changed in this update';
     up.addEventListener('click', function (ev) {
       if (ev.metaKey || ev.ctrlKey || ev.shiftKey || ev.altKey) return;
-      ev.preventDefault(); q = ''; qi.value = ''; ind = false; since = ut.getAttribute('datetime'); apply(true);
+      ev.preventDefault(); q = ''; qi.value = ''; ind = false; kind = ''; since = ut.getAttribute('datetime'); apply(true);
     });
   }
   try {
@@ -1014,14 +1109,15 @@
     if (sp.get('v') === 'f') lvl = 1; else if (sp.get('v') === 'index') lvl = 0;
     if (sp.get('v') === 'india' || sp.get('in') === '1') ind = true;
     if (/^\d{4}-\d{2}-\d{2}$/.test(sp.get('since') || '')) since = sp.get('since');
+    if (KN[sp.get('kind')]) kind = sp.get('kind');
     if (sp.get('q')) { q = sp.get('q'); qi.value = q; }
-    if (lvl < 2 || ind || q || since) apply(false);
+    if (lvl < 2 || ind || q || since || kind) apply(false);
   } catch (e) {}
   // A linked entry: if a filter hides it, clear the filter, then go to it.
   function goHash() {
     var t = location.hash.length > 1 && document.getElementById(location.hash.slice(1));
     if (!t || !t.closest || !t.closest('main')) return;
-    if (t.hidden || t.closest('.mo[hidden]')) { ind = false; q = ''; since = ''; qi.value = ''; apply(true); }
+    if (t.hidden || t.closest('.mo[hidden]')) { ind = false; q = ''; since = ''; kind = ''; qi.value = ''; apply(true); }
     var r = document.documentElement, sm = r.classList.contains('ready');
     r.classList.remove('ready'); t.scrollIntoView(); if (sm) r.classList.add('ready');
   }
@@ -1140,6 +1236,6 @@
   document.addEventListener('keydown', function (ev) { if (ev.key === 'Escape' && !rd.hidden) closeDoc(); });
 })();
 </script>
-<style>.tw{margin:1rem 0 0.9rem;max-width:24rem}.tw blockquote{margin:0;font-family:var(--mono);font-size:0.8rem;letter-spacing:0.02em}.tw blockquote a{color:var(--muted)}.tw .twitter-tweet-rendered{margin:0!important}.tw iframe{color-scheme:light;border-radius:13px}</style><script>(function(){var t=document.querySelectorAll('figure.tw');if(!t.length||!('IntersectionObserver'in window))return;var done=false;function dark(){var r=document.documentElement.getAttribute('data-theme');return r?r==='dark':window.matchMedia('(prefers-color-scheme: dark)').matches}function go(){if(done)return;done=true;if(dark())for(var i=0;i<t.length;i++)t[i].firstChild.setAttribute('data-theme','dark');var s=document.createElement('script');s.src='https://platform.twitter.com/widgets.js';s.async=true;document.body.appendChild(s)}var o=new IntersectionObserver(function(es){for(var i=0;i<es.length;i++)if(es[i].isIntersecting){o.disconnect();go();break}},{rootMargin:'800px'});for(var i=0;i<t.length;i++)o.observe(t[i])})();</script>
+<style>.tw{margin:1rem 0 0.9rem;max-width:24rem}.tw blockquote{margin:0;font-family:var(--mono);font-size:0.8125rem;letter-spacing:0.02em}.tw blockquote a{color:var(--muted)}.tw .twitter-tweet-rendered{margin:0!important}.tw iframe{color-scheme:light;border-radius:13px}</style><script>(function(){var t=document.querySelectorAll('figure.tw');if(!t.length||!('IntersectionObserver'in window))return;var done=false;function dark(){var r=document.documentElement.getAttribute('data-theme');return r?r==='dark':window.matchMedia('(prefers-color-scheme: dark)').matches}function go(){if(done)return;done=true;if(dark())for(var i=0;i<t.length;i++)t[i].firstChild.setAttribute('data-theme','dark');var s=document.createElement('script');s.src='https://platform.twitter.com/widgets.js';s.async=true;document.body.appendChild(s)}var o=new IntersectionObserver(function(es){for(var i=0;i<es.length;i++)if(es[i].isIntersecting){o.disconnect();go();break}},{rootMargin:'800px'});for(var i=0;i<t.length;i++)o.observe(t[i])})();</script>
 </body>
 </html>
