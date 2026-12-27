@@ -170,15 +170,14 @@
     header { padding-bottom:0.6rem; margin-bottom:1.1rem; }
     #date { bottom:0.6rem; }
     .bio { font-size:1.1875rem; }
-    .open, .works > li { display:grid; grid-template-columns:4rem minmax(0,38rem); column-gap:1.5rem; }
+    .open, .works > li { display:grid; column-gap:1.5rem; }
     .open > .say, .works > li > .say { grid-column:2; grid-row:1; }
     .works > li > .say { align-self:start; }
     h2 { margin:1.5rem 0 0.8rem 5.5rem; font-size:1.375rem; }
-    .works > li { position:relative; }
     .row { display:block; }
     .yr { position:absolute; right:auto; left:0; top:0.22rem; }
     .yr.same { opacity:0; }
-    .works > li:hover .yr.same, .works > li:focus-within .yr.same { opacity:1; }
+    @media (hover:none) { .yr.same { opacity:1; } }
     .works { gap:0.95rem; }
     .elsewrap { margin-left:5.5rem; }
     .elsewrap h2 { margin-left:0; }
@@ -188,7 +187,6 @@
   /* With the width of a laptop, each work is one line of a table: year, title, what it is, drawing. */
   @media (min-width:64rem) {
     main { max-width:68rem; padding-top:1.7rem; }
-    .open, .works > li { grid-template-columns:4rem minmax(0,1fr) 8rem; }
     .open .bio { max-width:45rem; }
     .works > li > .say { display:grid; grid-template-columns:14rem minmax(0,1fr); column-gap:1.75rem; align-self:start; }
     .works .row { grid-column:1; grid-row:1 / span 3; }
@@ -204,38 +202,67 @@
   a.sl { white-space:nowrap; }
   .seal { display:inline-block; box-sizing:border-box; width:1.42em; height:1.42em; margin:-0.3em 0.26em -0.3em 0.04em; vertical-align:-0.02em; padding:0.13em; border:1px solid var(--ink); border-radius:50%; background:var(--paper); color:var(--ink); }
   .seal.dk { background:var(--ink); color:var(--paper); }
-  @media (hover:hover) and (prefers-reduced-motion:no-preference) { .seal { transition:transform .2s cubic-bezier(.3,1.4,.6,1); } a.sl:hover .seal { transform:rotate(-10deg) scale(1.12); } }
-  /* Cuts from old books. Each keeps its own size and weight of ink. They sit in the margin, take no space from the
-     lines, catch no clicks, and only their ink is reversed in the dark. */
-  .cut { display:block; width:var(--w); height:auto; pointer-events:none; user-select:none; }
+  /* Cuts from old books. Each keeps its own size and weight of ink, takes no space from the lines on a laptop, and only
+     its ink is reversed in the dark. Each is a link to its place on the Illustrations page. */
+  .cut { display:block; width:var(--w); height:auto; user-select:none; }
   :root[data-theme="dark"] .cut { filter:invert(.91); }
   @media (prefers-color-scheme:dark) { :root:not([data-theme="light"]) .cut { filter:invert(.91); } }
   .m { pointer-events:none; }
+  .src { display:block; }
+  .m .src { pointer-events:auto; }
   .tail { display:grid; justify-items:center; margin:1.5rem 0 0; }
-  .open { position:relative; }
-  /* No margin to speak of: the page keeps one cut in the empty corner beside the heading, one filter by Underwrite, and the tailpiece. */
-  @media (max-width:55.99rem) {
-    .works .m, .open .m .cut:not(.rest) { display:none; }
+  .open, .works > li { position:relative; }
+  /* Beside the introduction, several cuts share one place and one link. The script says which is .on, and when. */
+  .slot { display:grid; place-items:center; }
+  .slot .cut { grid-area:1 / 1; opacity:0; transition:opacity .4s ease-out; }
+  .slot .cut.on { opacity:1; transition:opacity .22s ease-in-out; }
+
+  /* Phones: each cut is let into its paragraph at the right, as in an old book. The space is kept from the start by an
+     empty float of the same size, so the words never move when the drawing arrives. */
+  @media (max-width:47.99rem) {
     .open .m { position:absolute; right:0; top:calc(100% + 0.05rem); }
-    .open .m .rest { width:62px; }
-    .tap { display:inline-block; margin:-20px 0 -5px 13px; vertical-align:bottom; }
+    .slot .cut:not(.rest) { display:none; }
+    .slot .rest { width:62px; opacity:1; }
+    .works .m { display:none; }
+    @supports (grid-template-rows:subgrid) {
+      .works > li { display:grid; grid-template:auto auto auto / minmax(0,1fr); }
+      .works .say { grid-area:1 / 1 / 4 / 2; display:grid; grid-template-rows:subgrid; }
+      .works .m { display:block; grid-area:2 / 1; justify-self:end; align-self:start; padding-top:0.4rem; }
+      .works .cut { width:var(--mw); }
+      .hook::before { content:""; float:right; width:var(--mw); height:calc(var(--mh) + 0.4rem); margin-left:0.95rem; }
+    }
   }
-  @media (min-width:48rem) and (max-width:55.99rem) { .open .m { top:calc(100% - 0.4rem); } }
-  @media (min-width:56rem) {
+  /* From a tablet up there is a margin for them. */
+  @media (min-width:48rem) {
     .open, .works > li { grid-template-columns:4rem minmax(0,1fr) 7.5rem; }
-    .tap { display:none; }
     .m { grid-column:3; grid-row:1; align-self:center; height:0; display:grid; place-items:center; align-content:center; }
-    .m .cut { grid-area:1 / 1; opacity:0; }
-    .m .rest { opacity:1; }
-    .works > li:hover .cut, .works > li:focus-within .cut { opacity:1; }
-    .open .m.away .rest { opacity:0; }
-    .open .m .cut.on { opacity:1; }
+    .m .src { transform:translateY(var(--dy,0)); }
     .tail { margin:1.6rem 9rem 0 5.5rem; }
   }
-  @media (min-width:56rem) and (hover:none) { .works .cut { opacity:1; } }  /* nothing to hover with, so nothing is hidden */
-  @media (min-width:56rem) and (prefers-reduced-motion:no-preference) { .m .cut { transition:opacity .16s ease; } }
+  /* With a mouse: some cuts are always there, the others wait for their entry. The whole entry answers, with half the
+     space above and below it. A cursor only passing through (under 90ms) wakes nothing; one that stays brings the drawing
+     up in 220ms, and it holds for 300ms after the cursor has gone before fading over 400ms. */
+  @media (min-width:48rem) and (hover:hover) {
+    .works > li { isolation:isolate; }
+    .works > li::before { content:""; position:absolute; z-index:-1; inset:-0.5rem 0; }
+    .find .src { opacity:0; pointer-events:none; }
+    .find .src, .yr.same { transition:opacity .4s ease-out .3s; }
+    .works > li:hover .src, .works > li:hover .yr.same { opacity:1; transition:opacity .22s ease-in-out .09s; }
+    .works > li:hover .src { pointer-events:auto; }
+    .works > li:has(:focus-visible) .src, .works > li:has(:focus-visible) .yr.same { opacity:1; transition:opacity .22s ease-in-out; pointer-events:auto; }
+    @media (prefers-reduced-motion:reduce) {  /* no fades; the pauses stay, so nothing flickers */
+      .find .src, .yr.same { transition:opacity 0s linear .3s !important; }
+      .works > li:hover .src, .works > li:hover .yr.same { transition:opacity 0s linear .09s !important; }
+    }
+  }
+  /* Without one, a drawing arrives once, as its entry reaches the middle of the screen, and then stays. If the visitor
+     has asked for less motion, or the script cannot run, they are all simply there. */
+  @media (prefers-reduced-motion:no-preference) and (max-width:47.99rem), (prefers-reduced-motion:no-preference) and (hover:none) {
+    .io .works .src { opacity:0; pointer-events:none; transition:opacity .6s ease-out; }
+    .io .works .src.seen, .io .works .src:focus-visible { opacity:1; pointer-events:auto; }
+  }
   @media (forced-colors:active) { .cut { display:none; } }
-  @media print { .m, .tail, .tap, .colophon { display:none !important; } }
+  @media print { .m, .tail, .colophon { display:none !important; } }
   /* Elsewhere: a closer look happens in place */
   @media (hover:hover) and (prefers-reduced-motion:no-preference) { ul.else .pic { transition:transform .18s ease, opacity .2s; } }
   ul.else .pic { transform-origin:50% 100%; }
@@ -246,7 +273,7 @@
   .colophon a:hover { color:var(--ink); }
   @media (min-width:48rem) { .colophon { margin:-2.4rem 0 0; text-align:right; } }
 </style>
-<script>if(new Date().getDay()===0||location.hash==='#sunday')document.documentElement.classList.add('sun')</script>
+<script>document.documentElement.classList.add('io');if(new Date().getDay()===0||location.hash==='#sunday')document.documentElement.classList.add('sun')</script>
 </head>
 <body>
 <main>
@@ -281,45 +308,45 @@
   <div class="open"><div class="say">
   <p class="bio">I trained as a lawyer at the <a data-to="https://www.nls.ac.in/" href="https://www.nls.ac.in/">National Law School of India University</a>, then worked on technology and data privacy law at <a data-to="https://www.cyrilshroff.com/" href="https://www.cyrilshroff.com/">Cyril Amarchand Mangaldas</a>.</p>
   <p class="bio">Now I work on <a id="ailaw" data-to="https://sureshgehlot.com/india-ai-law-tracker/" href="https://sureshgehlot.com/india-ai-law-tracker/">AI and the law</a>, maintain tools for <a id="tools" class="sl" data-to="https://nyayatools.in/" href="https://nyayatools.in/"><svg class="seal" viewBox="6 6 52 52" aria-hidden="true" focusable="false"><g fill="currentColor" transform="translate(32 32) scale(0.0444 -0.0444) translate(-576.0 -326.0)"><path transform="translate(0 0)" d="M34 0V58L142 66H175L295 58V0ZM124 0V637H175L189 308V0ZM467 606V664H727V606L622 598H590ZM560 -5 179 551H157L136 602L39 606V664H249L585 172L583 169L573 374V664H638V-5Z"/><path transform="translate(757 0)" d="M158 427V492H345V427ZM230 -12Q168 -12 130.5 20.5Q93 53 93 125Q93 146 93.5 166.5Q94 187 94 211V427H16V482L139 497L95 464L145 633H226L215 463L219 453V135Q219 97 235.0 80.5Q251 64 279 64Q296 64 310.5 69.0Q325 74 337 82L361 41Q350 28 332.0 15.5Q314 3 288.5 -4.5Q263 -12 230 -12Z"/></g></svg>lawyers<span class="vh"> (Nyaya Tools)</span></a> and <a id="uwtools" class="sl" data-to="https://underwrite.top/" href="https://underwrite.top/"><svg class="seal dk" viewBox="-14 -20 228 228" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="22"><path d="M35.500 28V92a64 64 0 00128 0V28"/><path d="M75 28V92a24.750 24.750 0 0049.500 0V28"/></g></svg>investors<span class="vh"> (Underwrite)</span></a>, and <a id="vids" data-to="https://www.instagram.com/seriouslysuresh/" href="https://www.instagram.com/seriouslysuresh/">make short videos</a> about things that fill me with awe.</p>
-  </div><div class="m" aria-hidden="true"><img class="cut rest" src="https://cdn.jsdelivr.net/gh/gehlotsuresh/site-assets@main/cuts/viewer.png" alt="" width="383" height="330" style="--w:96px" decoding="async"><img class="cut c-bird" src="https://cdn.jsdelivr.net/gh/gehlotsuresh/site-assets@main/cuts/bird.png" alt="" width="189" height="143" style="--w:78px" decoding="async"><img class="cut c-drawer" src="https://cdn.jsdelivr.net/gh/gehlotsuresh/site-assets@main/cuts/drawer.png" alt="" width="182" height="310" style="--w:43px" decoding="async"><img class="cut c-wire" src="https://cdn.jsdelivr.net/gh/gehlotsuresh/site-assets@main/cuts/wire.png" alt="" width="494" height="368" style="--w:86px" decoding="async"><img class="cut c-binding" src="https://cdn.jsdelivr.net/gh/gehlotsuresh/site-assets@main/cuts/binding.png" alt="" width="255" height="292" style="--w:72px" decoding="async"><img class="cut c-tap" src="https://cdn.jsdelivr.net/gh/gehlotsuresh/site-assets@main/cuts/tap.png" alt="" width="210" height="281" style="--w:54px" decoding="async"></div></div>
+  </div><div class="m"><a class="src slot" href="https://sureshgehlot.com/illustrations/#viewer" aria-label="Engraving: a stereoscope"><img class="cut rest on" src="https://cdn.jsdelivr.net/gh/gehlotsuresh/site-assets@main/cuts/viewer.png" alt="" width="383" height="330" data-k="viewer" style="--w:96px" decoding="async"><img class="cut" src="https://cdn.jsdelivr.net/gh/gehlotsuresh/site-assets@main/cuts/bird.png" alt="" width="189" height="143" data-k="bird" style="--w:78px" loading="lazy" decoding="async"><img class="cut" src="https://cdn.jsdelivr.net/gh/gehlotsuresh/site-assets@main/cuts/drawer.png" alt="" width="182" height="310" data-k="drawer" style="--w:43px" loading="lazy" decoding="async"><img class="cut" src="https://cdn.jsdelivr.net/gh/gehlotsuresh/site-assets@main/cuts/wire.png" alt="" width="494" height="368" data-k="wire" style="--w:86px" loading="lazy" decoding="async"><img class="cut" src="https://cdn.jsdelivr.net/gh/gehlotsuresh/site-assets@main/cuts/binding.png" alt="" width="255" height="292" data-k="binding" style="--w:72px" loading="lazy" decoding="async"><img class="cut" src="https://cdn.jsdelivr.net/gh/gehlotsuresh/site-assets@main/cuts/tap.png" alt="" width="210" height="281" data-k="tap" style="--w:54px" loading="lazy" decoding="async"></a></div></div>
 
   <h2>Writing and research</h2>
   <ul class="works">
-    <li><div class="say">
+    <li style="--mw:40px;--mh:57px"><div class="say">
       <div class="row"><span class="tt"><a class="ti" href="https://sureshgehlot.com/india-ai-law-tracker/">Tracking AI Law</a></span><span class="yr">Ongoing</span></div>
       <span class="hook">A dated record of how law and policy, in India and around the world, are responding to AI.</span>
-    </div><div class="m" aria-hidden="true"><img class="cut rest" src="https://cdn.jsdelivr.net/gh/gehlotsuresh/site-assets@main/cuts/barometer.png" alt="" width="205" height="293" style="--w:45px" loading="lazy" decoding="async"></div></li>
-    <li><div class="say">
-      <div class="row"><span class="tt"><a class="ti" href="https://underwrite.top/">Underwrite</a><img class="cut tap" src="https://cdn.jsdelivr.net/gh/gehlotsuresh/site-assets@main/cuts/tap.png" alt="" width="210" height="281" style="--w:30px" loading="lazy" decoding="async"></span><span class="yr">2027</span></div>
+    </div><div class="m"><a class="src" href="https://sureshgehlot.com/illustrations/#barometer" aria-label="Engraving: a pocket barometer"><img class="cut" src="https://cdn.jsdelivr.net/gh/gehlotsuresh/site-assets@main/cuts/barometer.png" alt="" width="205" height="293" style="--w:45px" loading="lazy" decoding="async"></a></div></li>
+    <li style="--mw:84px;--mh:51px"><div class="say">
+      <div class="row"><span class="tt"><a class="ti" href="https://underwrite.top/">Underwrite</a></span><span class="yr">2027</span></div>
       <span class="hook">Investors hear about legal problems when they are bad enough to kill a deal. I built this for the ones that only cost money.</span>
       <span class="where">A working prototype, with sample cases</span>
-    </div><div class="m" aria-hidden="true"><img class="cut rest" src="https://cdn.jsdelivr.net/gh/gehlotsuresh/site-assets@main/cuts/filters.png" alt="" width="493" height="301" style="--w:103px" loading="lazy" decoding="async"></div></li>
-    <li><div class="say">
+    </div><div class="m"><a class="src" href="https://sureshgehlot.com/illustrations/#filters" aria-label="Engraving: two household water filters"><img class="cut" src="https://cdn.jsdelivr.net/gh/gehlotsuresh/site-assets@main/cuts/filters.png" alt="" width="493" height="301" style="--w:103px" loading="lazy" decoding="async"></a></div></li>
+    <li style="--mw:80px;--mh:55px"><div class="say">
       <div class="row"><span class="tt"><a class="ti" id="xlsb" href="https://arxiv.org/abs/2605.05662">XL-SafetyBench</a></span><span class="yr">2026</span></div>
       <span class="hook">Tests whether AI models resist harmful requests built for one country, and notice what would hurt there.</span>
       <span class="where">Co-author. Accepted at <a href="https://neurips.cc/virtual/2026/poster/139776">NeurIPS 2026</a>. Now a red-teaming dataset in <a href="https://microsoft.github.io/PyRIT/1.2.1/code/datasets/loading-datasets">Microsoft’s PyRIT</a></span>
-    </div><div class="m" aria-hidden="true"><img class="cut" src="https://cdn.jsdelivr.net/gh/gehlotsuresh/site-assets@main/cuts/supper.png" alt="" width="457" height="317" style="--w:100px" loading="lazy" decoding="async"></div></li>
-    <li><div class="say">
+    </div><div class="m find"><a class="src" href="https://sureshgehlot.com/illustrations/#supper" aria-label="Engraving: the fox and the stork"><img class="cut" src="https://cdn.jsdelivr.net/gh/gehlotsuresh/site-assets@main/cuts/supper.png" alt="" width="457" height="317" style="--w:100px" loading="lazy" decoding="async"></a></div></li>
+    <li style="--mw:82px;--mh:57px;--dy:-8px"><div class="say">
       <div class="row"><span class="tt"><a class="ti" href="https://docs.sureshgehlot.com/scaling-indias-drone-ecosystem.pdf">Scaling India’s Drone Ecosystem</a></span><span class="yr same">2026</span></div>
       <span class="hook">We argue that import rules and India’s draft Defence Acquisition Procedure 2026 favour drone makers that own their designs over assemblers.</span>
       <span class="where">Co-author with Huzefa Tavawalla, Cyril Amarchand Mangaldas. Published by the <a href="https://www.knowledgechamber.org/">Knowledge Chamber of Commerce and Industry</a></span>
-    </div><div class="m" aria-hidden="true"><img class="cut rest" src="https://cdn.jsdelivr.net/gh/gehlotsuresh/site-assets@main/cuts/flight.png" alt="" width="439" height="303" style="--w:99px" loading="lazy" decoding="async"></div></li>
-    <li><div class="say">
+    </div><div class="m"><a class="src" href="https://sureshgehlot.com/illustrations/#flight" aria-label="Engraving: a flying screw"><img class="cut" src="https://cdn.jsdelivr.net/gh/gehlotsuresh/site-assets@main/cuts/flight.png" alt="" width="439" height="303" style="--w:99px" loading="lazy" decoding="async"></a></div></li>
+    <li style="--mw:44px;--mh:70px;--dy:6px"><div class="say">
       <div class="row"><span class="tt"><a class="ti" href="https://sureshgehlot.com/sci-fi-law-bank/">Sci-Fi Law Bank</a></span><span class="yr same">2026</span></div>
       <span class="hook">I keep a list of laws that science fiction made up, and check which ones are real now.</span>
-    </div><div class="m" aria-hidden="true"><img class="cut rest" src="https://cdn.jsdelivr.net/gh/gehlotsuresh/site-assets@main/cuts/diver.png" alt="" width="382" height="612" style="--w:52px" loading="lazy" decoding="async"></div></li>
-    <li><div class="say">
+    </div><div class="m"><a class="src" href="https://sureshgehlot.com/illustrations/#diver" aria-label="Engraving: a seated diver"><img class="cut" src="https://cdn.jsdelivr.net/gh/gehlotsuresh/site-assets@main/cuts/diver.png" alt="" width="382" height="612" style="--w:52px" loading="lazy" decoding="async"></a></div></li>
+    <li style="--mw:82px;--mh:56px;--dy:8px"><div class="say">
       <div class="row"><span class="tt"><a class="ti" href="https://theleaflet.in/due-process/will-the-himachal-anti-defection-law-bring-an-end-to-aaya-ram-gaya-ram-politics">Will the Himachal anti-defection law end “aaya ram gaya ram” politics?</a></span><span class="yr">2024</span></div>
       <span class="hook">I argued that Himachal’s lifelong pension ban for defectors was disproportionate and should cover only the term of disqualification. Its <a href="https://theprint.in/india/himachal-assembly-passes-bill-to-bar-mlas-disqualified-under-anti-defection-law-from-pension/2895443">2026 replacement bill</a> comes close.</span>
       <span class="where">The Leaflet. Also in <a href="https://www.newsclick.in/will-himachal-anti-defection-law-bring-end-aaya-ram-gaya-ram-politics">NewsClick</a></span>
-    </div><div class="m" aria-hidden="true"><img class="cut" src="https://cdn.jsdelivr.net/gh/gehlotsuresh/site-assets@main/cuts/feathers.png" alt="" width="455" height="308" style="--w:99px" loading="lazy" decoding="async"></div></li>
-    <li><div class="say">
+    </div><div class="m find"><a class="src" href="https://sureshgehlot.com/illustrations/#feathers" aria-label="Engraving: a jackdaw in borrowed feathers"><img class="cut" src="https://cdn.jsdelivr.net/gh/gehlotsuresh/site-assets@main/cuts/feathers.png" alt="" width="455" height="308" style="--w:99px" loading="lazy" decoding="async"></a></div></li>
+    <li style="--mw:64px;--mh:64px"><div class="say">
       <div class="row"><span class="tt"><a class="ti" href="https://docs.sureshgehlot.com/legal-applications-of-llms-nlsiu.pdf">Legal Applications and Implications of Large Language Models</a></span><span class="yr same">2024</span></div>
       <span class="hook">We look at where LLMs could help lawyers and courts, from research to dispute resolution, and where they fail.</span>
       <span class="where">Co-author. Part of NLSIU’s <a href="https://www.nls.ac.in/projects/generative-ai-and-consumer-law-project-enhancing-consumer-grievance-redressal-mechanisms/">Generative AI and Consumer Law Project</a></span>
-    </div><div class="m" aria-hidden="true"><img class="cut" src="https://cdn.jsdelivr.net/gh/gehlotsuresh/site-assets@main/cuts/voice.png" alt="" width="392" height="392" style="--w:77px" loading="lazy" decoding="async"></div></li>
+    </div><div class="m find"><a class="src" href="https://sureshgehlot.com/illustrations/#voice" aria-label="Engraving: a hand at the phonograph"><img class="cut" src="https://cdn.jsdelivr.net/gh/gehlotsuresh/site-assets@main/cuts/voice.png" alt="" width="392" height="392" style="--w:77px" loading="lazy" decoding="async"></a></div></li>
   </ul>
-  <div class="tail" aria-hidden="true"><img class="cut" src="https://cdn.jsdelivr.net/gh/gehlotsuresh/site-assets@main/cuts/wings.png" alt="" width="555" height="272" style="--w:92px" loading="lazy" decoding="async"></div>
+  <div class="tail"><a class="src" href="https://sureshgehlot.com/illustrations/#wings" aria-label="Engraving: Forlanini’s helicopter"><img class="cut" src="https://cdn.jsdelivr.net/gh/gehlotsuresh/site-assets@main/cuts/wings.png" alt="" width="555" height="272" style="--w:92px" loading="lazy" decoding="async"></a></div>
 
   <div class="elsewrap"><h2>Elsewhere</h2>
   <ul class="else">
@@ -436,13 +463,31 @@ if(document.fonts&&document.fonts.ready)document.fonts.ready.then(size);
 }</script>
 
 <script>{
-/* The cut beside the introduction follows the link under the pointer or the keyboard, and goes back when it leaves. */
-const m=document.querySelector('.open .m'),pick=new Map([['https://www.nls.ac.in/','bird'],['https://www.cyrilshroff.com/','drawer'],['https://sureshgehlot.com/india-ai-law-tracker/','wire'],['https://nyayatools.in/','binding'],['https://underwrite.top/','tap']]);
-let over=null,key=null;const show=()=>{const l=over||key,c=l&&m.querySelector('.c-'+pick.get(l.dataset.to));for(const i of m.children)i.classList.toggle('on',i===c);m.classList.toggle('away',!!c)};
-for(const a of document.querySelectorAll('.bio a')){
-  a.addEventListener('pointerenter',e=>{if(e.pointerType!=='touch'){over=a;show()}});a.addEventListener('pointerleave',()=>{over=null;show()});
-  a.addEventListener('focus',()=>{if(a.matches(':focus-visible')){key=a;show()}});a.addEventListener('blur',()=>{key=null;show()})}
-}</script>
+/* The cut beside the introduction. It follows the link under the pointer or the keyboard, once the pointer has rested
+   there a moment, and one drawing fades straight into the next. Between links it stays as it is: the space between two
+   words is not a reason to go back, and the pointer needs time to reach the drawing and open it. When the pointer leaves
+   the introduction the drawing lingers, then the first one returns. */
+const o=document.querySelector('.open'),s=o.querySelector('.slot'),wide=matchMedia('(min-width:48rem)'),base=s.href.split('#')[0];
+const pick={'https://www.nls.ac.in/':['bird','a bird about to fly'],'https://www.cyrilshroff.com/':['drawer','a cupboard set in a wall'],'https://sureshgehlot.com/india-ai-law-tracker/':['wire','printing telegraph'],'https://nyayatools.in/':['binding','a bookbinder’s sewing press'],'https://underwrite.top/':['tap','one water filter']},first=['viewer','a stereoscope'];
+let now='viewer',t=0;
+const show=([k,name])=>{if(k===now||!wide.matches&&k!=='viewer')return;now=k;for(const i of s.children)i.classList.toggle('on',i.dataset.k===k);s.href=base+'#'+k;s.setAttribute('aria-label','Engraving: '+name)};
+const soon=(p,ms)=>{clearTimeout(t);t=setTimeout(show,ms,p)};
+for(const a of o.querySelectorAll('.bio a')){const p=pick[a.dataset.to]||first;
+  a.addEventListener('pointerenter',e=>{if(e.pointerType!=='touch')soon(p,90)});
+  a.addEventListener('pointerleave',()=>clearTimeout(t));
+  a.addEventListener('focus',()=>{if(a.matches(':focus-visible')){clearTimeout(t);show(p)}})}
+o.addEventListener('pointerenter',()=>clearTimeout(t));
+o.addEventListener('pointerleave',()=>{if(!o.querySelector(':focus-visible'))soon(first,300)});
+o.addEventListener('focusout',e=>{if(!o.contains(e.relatedTarget)&&!o.matches(':hover'))soon(first,300)});
+}
+/* Without a mouse: each drawing in the list is let in once, when it has come up to the middle of the screen, and is then
+   left alone. Whatever is left is shown when the foot of the page is reached. */
+try{
+  const all=[...document.querySelectorAll('.works .src')],see=a=>{const i=a.firstChild,f=()=>a.classList.add('seen');i.complete?f():(i.addEventListener('load',f,{once:true}),i.loading='eager')};
+  const io=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting){see(e.target);io.unobserve(e.target)}},{root:document,rootMargin:'100000px 0px -38% 0px',threshold:.5});
+  all.forEach(a=>io.observe(a));
+  const end=new IntersectionObserver(es=>{if(es.some(e=>e.isIntersecting)){all.forEach(see);end.disconnect();io.disconnect()}},{root:document});end.observe(document.querySelector('.colophon'));
+}catch(e){document.documentElement.classList.remove('io')}</script>
 <script>
 /* Email: a click copies the address; the label under the pigeon says so for a moment. Falls back to opening mail. */
 {const m=document.getElementById('mail');if(m){const orig=m.dataset.short,sr=document.getElementById('sr');let t=0;
