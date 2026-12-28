@@ -4,7 +4,7 @@
  "author": "Suresh Gehlot",
  "licence": "https://creativecommons.org/licenses/by/4.0/",
  "licence_note": "The summaries and data are free to reuse with credit. The documents themselves keep their own terms.",
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "count": 432,
  "entries": [
   {
@@ -8466,15 +8466,21 @@
    "jurisdiction": "India",
    "summary": "In a written Lok Sabha reply, MeitY said the government was not considering a law for AI or regulating its growth.",
    "why_it_matters": "The clearest dated statement of India’s pre-2024 position.",
-   "status": "Abandoned in stages: openness to a law in December 2024, a stated need for a new law in June 2026.",
+   "status": "Starred Question 461, answered on 5 April 2023. Abandoned in stages: openness to a law in December 2024, a stated need for a new law in June 2026.",
    "see_also": [
     1025,
     1035
    ],
-   "source_url": "",
+   "source_url": "https://sansad.in/getFile/loksabhaquestions/annex/1711/AS461.pdf?source=pqals",
    "coverage_url": "https://www.business-standard.com/india-news/not-considering-law-to-regulate-ai-growth-in-country-it-ministry-123040600207_1.html",
    "added": "2026-11-29",
-   "revised": null
+   "revised": "2026-12-28",
+   "copy": {
+    "url": "https://docs.sureshgehlot.com/tal-1018.pdf",
+    "pages": 3,
+    "bytes": 292926,
+    "sha256": "5ffcf8572ab072695d93947326260b61340c7743fed1a099653e39a6783aa21c"
+   }
   },
   {
    "id": 43,
