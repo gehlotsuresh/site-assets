@@ -2026,7 +2026,7 @@
    "jurisdiction": "India",
    "summary": "The Registrar of Copyrights rejected Stephen Thaler’s application: ‘A Recent Entrance to Paradise’ is original under section 13, but DABUS cannot be its author under section 2(d)(vi).",
    "why_it_matters": "Requires a human author; Thaler, who caused its creation, could have been named but declined.",
-   "status": "Order of 31 August 2026, made on a Delhi High Court direction to decide the application.",
+   "status": "Order of 31 August 2026, made on a Delhi High Court direction to decide the application. Under appeal, according to a press report: the Delhi High Court issued notice on 26 November 2026 and listed the matter for March 2027.",
    "see_also": [
     22,
     226
@@ -2034,7 +2034,7 @@
    "source_url": "https://www.livelawbiz.com/pdf_upload/2026/09/01/a-recent-entrance-to-paradise-697322.pdf",
    "coverage_url": "https://www.business-standard.com/india-news/ai-generated-work-can-be-original-so-why-can-t-ai-be-its-author-126090200461_1.html",
    "added": "2026-11-29",
-   "revised": null,
+   "revised": "2026-12-28",
    "copy": {
     "url": "https://docs.sureshgehlot.com/tal-259.pdf",
     "pages": 48,
@@ -3098,14 +3098,14 @@
    "jurisdiction": "India",
    "summary": "The Patent Office refused Stephen Thaler’s application naming DABUS as inventor, holding that the ‘true and first inventor’ under the Patents Act 1970 must be a natural person.",
    "why_it_matters": "Aligns India with the UK, US and EPO position that only humans can be inventors.",
-   "status": "Application No. 202017019068; sections 2(1)(y), 6, 7 and 10. Claims also lacked inventive step under section 2(1)(ja). No appeal reported.",
+   "status": "Application No. 202017019068; sections 2(1)(y), 6, 7 and 10. Claims also lacked inventive step under section 2(1)(ja). Under appeal, according to press and law firm reports: C.A.(COMM.IPD-PAT) 36/2026, Delhi High Court, notice issued 30 July 2026. No later order found as of 28 December 2026.",
    "see_also": [
     259
    ],
    "source_url": "https://www.bananaip.com/intellepedia/wp-content/uploads/2026/04/DABUS-Patent-Application-Refusal-India-AI-Inventorship-Order.pdf",
    "coverage_url": "https://www.intepat.com/blog/ai-inventor-india-dabus-refused",
    "added": "2026-11-29",
-   "revised": null,
+   "revised": "2026-12-28",
    "copy": {
     "url": "https://docs.sureshgehlot.com/tal-226.pdf",
     "pages": 18,
@@ -3884,7 +3884,7 @@
    "jurisdiction": "Taiwan",
    "summary": "Taiwan’s AI Basic Act names the National Science and Technology Council as central authority and gives the government 24 months to review and amend existing laws.",
    "why_it_matters": "Like Japan, Taiwan chose a framework statute, leaving concrete obligations to sector regulators.",
-   "status": "In force since 14 January 2026; sectoral rules still to follow.",
+   "status": "Promulgated on 14 January 2026 and in force since January 2026. Official sources differ on the day: Article 13 of the Central Regulation Standard Act gives 16 January, the third day counting promulgation; the Executive Yuan says 14 January. Sectoral rules still to follow.",
    "see_also": [
     137,
     200
@@ -3892,7 +3892,7 @@
    "source_url": "https://moda.gov.tw/en/press/press-releases/18316",
    "coverage_url": "https://digitalpolicyalert.org/event/40641-basic-law-on-artificial-intelligence-including-ai-authority-governance-entered-into-force",
    "added": "2026-11-29",
-   "revised": null,
+   "revised": "2026-12-28",
    "copy": {
     "url": "https://docs.sureshgehlot.com/tal-193.pdf",
     "pages": 21,
