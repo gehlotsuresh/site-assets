@@ -915,6 +915,9 @@ if(!reduce){requestAnimationFrame(frame);
  function queue(){if(!raf)raf=document.hidden ? setTimeout(read,16) : requestAnimationFrame(read)}
  function point(e){
    if(e.pointerType==='touch')return;
+   // Scrolling can move a new row beneath a stationary mouse and emit pointerover.
+   // On narrow layouts only a real pointer move takes over from the reading position.
+   if(narrow.matches && e.type==='pointerover')return;
    const group=focusAt(e.target);
    if(e.type==="pointermove")keyboard=false;
    if(over!==group){over=group;queue()}
