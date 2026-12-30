@@ -262,13 +262,11 @@
     .m .src { transform:translateY(var(--dy,0)); }
     .tail { margin:1.6rem 9rem 0 5.5rem; }
   }
-  /* With a mouse: some cuts are always there, the others wait for their entry. The whole entry answers, with half the
-     space above and below it. A cursor only passing through (under 90ms) wakes nothing; one that stays brings the drawing
-     up in 220ms, and it holds for 300ms after the cursor has gone before fading over 400ms. */
+  /* Keep the lighter cuts legible, then deepen the ink on hover or focus. */
   @media (min-width:48rem) and (hover:hover) {
     .works > li { isolation:isolate; }
     .works > li::before { content:""; position:absolute; z-index:-1; inset:-0.5rem 0; }
-    .find .src { opacity:0; pointer-events:none; }
+    .find .src { opacity:.66; }
     .find .src, .yr.same { transition:opacity .4s ease-out .3s; }
     .works > li:hover .src, .works > li:hover .yr.same { opacity:1; transition:opacity .22s ease-in-out .09s; }
     .works > li:hover .src { pointer-events:auto; }
@@ -278,11 +276,14 @@
       .works > li:hover .src, .works > li:hover .yr.same { transition:opacity 0s linear .09s !important; }
     }
   }
-  /* Without one, a drawing arrives once, as its entry reaches the middle of the screen, and then stays. If the visitor
-     has asked for less motion, or the script cannot run, they are all simply there. */
+  @media (prefers-reduced-motion:reduce) {
+    .works .find .src { opacity:1; transition:none !important; }
+  }
+  /* On a small or touch screen, bring each cut in just once near the lower edge. */
   @media (prefers-reduced-motion:no-preference) and (max-width:47.99rem), (prefers-reduced-motion:no-preference) and (hover:none) {
-    .io .works .src { opacity:0; pointer-events:none; transition:opacity .6s ease-out; }
-    .io .works .src.seen, .io .works .src:focus-visible { opacity:1; pointer-events:auto; }
+    .io .works .src { opacity:0; pointer-events:none; transition:opacity .38s ease-out; }
+    .io .works .src.seen, .io .works li:focus-within .src { opacity:1; pointer-events:auto; }
+    .io .works li:focus-within .src { transition:none; }
   }
   @media (forced-colors:active) { .cut { display:none; } }
   @media print { .m, .tail, .colophon { display:none !important; } }
@@ -309,7 +310,7 @@
   @media (min-width:48rem) { .yr { top:0.32rem; } }
   @media (min-width:64rem) { .hook { max-width:37.2rem; } }
 </style>
-<script>document.documentElement.classList.add('io');if(new Date().getDay()===0||location.hash==='#sunday')document.documentElement.classList.add('sun')</script>
+<script>if(new Date().getDay()===0||location.hash==='#sunday')document.documentElement.classList.add('sun')</script>
 <style>
 @media (max-width:39.999rem) {
   main .elsewrap ul.else {
@@ -609,14 +610,37 @@ o.addEventListener('pointerenter',()=>clearTimeout(t));
 o.addEventListener('pointerleave',()=>{if(!o.querySelector(':focus-visible'))soon(first,300)});
 o.addEventListener('focusout',e=>{if(!o.contains(e.relatedTarget)&&!o.matches(':hover'))soon(first,300)});
 }
-/* Without a mouse: each drawing in the list is let in once, when it has come up to the middle of the screen, and is then
-   left alone. Whatever is left is shown when the foot of the page is reached. */
-try{
-  const all=[...document.querySelectorAll('.works .src')],see=a=>{const i=a.firstChild,f=()=>a.classList.add('seen');i.complete?f():(i.addEventListener('load',f,{once:true}),i.loading='eager')};
-  const io=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting){see(e.target);io.unobserve(e.target)}},{root:document,rootMargin:'100000px 0px -38% 0px',threshold:.5});
-  all.forEach(a=>io.observe(a));
-  const end=new IntersectionObserver(es=>{if(es.some(e=>e.isIntersecting)){all.forEach(see);end.disconnect();io.disconnect()}},{root:document});end.observe(document.querySelector('.colophon'));
-}catch(e){document.documentElement.classList.remove('io')}</script>
+/* A forward jump, back navigation or a tall window can take several cuts past the edge in one frame. */
+{
+  const root=document.documentElement, pending=new Set(document.querySelectorAll('.works .src'));
+  const watch=['scroll','resize','pageshow'];
+  function stop(){
+    watch.forEach(type=>window.removeEventListener(type,reveal));
+    root.classList.remove('io');
+  }
+  function reveal(){
+    try{
+      const bottom=window.innerHeight;
+      const last=window.scrollY+bottom>=root.scrollHeight-2;
+      for(const cut of pending){
+        const r=cut.getBoundingClientRect();
+        if(last || r.top<=bottom-Math.min(22,r.height*.25)){
+          cut.classList.add('seen');
+          pending.delete(cut);
+        }
+      }
+      if(!pending.size)watch.forEach(type=>window.removeEventListener(type,reveal));
+    }catch(e){stop()}
+  }
+  try{
+    watch.forEach(type=>window.addEventListener(type,reveal,{passive:true}));
+    if(document.fonts)document.fonts.ready.then(reveal);
+    window.addEventListener('load',reveal,{once:true});
+    root.classList.add('io');
+    reveal();
+  }catch(e){stop()}
+}
+</script>
 <script>
 /* Email: a click copies the address; the label under the pigeon says so for a moment. Falls back to opening mail. */
 {const m=document.getElementById('mail');if(m){const orig=m.dataset.short,sr=document.getElementById('sr');let t=0;
