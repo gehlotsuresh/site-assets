@@ -310,6 +310,74 @@
   @media (min-width:64rem) { .hook { max-width:37.2rem; } }
 </style>
 <script>document.documentElement.classList.add('io');if(new Date().getDay()===0||location.hash==='#sunday')document.documentElement.classList.add('sun')</script>
+<style>
+@media (max-width:39.999rem) {
+  main .elsewrap ul.else {
+    grid-template-columns:repeat(4,minmax(0,1fr));
+    align-items:start;
+    gap:1rem clamp(4px,1.6vw,10px);
+  }
+  main .elsewrap ul.else a {
+    width:100%; min-height:72px; justify-content:flex-start;
+    padding-block:3px;
+  }
+  main .elsewrap ul.else a::after {margin-top:8px}
+  main .elsewrap ul.else .pic {
+    zoom:1; height:42px; width:44px;
+    transform-origin:center bottom;
+  }
+  main .elsewrap ul.else a:focus-visible {outline-offset:2px}
+}
+@media (max-width:19.999rem) {
+  main .elsewrap ul.else {
+    grid-template-columns:repeat(2,minmax(0,1fr)); max-width:14rem; margin-inline:auto;
+  }
+}
+/* On small screens, let the invitation reserve its own height below the links. */
+@media (max-width:22.5rem) {
+  main .elsewrap + .teaw #tea {display:grid; align-items:end; min-height:76px; height:auto}
+  main .elsewrap + .teaw #tea .ink {top:auto; height:76px}
+  main .elsewrap + .teaw #tea::after {position:relative; display:block}
+}
+@media (max-width:19.999rem) {
+  main .elsewrap + .teaw #tea {width:100%; padding-top:84px}
+  main .elsewrap + .teaw #tea .ink {inset:0 auto auto 0; width:132px}
+  main .elsewrap + .teaw #tea .steam {left:52px;top:39px;bottom:auto}
+  main .elsewrap + .teaw #tea::after {left:auto; width:100%}
+}
+</style>
+<style>
+.colophon .guest {
+  pointer-events:auto;
+  width:52px; height:60px; padding:0; border:0;
+  display:inline-block; position:absolute; left:5.5rem; bottom:0;
+  background:none; cursor:zoom-in; transform:rotate(-5deg);
+  transform-origin:bottom center;
+}
+.guest img {
+  display:block; width:100%; height:100%; object-fit:cover; object-position:50% 57%;
+  border-radius:1px; filter:saturate(.74);
+  box-shadow:0 1px 2px rgb(0 0 0 / 12%);
+}
+.guest:focus-visible {outline:2px solid var(--ink);outline-offset:4px}
+@media (prefers-reduced-motion:no-preference) {
+  .colophon .guest {transition:transform .2s ease}
+  .colophon .guest:is(:hover,:focus-visible) {transform:rotate(1deg) translateY(-3px)}
+}
+@media (min-width:48rem) and (max-width:63.999rem) {
+  .colophon .guest {left:0}
+}
+@media (max-width:47.999rem) {
+  main .colophon {display:flex; align-items:center; gap:8px; flex-wrap:wrap}
+  main .colophon .guest {position:static; margin-left:auto; width:46px; height:53px; transform:rotate(5deg)}
+  .colophon .guest-links {max-width:100%}
+}
+#paper-portrait {background:var(--paper);color:var(--ink);margin:auto;border:0;padding:0;max-width:94vw;max-height:96dvh}
+#paper-portrait::backdrop {background:rgb(18 17 15 / 76%)}
+#paper-portrait img {display:block; width:auto; max-width:92vw; height:auto; max-height:calc(95vh - 50px);max-height:calc(95dvh - 50px);object-fit:contain}
+#paper-portrait button {display:block;min-height:46px;margin-left:auto;padding:0 16px;color:inherit;font:inherit;cursor:pointer;border:0;background:none}
+#paper-portrait button:focus-visible {outline:1px solid;outline-offset:-5px}
+</style>
 </head>
 <body>
 <main>
@@ -393,7 +461,8 @@
   </ul>
   </div>
   <div class="teaw"><a id="tea" title="Drawing after Hokusai, Manga, vol. 1 (1814)" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ3tILJ3uWoIJ5OH7D7MWwjotqA9KIyETQ33yr_0Xlt7WKW09kKDMVjwg0-Gio0DJY7XmlV69BWa" target="_blank" rel="noopener" data-label="Open invite for tea. Twenty minutes, one cup, any good question." aria-label="Open invite for tea: book twenty minutes on a video call with Suresh. Drawing after Hokusai, Manga, vol. 1 (1814). Opens in a new tab."><div class="ink teaink"></div><svg class="steam" viewBox="0 0 20 30" aria-hidden="true"><g><path d="M7 28 q-3 -5 0 -10 q3 -5 0 -10"/><path d="M13 28 q-3 -5 0 -10 q3 -5 0 -10"/></g></svg></a></div>
-<p class="colophon"><a href="https://sureshgehlot.com/illustrations/">Illustrations</a></p>
+<p class="colophon"><span class="guest-links"><a href="https://sureshgehlot.com/illustrations/">Illustrations</a></span><button class="guest" type="button" aria-label="Open portrait drawing" aria-haspopup="dialog" aria-controls="paper-portrait"><img src="https://cdn.jsdelivr.net/gh/gehlotsuresh/site-assets@main/cuts/portrait-drawing.jpg" width="1206" height="2144" alt=""></button></p>
+<dialog id="paper-portrait" aria-label="Portrait drawing"><button type="button" autofocus>Close</button><img src="https://cdn.jsdelivr.net/gh/gehlotsuresh/site-assets@main/cuts/portrait-drawing.jpg" width="1206" height="2144" alt="A drawing on cloth of a person with curly hair, round glasses and a blue jumper."></dialog>
 <span id="sr" class="vh" aria-live="polite"></span>
 </main>
 <style>#mode{position:fixed;top:16px;right:16px;z-index:5;width:44px;height:24px;padding:0;margin:0;border:1.5px solid var(--ink);border-radius:999px;background:var(--paper);cursor:pointer;-webkit-tap-highlight-color:transparent;touch-action:manipulation}#mode::before{content:"";position:absolute;inset:-11px}#mode span{position:absolute;top:50%;left:3px;width:15px;height:15px;margin-top:-7.5px;border-radius:999px;background:var(--ink);transition:left .3s cubic-bezier(.34,1.4,.5,1),width .18s ease}#mode:active span{width:20px}#mode[aria-checked="true"] span{left:23px}#mode[aria-checked="true"]:active span{left:18px}#mode:focus-visible{outline:2px solid var(--ink);outline-offset:3px}@media (max-width:52rem){#mode{position:absolute}}</style><nav aria-label="Theme" class="themenav"><button id="mode" type="button" role="switch" aria-checked="false" aria-label="Dark mode" title="Light or dark"><span></span></button></nav>
@@ -564,5 +633,22 @@ if(!reduce){requestAnimationFrame(frame);
   if('IntersectionObserver' in window){const io=new IntersectionObserver(es=>{if(es.some(e=>e.isIntersecting)){io.disconnect();if(!tea.classList.contains('empty'))setTimeout(()=>{puff=1.4},350)}},{threshold:0.9});io.observe(tea);}
 }
 }</script>
+<script>
+(()=>{
+ const guest=document.querySelector('button.guest');
+ const drawing=document.getElementById('paper-portrait');
+ if(!guest || !drawing)return;
+ guest.addEventListener('click',()=>{
+   if(typeof drawing.showModal==='function')drawing.showModal();
+   else drawing.setAttribute('open','');
+   drawing.querySelector('button').focus();
+ });
+ const restore=()=>guest.focus({preventScroll:true});
+ const dismiss=()=>{if(typeof drawing.close==='function')drawing.close();else {drawing.removeAttribute('open');restore()}};
+ drawing.querySelector('button').addEventListener('click',dismiss);
+ drawing.addEventListener('click',e=>{if(e.target===drawing)dismiss()});
+ drawing.addEventListener('close',restore);
+})();
+</script>
 </body>
 </html>
