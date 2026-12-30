@@ -291,7 +291,7 @@
   @media (min-width:48rem) { .colophon { margin:-2.4rem 0 0; text-align:right; } }
   /* Type. Every size on the page is set here, from the shared scale in type.css. */
   body { font-size:var(--t-read); line-height:var(--l-read); }
-  h1 { font-size:var(--t-name); line-height:1; letter-spacing:-0.022em; }
+  h1 { font-size:calc(var(--t-name) - 1pt); line-height:1; letter-spacing:-0.022em; }
   h2 { font-size:var(--t-section); line-height:var(--l-head); letter-spacing:var(--k-head); }
   .bio { font-size:var(--t-intro); line-height:var(--l-intro); }
   .tt { font-size:var(--t-entry); line-height:var(--l-head); letter-spacing:var(--k-head); }
@@ -396,8 +396,8 @@
 </style>
 <style>
 /* A line cut in two inks. The bottom of a tyre meets the header rule. */
-#pupwrap{height:142px;overflow:hidden}
-#cycle{position:absolute;left:0;bottom:0;display:block;width:156px;height:auto;aspect-ratio:260/212;padding:0;margin:0;border:0;background:none;color:var(--ink);pointer-events:auto;cursor:pointer;touch-action:manipulation;transform:translateX(110vw)}
+#pupwrap{height:90px;overflow:hidden}
+#cycle{position:absolute;left:0;bottom:0;display:block;width:calc(54px * 260 / 212);height:auto;aspect-ratio:260/212;padding:0;margin:0;border:0;background:none;color:var(--ink);pointer-events:auto;cursor:pointer;touch-action:manipulation;transform:translateX(110vw)}
 #cycle:focus-visible{outline:1px dotted currentColor;outline-offset:-1px}
 #cycle:disabled{cursor:default;opacity:1;pointer-events:none}
 #roadster{display:block;width:100%;height:auto;overflow:visible}
@@ -405,9 +405,8 @@
 #roadster .solid{fill:currentColor}
 #actor{pointer-events:none}
 #pupwrap.riding #pup{pointer-events:none}
-@media(min-width:48rem){html body main{padding-top:max(4.7rem,80px)}}
-@media(max-width:47.999rem){html body main header{padding-bottom:132px}}
-@media(max-width:22rem){#cycle{width:126px}html body main header{padding-bottom:108px}}
+@media(min-width:48rem){html body main{padding-top:max(2.4rem,40px)}}
+@media(max-width:47.999rem){html body main header{padding-bottom:88px}}
 @media print{#cycle,#actor{display:none}}
 #roadster{--edge:#191617}
 [data-theme=dark] #roadster{--edge:#c7b9a6}
@@ -642,8 +641,8 @@ function measure(){
   let r=document.createRange();r.selectNodeContents(h1);
   L=matchMedia('(min-width:48rem)').matches?r.getBoundingClientRect().width+21:3;
   limit=W-dateEl.offsetWidth-PW-9;
-  cycle.style.removeProperty('width');
-  const bw=Math.min(cycle.offsetWidth,Math.max(1,limit-L-11));
+  // Match the whole rider and bicycle to the puppet's height, including its strings.
+  const bw=Math.min(actor.offsetHeight*260/212,Math.max(1,limit-L-11));
   cycle.style.width=bw+'px';S=bw/260;
   park=L+Math.max(0,limit-L-bw-13)*.17;
   rest=Math.min(limit,park+bw+9);
