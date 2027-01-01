@@ -4,9 +4,175 @@
  "author": "Suresh Gehlot",
  "licence": "https://creativecommons.org/licenses/by/4.0/",
  "licence_note": "The summaries and data are free to reuse with credit. The documents themselves keep their own terms.",
- "updated": "2026-12-28",
- "count": 432,
+ "updated": "2027-01-01",
+ "count": 446,
  "entries": [
+  {
+   "id": 350,
+   "link": "https://sureshgehlot.com/india-ai-law-tracker/#e350",
+   "date": "2027-01-01",
+   "date_precision": "day",
+   "title": "New York’s RAISE Act takes effect; six large frontier developers file disclosure statements",
+   "kind": "Regulator",
+   "jurisdiction": "New York",
+   "summary": "The RAISE Act took effect, requiring frontier developers to report critical safety incidents within 72 hours; DIGIT listed Anthropic, Google, Meta, Microsoft, OpenAI and SpaceX Super Intelligence as registered. The RAISE Portal, launched in November 2026, now also takes reports of suspected critical safety incidents from the public.",
+   "why_it_matters": "Regulators now hold a named list of the labs bound by incident-reporting duties.",
+   "status": "In force from 1 January 2027; administered by DIGIT within DFS. Attorney General enforcement; no private right of action.",
+   "see_also": [
+    219,
+    161
+   ],
+   "source_url": "https://www.dfs.ny.gov/reports_and_publications/press_releases/pr20270101",
+   "coverage_url": "",
+   "added": "2027-01-01",
+   "revised": null,
+   "copy": {
+    "url": "https://docs.sureshgehlot.com/tal-350.pdf",
+    "pages": 3,
+    "bytes": 48476,
+    "sha256": "65f81f16f79a62c07d8f1f71acd3aebf2fffbc2ab0f65e741b7e42abe81b1670"
+   },
+   "more_copies": [
+    {
+     "url": "https://docs.sureshgehlot.com/tal-350b.pdf",
+     "pages": 3,
+     "bytes": 36104,
+     "sha256": "26680d0232a3d1dcb9bf32d9a028c46e36f66ab0b97942da7e05c030e1195843"
+    }
+   ]
+  },
+  {
+   "id": 349,
+   "link": "https://sureshgehlot.com/india-ai-law-tracker/#e349",
+   "date": "2026-12-31",
+   "date_precision": "day",
+   "title": "China publishes its draft Artificial Intelligence Law for comment: AI must stay under human control",
+   "kind": "Bill",
+   "jurisdiction": "China",
+   "summary": "After a first reading on 28 December, the NPC Standing Committee published China’s draft Artificial Intelligence Law, 81 articles in six chapters, for public comment until 29 January 2027. Article 8 requires that AI always remain under human control. Providers of designated ‘critical AI’ must keep human oversight and intervention, and must test and assess systems before launch or a major upgrade, including whether emergency shutdown works (Article 57). Fines reach RMB 10 million in especially serious cases, with power to order an AI system shut down or destroyed (Article 75).",
+   "why_it_matters": "A comprehensive AI statute with control and shutdown duties for the most capable systems.",
+   "status": "Draft after first reading; not law. Comments close 29 January 2027; the commencement date is left blank.",
+   "see_also": [
+    335,
+    230,
+    311
+   ],
+   "source_url": "http://www.npc.gov.cn/flcaw/userIndex.html?lid=ff808181a22bcb4901a2c618964b5329",
+   "coverage_url": "",
+   "added": "2027-01-01",
+   "revised": null,
+   "copy": {
+    "url": "https://docs.sureshgehlot.com/tal-349.pdf",
+    "pages": 21,
+    "bytes": 386972,
+    "sha256": "daac28e1ea2bdb5aceb949357bdb8448bf8ac26dc26e62fb756360cb9a52a3c9"
+   }
+  },
+  {
+   "id": 353,
+   "link": "https://sureshgehlot.com/india-ai-law-tracker/#e353",
+   "date": "2026-12-30",
+   "date_precision": "day",
+   "title": "US agencies name the cryptographic algorithms to move first to post-quantum, citing frontier SI lab discoveries",
+   "kind": "Advisory",
+   "jurisdiction": "United States",
+   "summary": "ODNI, ONCD, NSA, CISA and NIST said frontier SI lab discoveries put some public key cryptography at risk, and named DSA, deprecated Diffie-Hellman groups and pairing-based cryptography for immediate mitigation. Prime-field elliptic curves other than P-384 and P-521, such as P-256 and Ed25519, are also to move on an accelerated timeline; national security systems should move to CNSA 2.0.",
+   "why_it_matters": "Government guidance now ranks algorithms by the risk AI-driven cryptanalysis exposed.",
+   "status": "Non-binding guidance for the private sector; follows the joint statement of 2 December 2026.",
+   "see_also": [
+    278,
+    320,
+    306
+   ],
+   "source_url": "https://www.cisa.gov/news-events/news/usg-follow-joint-statement-post-quantum-cryptography",
+   "coverage_url": "",
+   "added": "2027-01-01",
+   "revised": null,
+   "copy": {
+    "url": "https://docs.sureshgehlot.com/tal-353.pdf",
+    "pages": 5,
+    "bytes": 151808,
+    "sha256": "2eae2bd40aeda2e384c4fdbf85b2725fe7b634e082d872f1697ee32bc030334d"
+   }
+  },
+  {
+   "id": 362,
+   "link": "https://sureshgehlot.com/india-ai-law-tracker/#e362",
+   "date": "2026-12-30",
+   "date_precision": "day",
+   "title": "Lok Sabha answer: confidential government information is not to be uploaded to unapproved AI platforms",
+   "kind": "Statement",
+   "jurisdiction": "India",
+   "summary": "On official use of generative AI, MeitY said officials are bound by the Official Secrets Act and must not upload confidential or sensitive information to unapproved external platforms. It added that IndiaAI open-weight models on AIKosh can be hosted on government infrastructure.",
+   "why_it_matters": "States the government’s rule on public servants using external AI tools.",
+   "status": "Unstarred Question 1508, answered 30 December 2026. A government answer; no legal effect.",
+   "see_also": [
+    330
+   ],
+   "source_url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU1508_N8QhxX.pdf?source=lsapps",
+   "coverage_url": "",
+   "added": "2027-01-01",
+   "revised": null,
+   "copy": {
+    "url": "https://docs.sureshgehlot.com/tal-362.pdf",
+    "pages": 3,
+    "bytes": 127270,
+    "sha256": "8c9a41058b984b698954cd0894904a14a1e41415c9b56b8dc2988fe35f2c8eaa"
+   }
+  },
+  {
+   "id": 351,
+   "link": "https://sureshgehlot.com/india-ai-law-tracker/#e351",
+   "date": "2026-12-29",
+   "date_precision": "day",
+   "title": "Google discloses theft of Gemini model code from a testing environment",
+   "kind": "Incident",
+   "jurisdiction": "United States",
+   "summary": "Google said an attacker used a vulnerability involving an employee credential on 24 and 25 December to copy code from versions of Gemini 4 Hydrogen and Gemini 4 Carbon. It found no sign of model tampering, insider involvement or access to its unreleased models, and is working with law enforcement. It reports repeated attempts to access, distil or exfiltrate model code at Google and other AI companies.",
+   "why_it_matters": "Theft of frontier model code is now a disclosed event, not a hypothetical.",
+   "status": "Voluntary disclosure; investigation ongoing with law enforcement. No regulatory filing is mentioned.",
+   "see_also": [
+    334,
+    281
+   ],
+   "source_url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+   "coverage_url": "",
+   "added": "2027-01-01",
+   "revised": null,
+   "copy": {
+    "url": "https://docs.sureshgehlot.com/tal-351.pdf",
+    "pages": 2,
+    "bytes": 413777,
+    "sha256": "6e3ce4316af65896e90c97110bb4894a6ef4af832b9fa853aed7c48b96310e90"
+   }
+  },
+  {
+   "id": 354,
+   "link": "https://sureshgehlot.com/india-ai-law-tracker/#e354",
+   "date": "2026-12-27",
+   "date_precision": "day",
+   "title": "Google DeepMind adds safeguards to stop Gemini being used to break widely used cryptography",
+   "kind": "Lab policy",
+   "jurisdiction": "United States",
+   "summary": "Google DeepMind said its prohibited use policy will state explicitly that using its models to weaken widely used cryptography is banned, and began rolling out safeguards on its latest Gemini models. The safeguards target breaking cryptographic schemes, weakening hardness assumptions and narrowing complexity-class gaps that affect cryptography; post-quantum migration and defensive security work remain allowed.",
+   "why_it_matters": "A lab restricting a capability that governments have flagged as a security risk.",
+   "status": "Voluntary policy and safeguards, rolling out on the latest Gemini models (Carbon and Neon).",
+   "see_also": [
+    320,
+    353,
+    278
+   ],
+   "source_url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+   "coverage_url": "",
+   "added": "2027-01-01",
+   "revised": null,
+   "copy": {
+    "url": "https://docs.sureshgehlot.com/tal-354.pdf",
+    "pages": 3,
+    "bytes": 328413,
+    "sha256": "c32d04941245c66faaaf1af941204664bdbebdc90180f161eebc95326eb19202"
+   }
+  },
   {
    "id": 337,
    "link": "https://sureshgehlot.com/india-ai-law-tracker/#e337",
@@ -31,6 +197,32 @@
     "pages": 1,
     "bytes": 62744,
     "sha256": "e6078f13c50115629dc2ef3f2b2330c12bb8a8535ad87ffa970c6a20abdbc416"
+   }
+  },
+  {
+   "id": 359,
+   "link": "https://sureshgehlot.com/india-ai-law-tracker/#e359",
+   "date": "2026-12-24",
+   "date_precision": "day",
+   "title": "MeitY consults on an online safety law, with labelling and provenance duties for synthetic content generators",
+   "kind": "Policy",
+   "jurisdiction": "India",
+   "summary": "MeitY’s Consultation Paper on Online Safety asks whether India needs a dedicated online safety law, and proposes that providers of synthetically generated information label it and embed permanent provenance. They would also have to block unlawful synthetic content, verify user declarations and stop labels or metadata being removed.",
+   "why_it_matters": "Moves deepfake labelling from IT Rules advisories towards statutory duties on AI generators.",
+   "status": "Consultation paper; proposals only. Comments close 31 January 2027.",
+   "see_also": [
+    329,
+    220
+   ],
+   "source_url": "https://innovateindia.mygov.in/online-safety/",
+   "coverage_url": "",
+   "added": "2027-01-01",
+   "revised": null,
+   "copy": {
+    "url": "https://docs.sureshgehlot.com/tal-359.pdf",
+    "pages": 2140,
+    "bytes": 74746761,
+    "sha256": "c6c08b23a1c97e1ed89422c4d894b2153bf802b679a37040eb63e7aa81184490"
    }
   },
   {
@@ -67,6 +259,33 @@
      "sha256": "397027f0a6aecdec77c2cab7e2c0b004f8bdd1e11295182ef873c55e29f8e29a"
     }
    ]
+  },
+  {
+   "id": 358,
+   "link": "https://sureshgehlot.com/india-ai-law-tracker/#e358",
+   "date": "2026-12-23",
+   "date_precision": "day",
+   "title": "Rafiqul Alam v State of West Bengal: Calcutta HC uses AI to reconstruct a crime-scene map in a murder appeal",
+   "kind": "Case",
+   "jurisdiction": "India",
+   "summary": "A Calcutta High Court Division Bench used artificial intelligence to reconstruct the scene of crime from eyewitness accounts, printing the sketch in its judgment dismissing a 2005 murder appeal. The Bench said the reconstruction prejudices no one and was not key to its conclusion; the judgment does not name the tool used.",
+   "why_it_matters": "An appellate court using AI to build an evidence-based visual in a criminal judgment.",
+   "status": "CRA 403 of 2005, 2026:CHC-AS:2288-DB (Rajasekhar Mantha and Anuj Singh JJ). Conviction upheld.",
+   "see_also": [
+    340,
+    352,
+    286
+   ],
+   "source_url": "https://www.verdictum.in/pdf_upload/2026/12/26/rafiq-ul-alam-v-state-1790133.pdf",
+   "coverage_url": "",
+   "added": "2027-01-01",
+   "revised": null,
+   "copy": {
+    "url": "https://docs.sureshgehlot.com/tal-358.pdf",
+    "pages": 57,
+    "bytes": 527828,
+    "sha256": "2161c666ddebbf37d6cd2868bb772ad25965d31b9b298c57587e0f28e20346fe"
+   }
   },
   {
    "id": 330,
@@ -133,7 +352,7 @@
    "jurisdiction": "United States",
    "summary": "BIS added 47 entities in China, Southeast Asia and other destinations to the Entity List, many for diverting advanced chips and servers used to develop super intelligence technology. All items subject to the EAR now need a licence for these entities, reviewed under a presumption of denial.",
    "why_it_matters": "US export controls now list entities expressly for supplying super intelligence development.",
-   "status": "Final rule, 91 FR 84485, published 22 December 2026; effective 18 December 2026.",
+   "status": "Final rule, 91 FR 84485, published 22 December 2026; effective 18 December 2026. On 30 December BIS said it would remove the alias ‘Accton Technology Corporation’, and the restrictions do not apply to it meanwhile.",
    "see_also": [
     325,
     273,
@@ -142,7 +361,7 @@
    "source_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-22/pdf/2026-26009.pdf",
    "coverage_url": "",
    "added": "2026-12-27",
-   "revised": null,
+   "revised": "2027-01-01",
    "copy": {
     "url": "https://docs.sureshgehlot.com/tal-341.pdf",
     "pages": 13,
@@ -247,14 +466,15 @@
    "jurisdiction": "China",
    "summary": "The NPC Standing Committee’s Council of Chairpersons proposed that the Committee review the State Council’s draft Artificial Intelligence Law at its 26th session, 28 to 31 December 2026.",
    "why_it_matters": "China moves from a legislative work plan to a draft AI statute.",
-   "status": "Listed for first review; the draft text has not been published.",
+   "status": "First reading held on 28 December 2026. The draft, 81 articles in six chapters, is open for comment until 29 January 2027.",
    "see_also": [
-    230
+    230,
+    349
    ],
    "source_url": "http://www.npc.gov.cn/c2/kgfb/202612/t20261221_459263.html",
    "coverage_url": "",
    "added": "2026-12-27",
-   "revised": null,
+   "revised": "2027-01-01",
    "copy": {
     "url": "https://docs.sureshgehlot.com/tal-335.pdf",
     "pages": 2,
@@ -299,7 +519,7 @@
    "jurisdiction": "United States",
    "summary": "S. 6088 would require a licence to export advanced data-centre chips to entities located or headquartered in countries of concern, including China, and bar licences for the most powerful chips to entities located there. Remote access, including through the cloud, would need a licence above a compute threshold set by Commerce. Exported chips would need audits, location checks or similar proof that they have not been diverted. Commerce would list foreign ‘model extraction’ attackers.",
    "why_it_matters": "Would put chip controls so far set mainly by BIS rules into statute, and reach model distillation.",
-   "status": "Not yet law. Passed the House 331 to 0 on 21 December 2026 after the Senate’s unanimous consent; no signing announced as of 26 December.",
+   "status": "Not yet law. Passed the House 331 to 0 on 21 December 2026 after the Senate’s unanimous consent; no signature or veto announced as of 31 December.",
    "see_also": [
     273,
     34,
@@ -308,7 +528,7 @@
    "source_url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/pdf/BILLS-119s6088enr.pdf",
    "coverage_url": "https://www.techtarget.com/news/senate-passes-sweeping-expansion-of-ai-chip-export-controls/886481/",
    "added": "2026-12-23",
-   "revised": "2026-12-27",
+   "revised": "2027-01-01",
    "copy": {
     "url": "https://docs.sureshgehlot.com/tal-325.pdf",
     "pages": 36,
@@ -502,6 +722,33 @@
    "revised": null
   },
   {
+   "id": 352,
+   "link": "https://sureshgehlot.com/india-ai-law-tracker/#e352",
+   "date": "2026-12-16",
+   "date_precision": "day",
+   "title": "SNV Aviation v ABS Tour and Travels: Delhi HC sets aside an AI-written decree and holds Judge-in-the-Loop mandatory",
+   "kind": "Case",
+   "jurisdiction": "India",
+   "summary": "The Delhi High Court set aside a commercial court decree because the trial court had adopted AI without proper application of mind, and held that Judge-in-the-Loop is mandatory. It said no pleadings or case documents may be fed into publicly available AI platforms, even to summarise them, and sent the judgment to all district judges in Delhi.",
+   "why_it_matters": "Binding guidance for Delhi trial courts: AI may assist, but judges must verify everything.",
+   "status": "RFA(COMM) 284/2026 (Prathiba M. Singh and Dinesh Bhatt JJ). Remanded to a new Commercial Court; appearance 12 January 2027.",
+   "see_also": [
+    340,
+    336,
+    239
+   ],
+   "source_url": "https://delhihighcourt.nic.in/app/showFileJudgment/PMS16122026RFAC2842026_152152.pdf",
+   "coverage_url": "",
+   "added": "2027-01-01",
+   "revised": null,
+   "copy": {
+    "url": "https://docs.sureshgehlot.com/tal-352.pdf",
+    "pages": 28,
+    "bytes": 897465,
+    "sha256": "8d106ee7e521a9e4a02255db838890612852f27cd96052a68e794b50d6ace8c8"
+   }
+  },
+  {
    "id": 303,
    "link": "https://sureshgehlot.com/india-ai-law-tracker/#e303",
    "date": "2026-12-16",
@@ -536,7 +783,7 @@
    "jurisdiction": "United States",
    "summary": "Rhode Island, Kentucky, New Mexico and New Hampshire sued 16 US and Chinese lab entities, including OpenAI, Anthropic, Google, Meta and DeepSeek, seeking court-approved monitors to certify high-risk AI as safe. Counts: COPPA, abnormally dangerous activity, public nuisance and negligence. The complaint seeks no financial penalties.",
    "why_it_matters": "Tests whether strict liability and nuisance law reach how frontier models are trained.",
-   "status": "State of Rhode Island v OpenAI Foundation, No. 1:26-cv-00944 (D.R.I.), filed 16 December 2026 with a preliminary injunction motion. Pending.",
+   "status": "State of Rhode Island v OpenAI Foundation, No. 1:26-cv-00944 (D.R.I.), filed 16 December 2026 with a preliminary injunction motion. Pending before Chief Judge McElroy; MIRI sought leave to file an amicus brief on 30 December. No hearing date set.",
    "see_also": [
     287,
     288,
@@ -545,7 +792,7 @@
    "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.rid.63685/gov.uscourts.rid.63685.1.0.pdf",
    "coverage_url": "https://apnews.com/article/artificial-intelligence-lawsuit-states-highrisk-c04a27399f3094ae1889776549b9e252",
    "added": "2026-12-18",
-   "revised": null,
+   "revised": "2027-01-01",
    "copy": {
     "url": "https://docs.sureshgehlot.com/tal-299.pdf",
     "pages": 111,
@@ -724,7 +971,8 @@
    "see_also": [
     323,
     214,
-    239
+    239,
+    352
    ],
    "source_url": "https://delhihighcourt.nic.in/app/showFile/1796905723_129c414e1af424d5_608_7162026.pdf/2026",
    "coverage_url": "",
@@ -846,6 +1094,41 @@
    }
   },
   {
+   "id": 357,
+   "link": "https://sureshgehlot.com/india-ai-law-tracker/#e357",
+   "date": "2026-12-08",
+   "date_precision": "day",
+   "title": "Microsoft asks Congress to put autonomous frontier recursive self-improvement off limits",
+   "kind": "Statement",
+   "jurisdiction": "United States",
+   "summary": "Microsoft’s Brad Smith asked Congress for AI safety legislation in the first half of 2027: mandatory government evaluations before frontier releases and authority to halt a model deemed too dangerous. The post says autonomous recursive self-improvement with unlimited compute at the frontier, without meaningful human primacy or oversight, needs to be put off limits.",
+   "why_it_matters": "A frontier developer asking for legal limits on AI building AI.",
+   "status": "Proposal only; the accompanying paper sets out graduated limits, up to government authorisation.",
+   "see_also": [
+    277,
+    276,
+    321
+   ],
+   "source_url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+   "coverage_url": "",
+   "added": "2027-01-01",
+   "revised": null,
+   "copy": {
+    "url": "https://docs.sureshgehlot.com/tal-357.pdf",
+    "pages": 9,
+    "bytes": 693878,
+    "sha256": "8ccfc276fad0520279d5f5297b08e897a99196f28e27e489df00009f834372f4"
+   },
+   "more_copies": [
+    {
+     "url": "https://docs.sureshgehlot.com/tal-357b.pdf",
+     "pages": 65,
+     "bytes": 2339761,
+     "sha256": "3ba6a12528fc5e2e695aaa607e1066ec08973a3470895aaee665ce06035e8d27"
+    }
+   ]
+  },
+  {
    "id": 320,
    "link": "https://sureshgehlot.com/india-ai-law-tracker/#e320",
    "date": "2026-12-05",
@@ -911,6 +1194,32 @@
     "pages": 27,
     "bytes": 270290,
     "sha256": "386fdf39a78aa75c5e41b55039570a0e318c8ebe7b2c67a0ac3963538f0b3c8b"
+   }
+  },
+  {
+   "id": 355,
+   "link": "https://sureshgehlot.com/india-ai-law-tracker/#e355",
+   "date": "2026-12-03",
+   "date_precision": "day",
+   "title": "DOJ tells prosecutors how to assess compliance programs at companies that develop, deploy or use SI",
+   "kind": "Policy",
+   "jurisdiction": "United States",
+   "summary": "An Attorney General memo says using SI does not change an offence’s elements, and delegating a task to SI shields neither a company nor its staff from criminal law. Prosecutors are to ask what the SI was authorised to do, who oversaw it, what the board understood and whether records let its actions be reconstructed.",
+   "why_it_matters": "Sets the federal criminal liability baseline for companies deploying autonomous AI.",
+   "status": "Prosecutorial guidance supplementing Justice Manual 9-28.800; it creates no new legal obligations.",
+   "see_also": [
+    265,
+    191
+   ],
+   "source_url": "https://www.justice.gov/opa/pr/department-justice-super-intelligence-task-force-issues-guidance-corporate-compliance",
+   "coverage_url": "",
+   "added": "2027-01-01",
+   "revised": null,
+   "copy": {
+    "url": "https://docs.sureshgehlot.com/tal-355.pdf",
+    "pages": 9,
+    "bytes": 2448530,
+    "sha256": "649a887dcd8e21ff7c27a45b89b43ff4b364379c5d3725fbfc543585af58bf91"
    }
   },
   {
@@ -995,6 +1304,32 @@
     "pages": 4,
     "bytes": 1587650,
     "sha256": "2611fd7b333130ef724ca8a169dbb39f9cea52c1e57bf80888a7474bc288607a"
+   }
+  },
+  {
+   "id": 356,
+   "link": "https://sureshgehlot.com/india-ai-law-tracker/#e356",
+   "date": "2026-11-30",
+   "date_precision": "day",
+   "title": "CISA alert: agentic offensive frameworks used in incidents against US agencies and critical infrastructure",
+   "kind": "Advisory",
+   "jurisdiction": "United States",
+   "summary": "CISA said it had responded to numerous incidents where agentic offensive frameworks were used against federal civilian agencies, state and local governments and critical infrastructure, and set out defences. It found these tools do not change attacker techniques but raise their speed and scale; a 15 December update added a detection rule.",
+   "why_it_matters": "US government confirmation that AI agents are being used in real intrusions.",
+   "status": "Non-binding alert, updated on 8 and 15 December 2026.",
+   "see_also": [
+    342,
+    283
+   ],
+   "source_url": "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks",
+   "coverage_url": "",
+   "added": "2027-01-01",
+   "revised": null,
+   "copy": {
+    "url": "https://docs.sureshgehlot.com/tal-356.pdf",
+    "pages": 6,
+    "bytes": 153126,
+    "sha256": "2eec7a69e692c49b5e3c85570a731eaca0a7f8c3bf7cd7251393a6cdb105a4ab"
    }
   },
   {
@@ -1178,6 +1513,33 @@
     "pages": 24,
     "bytes": 1492130,
     "sha256": "729b5673e9970fcab647af160a12a1f633bb0ce5fefaf4acf54a289fadcb860b"
+   }
+  },
+  {
+   "id": 361,
+   "link": "https://sureshgehlot.com/india-ai-law-tracker/#e361",
+   "date": "2026-11-20",
+   "date_precision": "day",
+   "title": "CERT-In critical advisory on payment workflow abuse and AI-driven agentic offensive frameworks (CIAD-2026-0062)",
+   "kind": "Advisory",
+   "jurisdiction": "India",
+   "summary": "CERT-In said unauthorised payments now hit technology providers serving government-linked payment processes, and that its threat hunting found AI-driven agentic offensive frameworks in use. It reminds entities that incidents must be reported within six hours under CERT-In’s Directions of 28 April 2022.",
+   "why_it_matters": "Agentic attack tools are now seen beyond banks, across sectors.",
+   "status": "Advisory, rated Critical.",
+   "see_also": [
+    360,
+    283,
+    306
+   ],
+   "source_url": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES02&VLCODE=CIAD-2026-0062",
+   "coverage_url": "",
+   "added": "2027-01-01",
+   "revised": null,
+   "copy": {
+    "url": "https://docs.sureshgehlot.com/tal-361.pdf",
+    "pages": 2,
+    "bytes": 451825,
+    "sha256": "1388584f41d307ec1b2ae3c1e82bfed26fef9872256f0c77e802306c225ef86a"
    }
   },
   {
@@ -1380,6 +1742,32 @@
    "coverage_url": "https://captaincompliance.com/education/paris-call-for-the-security-of-ai-frontier-models/",
    "added": "2026-11-29",
    "revised": "2026-12-18"
+  },
+  {
+   "id": 360,
+   "link": "https://sureshgehlot.com/india-ai-law-tracker/#e360",
+   "date": "2026-11-04",
+   "date_precision": "day",
+   "title": "CERT-In critical advisory: AI-assisted threat actor ‘CRAFTY FALCON’ escalates attacks on BFSI payment APIs (CIAD-2026-0058)",
+   "kind": "Advisory",
+   "jurisdiction": "India",
+   "summary": "CERT-In warned that CRAFTY FALCON, an AI-assisted financial threat actor, is striking NBFCs, fintechs, payment aggregators and crypto exchanges through their own payment and disbursement APIs. It names agentic tools including PentAGI, Cairn and CyberStrikeAI, reports deliberate re-targeting of entities that had remediated, and recommends monitoring LLM API use.",
+   "why_it_matters": "Indian financial entities face AI-driven fraud at machine speed.",
+   "status": "Advisory, rated Critical; updates CIAD-2026-0046 of 9 October 2026.",
+   "see_also": [
+    283,
+    306
+   ],
+   "source_url": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES02&VLCODE=CIAD-2026-0058",
+   "coverage_url": "",
+   "added": "2027-01-01",
+   "revised": null,
+   "copy": {
+    "url": "https://docs.sureshgehlot.com/tal-360.pdf",
+    "pages": 2,
+    "bytes": 458373,
+    "sha256": "ee1024d0dd46226faffae080cfba8529f3f401e66958350d7c5cc2af0be63803"
+   }
   },
   {
    "id": 2064,
@@ -1812,7 +2200,7 @@
    "jurisdiction": "United States",
    "summary": "Four subscribers allege that Anthropic, OpenAI, SpaceXAI and Google agreed to slow capability gains, a per se violation of Sherman Act section 1, relying on Amodei’s essay and the others’ public replies.",
    "why_it_matters": "Tests whether labs’ public coordination on pacing can be treated as an antitrust agreement.",
-   "status": "N.D. Cal. No. 5:26-cv-10693-NC (filed as 3:26-cv-10693). All four defendants moved to dismiss on 11 December 2026; hearing 10 February 2027, with discovery stayed until the motions are decided. SpaceXSI has appealed the denial of its motion to compel arbitration.",
+   "status": "N.D. Cal. No. 5:26-cv-10693-NC (filed as 3:26-cv-10693). Plaintiffs opposed the four motions to dismiss on 28 December 2026; replies due 11 January, hearing 10 February 2027; discovery stayed. SpaceXAI has appealed the order refusing to transfer the case (9th Cir. 26-8424).",
    "see_also": [
     275,
     276
@@ -1820,7 +2208,7 @@
    "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.cand.479357/gov.uscourts.cand.479357.1.0.pdf",
    "coverage_url": "https://thenextweb.com/news/buist-v-anthropic-antitrust-waiver-evidence-public-agreement",
    "added": "2026-12-18",
-   "revised": "2026-12-27",
+   "revised": "2027-01-01",
    "copy": {
     "url": "https://docs.sureshgehlot.com/tal-301.pdf",
     "pages": 29,
@@ -2945,17 +3333,18 @@
    "jurisdiction": "China",
    "summary": "The State Council’s 2026 legislative work plan called for accelerating comprehensive AI legislation, renewing a commitment first made in its 2023 plan.",
    "why_it_matters": "China regulates AI mainly through agency measures, not the comprehensive law first planned in 2023.",
-   "status": "A draft AI Law was listed for review at the NPC Standing Committee’s 28 to 31 December 2026 session; the text is not yet public. On 3 November 2026 the NDRC said work on a basic AI law would be accelerated.",
+   "status": "The State Council’s draft AI Law had its first reading at the NPC Standing Committee on 28 December 2026 and is open for comment until 29 January 2027.",
    "see_also": [
     2,
     173,
     53,
-    335
+    335,
+    349
    ],
    "source_url": "https://www.gov.cn/zhengce/content/202605/content_7068345.htm",
    "coverage_url": "https://china-briefing.com/news/china-ai-regulation-2026-new-laws-rules",
    "added": "2026-11-29",
-   "revised": "2026-12-27"
+   "revised": "2027-01-01"
   },
   {
    "id": 232,
@@ -3289,15 +3678,16 @@
    "jurisdiction": "New York",
    "summary": "Chapter 96 of 2026 remodelled the RAISE Act on California’s SB 53: developers above USD 500 million revenue must publish frontier AI frameworks and report critical safety incidents within 72 hours.",
    "why_it_matters": "New York and California now impose near-identical frontier disclosure rules.",
-   "status": "Effective 1 January 2027. AG penalties up to USD 1 million for a first violation, USD 3 million thereafter; no private right of action.",
+   "status": "In force from 1 January 2027. AG penalties up to USD 1 million for a first violation, USD 3 million thereafter; no private right of action. DIGIT lists six large frontier developers with disclosure statements on file.",
    "see_also": [
     161,
-    191
+    191,
+    350
    ],
    "source_url": "https://www.nysenate.gov/legislation/bills/2025/S8828",
    "coverage_url": "",
    "added": "2026-11-29",
-   "revised": null,
+   "revised": "2027-01-01",
    "copy": {
     "url": "https://docs.sureshgehlot.com/tal-219.pdf",
     "pages": 9,
